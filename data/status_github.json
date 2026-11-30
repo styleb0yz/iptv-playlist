@@ -98761,8 +98761,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 32714,
-"checked": "2026-11-28T13:27:28+00:00",
+"ms": 32400,
+"checked": "2026-11-30T06:29:09+00:00",
 "fails": 0
 },
 "http://streaming.bahterayudhafm.com:8050/;rojer.mp3": {
@@ -112023,13 +112023,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/329.m3u8": {
-"ok": false,
+"ok": true,
 "height": 0,
-"reason": "HTTPError: HTTP Error 530: <none>",
+"reason": "",
 "drm": false,
-"ms": 44,
-"checked": "2026-11-28T03:04:50+00:00",
-"fails": 1
+"ms": 3857,
+"checked": "2026-11-30T06:28:41+00:00",
+"fails": 0
 },
 "https://astatv.karaa.web.id/api/s/332.m3u8": {
 "ok": true,
@@ -114181,5 +114181,14 @@
 "ms": 4632,
 "checked": "2026-11-30T02:34:42+00:00",
 "fails": 0
+},
+"https://cdnjktbpid37.cubmu.com/riutx01-8d60a02923af3b585decfb9bea4655d9/dash/Q2luZW1heA/manifest.mpd": {
+"ok": false,
+"height": 0,
+"reason": "URLError: <urlopen error [Errno 111] Connection refused>",
+"drm": false,
+"ms": 78,
+"checked": "2026-11-30T06:28:37+00:00",
+"fails": 1
 }
 }

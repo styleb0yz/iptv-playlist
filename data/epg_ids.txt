@@ -20,7 +20,6 @@
 158
 16tv.budapest
 185
-1HDMusicTelevision.ru@HD
 1KZNTV.za@SD
 1almere.tv
 1tv
@@ -103,6 +102,7 @@
 323
 325
 3288
+329
 332
 335
 337
@@ -297,13 +297,11 @@ ATV.tr@SD
 ATVAlanya.tr@SD
 AWTV.br@HD
 AXNAsia.sg@Thailand
-AXNAsia.sg@Vietnam
 AadinathTV.in@SD
 AajKiKhabar.in@SD
 AajTak.in@HD
 AajTak.in@SD
 AakaashAath.in@SD
-AaryaaTV.in@SD
 AaseervathamTV.in@SD
 Aastha.in@HD
 Aastha.in@SD
@@ -330,6 +328,7 @@ AksuTV.tr@SD
 AlArabiyaEnglish.sa@SD
 AlEkhbariya.sa@SD
 AlGhadTV.eg@SD
+AlHadath.sa@SD
 AlJazeera.qa@Arabic
 AlJazeeraEnglish.id
 AlMashhad.ae@SD
@@ -351,7 +350,6 @@ AlwesamTV.sa@SD
 AmarinTV.th@SD
 AmazonSat.br@SD
 AmericaTV.ar@SD
-AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
 Aneka
 AngelTV.in@Portuguese
@@ -365,6 +363,7 @@ ArgentinisimaSatelital.ar@SD
 Arirang.id
 ArirangTV.kr@SD
 AsharqDiscovery.sa@SD
+AsharqDocumentary.sa@SD
 AsharqNews.sa@SD
 AshiilTV.id@SD
 AsianFoodNetwork.sg@Vietnam
@@ -715,6 +714,7 @@ auto.golf.channel
 auto.hbo.signature
 auto.home.crasher
 auto.i.radio.jakarta
+auto.i.radio.jogja
 auto.jambi.tv
 auto.jr
 auto.k.drama
@@ -772,7 +772,7 @@ avto24
 baby.shark.tv
 babyfirst.spanish
 backstage
-balapan.international
+balapan.hd
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
@@ -830,6 +830,7 @@ i10043
 i10045
 i10047
 i10049
+i10053
 i10054
 i10057
 i10059
