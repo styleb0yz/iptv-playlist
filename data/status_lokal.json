@@ -6442,5 +6442,302 @@
 "ms": 349,
 "checked": "2026-11-30T01:58:59+00:00",
 "fails": 0
+},
+"http://103.148.210.190:8000/play/a14r": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 404: Not Found",
+"drm": false,
+"ms": 185,
+"checked": "2026-11-30T06:22:22+00:00",
+"fails": 1
+},
+"http://103.165.207.108:8000/play/a004/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 560,
+"checked": "2026-11-30T06:22:22+00:00",
+"fails": 0
+},
+"https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 3140,
+"checked": "2026-11-30T06:22:25+00:00",
+"fails": 0
+},
+"http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 3554,
+"checked": "2026-11-30T06:22:25+00:00",
+"fails": 0
+},
+"https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8": {
+"ok": true,
+"height": 540,
+"reason": "",
+"drm": false,
+"ms": 3561,
+"checked": "2026-11-30T06:22:25+00:00",
+"fails": 0
+},
+"https://dsgtq5sngxkde.cloudfront.net/hapykids/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
+"drm": false,
+"ms": 55,
+"checked": "2026-11-30T06:22:25+00:00",
+"fails": 1
+},
+"https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 4682,
+"checked": "2026-11-30T06:22:26+00:00",
+"fails": 0
+},
+"https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 4272,
+"checked": "2026-11-30T06:22:26+00:00",
+"fails": 0
+},
+"https://dsgtq5sngxkde.cloudfront.net/moji/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
+"drm": false,
+"ms": 59,
+"checked": "2026-11-30T06:22:26+00:00",
+"fails": 1
+},
+"http://103.165.207.108:8000/play/a00a/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 428,
+"checked": "2026-11-30T06:22:26+00:00",
+"fails": 0
+},
+"https://eafbca58.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/U2VsZWN0VFZfQ3VyaW9zaXR5Tk9XVVNfSExT/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 5190,
+"checked": "2026-11-30T06:22:27+00:00",
+"fails": 0
+},
+"https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 5053,
+"checked": "2026-11-30T06:22:27+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2712.m3u8": {
+"ok": true,
+"height": 384,
+"reason": "",
+"drm": false,
+"ms": 6006,
+"checked": "2026-11-30T06:22:27+00:00",
+"fails": 0
+},
+"https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 2532,
+"checked": "2026-11-30T06:22:27+00:00",
+"fails": 0
+},
+"http://103.165.207.108:8000/play/a00e/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 415,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 2687,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"https://tvsen6.aynaott.com/nfl/index.m3u8": {
+"ok": true,
+"height": 432,
+"reason": "",
+"drm": false,
+"ms": 1369,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 3567,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"http://103.165.207.108:8000/play/a00b/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 344,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 368,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"https://live.cnnindonesia.com/trans7/smil:trans7/chunklist_w2685575259_b744100_sleng.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 313,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"https://live.cnnindonesia.com/transtv/smil:transtv/chunklist_w2685575259_b744100_sleng.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 331,
+"checked": "2026-11-30T06:22:28+00:00",
+"fails": 0
+},
+"https://a-cdn.klowdtv.com/live2/reelz_720p/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1125,
+"checked": "2026-11-30T06:22:29+00:00",
+"fails": 0
+},
+"http://team-tv.co:81/rai3/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1763,
+"checked": "2026-11-30T06:22:29+00:00",
+"fails": 0
+},
+"https://vidio123.mikrofast.web.id/vidio/8237/index.mpd": {
+"ok": false,
+"height": 0,
+"reason": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+"drm": false,
+"ms": 10,
+"checked": "2026-11-30T06:22:29+00:00",
+"fails": 1
+},
+"http://103.165.207.108:8000/play/a00g/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 406,
+"checked": "2026-11-30T06:22:29+00:00",
+"fails": 0
+},
+"https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 1048,
+"checked": "2026-11-30T06:22:29+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/5371.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 958,
+"checked": "2026-11-30T06:22:30+00:00",
+"fails": 0
+},
+"https://cdn.pishow.tv/ott/live/411/master.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 1319,
+"checked": "2026-11-30T06:22:30+00:00",
+"fails": 0
+},
+"http://103.148.210.190:8000/play/a0zu": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 3263,
+"checked": "2026-11-30T06:22:30+00:00",
+"fails": 0
+},
+"https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 3177,
+"checked": "2026-11-30T06:22:31+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5433.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2197,
+"checked": "2026-11-30T06:22:32+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/i10035.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 8690,
+"checked": "2026-11-30T06:22:35+00:00",
+"fails": 0
 }
 }

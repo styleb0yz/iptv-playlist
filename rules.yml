@@ -193,3 +193,6 @@ country_from_dhany_group:
 
 dead_label: "Likely Dead"
 other_label: "Others"
+
+# tvg-id yang entri links_user.m3u-nya (sudah dicek gambar) menang pada seri; status mati tetap kalah
+prefer_links_user: ["iNews.id"]

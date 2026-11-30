@@ -90,6 +90,8 @@ def enrich(e, qual, order, known_cc):
 
 # ---------------------------------------------------------------- status & ranking
 class Status:
+    prefer = frozenset()  # tvg-id (huruf kecil) yang entri links_user-nya menang pada seri; dari rules.yml prefer_links_user
+
     def __init__(self, local, github, exempt, min_fails=1):
         self.local, self.github, self.exempt, self.min_fails = local, github, set(exempt), min_fails
 
@@ -110,7 +112,8 @@ class Status:
 
     def rank(self, e):
         # tes jalan > (DRM kalah) > resolusi > bukan Not 24/7 > bukan Geo-blocked > iptv-org > urutan
-        return (self.st(e), e['drm'], -self.res(e), e['n247'], e['geo'],
+        pref = 0 if (e.get('origin') == 'extra:links_user.m3u' and e.get('tvg', '').lower() in self.prefer) else 1
+        return (self.st(e), e['drm'], pref, -self.res(e), e['n247'], e['geo'],
                 0 if e['src'] == 'iptv' else 1, e['order'])
 
 
@@ -153,6 +156,8 @@ def main():
     S = Status(load_json(D / R['files']['status_lokal']), load_json(D / R['files']['status_github']),
                R['dead_exempt_countries'], R.get('github_dead_after_fails', 1))
 
+    S.prefer = frozenset(str(x).lower() for x in (R.get('prefer_links_user') or []))
+
     # --- baca sumber
     iptv, bad1 = parse_m3u(a.index, 'iptv')
     dh, bad2 = parse_m3u(a.dhany, 'dhany')
@@ -167,6 +172,17 @@ def main():
         dh += xe
         n_extra += len(xe)
         print(f'  sumber tambahan {xf.name}: {len(xe)} entri')
+    # URL sama, header beda: salinan tanpa header mewarisi header dari salinan berheader (mis. Referer Vision+).
+    hdr_by_url = {}
+    for e in iptv + dh:
+        if e['opts'] and e['url'] not in hdr_by_url:
+            hdr_by_url[e['url']] = e['opts']
+    n_hdr = 0
+    for e in iptv + dh:
+        if not e['opts'] and e['url'] in hdr_by_url:
+            e['opts'] = list(hdr_by_url[e['url']])
+            n_hdr += 1
+    print(f'  header diwarisi dari salinan URL sama: {n_hdr}')
     for i, e in enumerate(iptv):
         enrich(e, qual, i, known_cc)
     for i, e in enumerate(dh):
