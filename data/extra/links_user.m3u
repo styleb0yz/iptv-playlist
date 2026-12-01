@@ -291,3 +291,6 @@ https://dsgtq5sngxkde.cloudfront.net/history/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 https://dsgtq5sngxkde.cloudfront.net/lifetime/index.m3u8
+# R8 (1 Des): CBS Sports Golazo Network dari Pluto, user konfirmasi gambar ada
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-logo="" group-title="General",CBS Sports Golazo Network
+https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
