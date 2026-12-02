@@ -100948,8 +100948,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 14389,
-"checked": "2026-11-21T13:05:19+00:00",
+"ms": 13765,
+"checked": "2026-12-02T11:07:39+00:00",
 "fails": 0
 },
 "http://103.135.253.32:8080/COLORS-BANGLA-HD/index.m3u8": {
@@ -111559,8 +111559,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 5668,
-"checked": "2026-12-01T07:24:48+00:00",
+"ms": 7945,
+"checked": "2026-12-02T11:07:39+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/1130.m3u8": {
@@ -111568,8 +111568,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 9742,
-"checked": "2026-12-01T07:23:49+00:00",
+"ms": 8265,
+"checked": "2026-12-02T11:07:57+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/910.m3u8": {
@@ -111979,11 +111979,11 @@
 },
 "https://astatv.karaa.web.id/api/s/316.m3u8": {
 "ok": true,
-"height": 480,
+"height": 360,
 "reason": "",
 "drm": false,
-"ms": 2749,
-"checked": "2026-12-01T07:24:05+00:00",
+"ms": 1152,
+"checked": "2026-12-02T11:07:19+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/317.m3u8": {
@@ -112000,8 +112000,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 4023,
-"checked": "2026-12-01T07:25:34+00:00",
+"ms": 3485,
+"checked": "2026-12-02T11:07:18+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/313.m3u8": {
@@ -112108,8 +112108,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 2264,
-"checked": "2026-12-01T07:24:28+00:00",
+"ms": 1003,
+"checked": "2026-12-02T11:07:22+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/413.m3u8": {
@@ -112234,9 +112234,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 10336,
-"checked": "2026-12-01T07:25:27+00:00",
-"fails": 1
+"ms": 10456,
+"checked": "2026-12-02T11:07:41+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/113.m3u8": {
 "ok": true,
@@ -112297,9 +112297,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8995,
-"checked": "2026-11-27T03:16:38+00:00",
-"fails": 1
+"ms": 8719,
+"checked": "2026-12-02T11:06:19+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/594.m3u8": {
 "ok": true,
@@ -112315,9 +112315,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8860,
-"checked": "2026-11-27T03:16:40+00:00",
-"fails": 1
+"ms": 8647,
+"checked": "2026-12-02T11:06:20+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/592.m3u8": {
 "ok": false,
@@ -112333,9 +112333,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8943,
-"checked": "2026-11-27T03:16:56+00:00",
-"fails": 1
+"ms": 8721,
+"checked": "2026-12-02T11:06:23+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/595.m3u8": {
 "ok": false,
@@ -112351,9 +112351,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8766,
-"checked": "2026-11-27T03:16:57+00:00",
-"fails": 1
+"ms": 8780,
+"checked": "2026-12-02T11:06:27+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/597.m3u8": {
 "ok": false,
@@ -112365,22 +112365,22 @@
 "fails": 1
 },
 "https://astatv.karaa.web.id/api/s/599.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 4191,
-"checked": "2026-11-27T03:17:10+00:00",
-"fails": 0
+"ms": 8746,
+"checked": "2026-12-02T11:07:48+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/600.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 3947,
-"checked": "2026-11-27T03:17:10+00:00",
-"fails": 0
+"ms": 8737,
+"checked": "2026-12-02T11:06:37+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/617.m3u8": {
 "ok": false,
@@ -112396,18 +112396,18 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 9070,
-"checked": "2026-11-27T03:17:17+00:00",
-"fails": 1
+"ms": 8729,
+"checked": "2026-12-02T11:06:38+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/603.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8928,
-"checked": "2026-11-27T03:17:28+00:00",
-"fails": 1
+"ms": 8778,
+"checked": "2026-12-02T11:06:40+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/602.m3u8": {
 "ok": false,
@@ -112432,9 +112432,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8759,
-"checked": "2026-11-27T03:17:34+00:00",
-"fails": 1
+"ms": 8712,
+"checked": "2026-12-02T11:06:44+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/608.m3u8": {
 "ok": false,
@@ -112450,9 +112450,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8785,
-"checked": "2026-11-27T03:17:46+00:00",
-"fails": 1
+"ms": 8678,
+"checked": "2026-12-02T11:08:00+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/609.m3u8": {
 "ok": true,
@@ -112468,54 +112468,54 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8921,
-"checked": "2026-11-27T03:17:51+00:00",
-"fails": 1
+"ms": 8708,
+"checked": "2026-12-02T11:06:54+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/610.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8952,
-"checked": "2026-11-27T03:18:03+00:00",
-"fails": 1
+"ms": 8718,
+"checked": "2026-12-02T11:06:55+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/588.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 10474,
-"checked": "2026-11-27T03:18:05+00:00",
-"fails": 1
+"ms": 8739,
+"checked": "2026-12-02T11:06:58+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/612.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8908,
-"checked": "2026-11-27T03:18:09+00:00",
-"fails": 1
+"ms": 8710,
+"checked": "2026-12-02T11:07:12+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/611.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8998,
-"checked": "2026-11-27T03:18:09+00:00",
-"fails": 1
+"ms": 8699,
+"checked": "2026-12-02T11:07:02+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/614.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 5422,
-"checked": "2026-11-27T03:18:19+00:00",
-"fails": 0
+"ms": 8778,
+"checked": "2026-12-02T11:07:15+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/2712.m3u8": {
 "ok": true,
@@ -112531,9 +112531,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8947,
-"checked": "2026-11-27T03:18:21+00:00",
-"fails": 1
+"ms": 8679,
+"checked": "2026-12-02T11:07:12+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/2711.m3u8": {
 "ok": true,
@@ -112549,8 +112549,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1385,
-"checked": "2026-12-01T07:23:59+00:00",
+"ms": 1627,
+"checked": "2026-12-02T11:06:03+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/2713.m3u8": {
@@ -112639,9 +112639,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8732,
-"checked": "2026-11-27T03:18:27+00:00",
-"fails": 1
+"ms": 8777,
+"checked": "2026-12-02T11:07:19+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/5369.m3u8": {
 "ok": true,
@@ -112666,9 +112666,9 @@
 "height": 0,
 "reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 9981,
-"checked": "2026-11-27T03:18:28+00:00",
-"fails": 1
+"ms": 8620,
+"checked": "2026-12-02T11:07:29+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/234.m3u8": {
 "ok": true,
@@ -112941,13 +112941,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/598.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "TimeoutError: The read operation timed out",
 "drm": false,
-"ms": 8567,
-"checked": "2026-11-27T03:18:40+00:00",
-"fails": 0
+"ms": 8700,
+"checked": "2026-12-02T11:07:48+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/955.m3u8": {
 "ok": true,
@@ -112999,8 +112999,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 9644,
-"checked": "2026-12-01T07:23:41+00:00",
+"ms": 9211,
+"checked": "2026-12-02T11:06:09+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/i20007.m3u8": {
@@ -113539,8 +113539,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2869,
-"checked": "2026-12-01T07:24:13+00:00",
+"ms": 4561,
+"checked": "2026-12-02T11:07:24+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/402.m3u8": {
@@ -115522,5 +115522,698 @@
 "ms": 1229,
 "checked": "2026-12-02T04:40:58+00:00",
 "fails": 1
+},
+"http://178.124.179.122:8080/HistoryHD/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 400: Bad Request",
+"drm": false,
+"ms": 284,
+"checked": "2026-12-02T11:05:58+00:00",
+"fails": 1
+},
+"http://stream.mcquack.net/239/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 311,
+"checked": "2026-12-02T11:05:58+00:00",
+"fails": 1
+},
+"http://stream.mcquack.net/110/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 309,
+"checked": "2026-12-02T11:05:58+00:00",
+"fails": 1
+},
+"http://stream.mcquack.net/152/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 312,
+"checked": "2026-12-02T11:05:58+00:00",
+"fails": 1
+},
+"http://stream.mcquack.net/201/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 321,
+"checked": "2026-12-02T11:05:58+00:00",
+"fails": 1
+},
+"https://tc1-atunwadigital.streamguys1.com/silverbird/silverbirdtv/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 819,
+"checked": "2026-12-02T11:05:58+00:00",
+"fails": 0
+},
+"https://pulltv2.wanfudaluye.com/live/tv2.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 251,
+"checked": "2026-12-02T11:05:58+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/247.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1072,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"http://89.45.22.101:8011/play/a001/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1209,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"http://91.235.165.117:8001/play/a08s/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1279,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/712.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1300,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"http://91.235.165.117:8002/play/a026/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1332,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"http://91.235.165.117:8002/play/a024/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1351,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"http://stream.mcquack.net/200/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 326,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 1
+},
+"http://stream.mcquack.net/311/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 341,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 1
+},
+"http://stream.mcquack.net/202/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 354,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/477.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1418,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/461.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1596,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5193.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 747,
+"checked": "2026-12-02T11:05:59+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/775.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 918,
+"checked": "2026-12-02T11:06:00+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5134.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 851,
+"checked": "2026-12-02T11:06:00+00:00",
+"fails": 0
+},
+"http://catchup.videoline.ru/shanson/index.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 2405,
+"checked": "2026-12-02T11:06:00+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/911.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 865,
+"checked": "2026-12-02T11:06:00+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/3589.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1107,
+"checked": "2026-12-02T11:06:00+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/i10125.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1383,
+"checked": "2026-12-02T11:06:01+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2648.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2216,
+"checked": "2026-12-02T11:06:02+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/104.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 4992,
+"checked": "2026-12-02T11:06:05+00:00",
+"fails": 0
+},
+"http://77.232.131.211/Sapfir/manifest.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "URLError: <urlopen error timed out>",
+"drm": false,
+"ms": 8008,
+"checked": "2026-12-02T11:06:13+00:00",
+"fails": 1
+},
+"http://s7.merlive.am/rtgtv/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "URLError: <urlopen error timed out>",
+"drm": false,
+"ms": 8164,
+"checked": "2026-12-02T11:06:14+00:00",
+"fails": 1
+},
+"https://cdn12.178.indevs.in/163189/dreamworks": {
+"ok": false,
+"height": 0,
+"reason": "TimeoutError: The read operation timed out",
+"drm": false,
+"ms": 13030,
+"checked": "2026-12-02T11:06:31+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/24.m3u8": {
+"ok": true,
+"height": 480,
+"reason": "",
+"drm": false,
+"ms": 2452,
+"checked": "2026-12-02T11:07:15+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/304.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 3459,
+"checked": "2026-12-02T11:07:19+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/331.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1091,
+"checked": "2026-12-02T11:07:20+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/333.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1151,
+"checked": "2026-12-02T11:07:20+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/340.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1347,
+"checked": "2026-12-02T11:07:21+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2709.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "segmen http 200, 310 byte",
+"drm": false,
+"ms": 972,
+"checked": "2026-12-02T11:07:25+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/3446.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 577,
+"checked": "2026-12-02T11:07:25+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/4640.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1099,
+"checked": "2026-12-02T11:07:26+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5406.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 678,
+"checked": "2026-12-02T11:07:27+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5201.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 341,
+"checked": "2026-12-02T11:07:27+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5392.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 338,
+"checked": "2026-12-02T11:07:27+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/3535.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 411,
+"checked": "2026-12-02T11:07:28+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/4433.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 283,
+"checked": "2026-12-02T11:07:28+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2870.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 661,
+"checked": "2026-12-02T11:07:29+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/120.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 4013,
+"checked": "2026-12-02T11:07:29+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2871.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 651,
+"checked": "2026-12-02T11:07:29+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2872.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 662,
+"checked": "2026-12-02T11:07:30+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2873.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 276,
+"checked": "2026-12-02T11:07:30+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2878.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 371,
+"checked": "2026-12-02T11:07:30+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2874.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 637,
+"checked": "2026-12-02T11:07:30+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2880.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 389,
+"checked": "2026-12-02T11:07:31+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2879.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 699,
+"checked": "2026-12-02T11:07:31+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/703.m3u8": {
+"ok": true,
+"height": 432,
+"reason": "",
+"drm": false,
+"ms": 2436,
+"checked": "2026-12-02T11:07:31+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5000.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1011,
+"checked": "2026-12-02T11:07:42+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5371.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 766,
+"checked": "2026-12-02T11:07:43+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/4518.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 797,
+"checked": "2026-12-02T11:07:49+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/910.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 718,
+"checked": "2026-12-02T11:07:49+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/3393.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 353,
+"checked": "2026-12-02T11:07:49+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/2777.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 619,
+"checked": "2026-12-02T11:07:50+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/4191.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 774,
+"checked": "2026-12-02T11:07:50+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5188.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 716,
+"checked": "2026-12-02T11:07:50+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5463.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 509,
+"checked": "2026-12-02T11:07:51+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5391.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 314,
+"checked": "2026-12-02T11:07:51+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5197.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 444,
+"checked": "2026-12-02T11:07:51+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5370.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 324,
+"checked": "2026-12-02T11:07:51+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/250.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 326,
+"checked": "2026-12-02T11:07:51+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5473.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 365,
+"checked": "2026-12-02T11:07:51+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/239.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 501,
+"checked": "2026-12-02T11:07:52+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5420.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 775,
+"checked": "2026-12-02T11:07:52+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/462.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 456,
+"checked": "2026-12-02T11:07:53+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5388.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1052,
+"checked": "2026-12-02T11:07:53+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/652.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 502,
+"checked": "2026-12-02T11:07:53+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/584.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 803,
+"checked": "2026-12-02T11:07:54+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5200.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1338,
+"checked": "2026-12-02T11:07:54+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5421.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 329,
+"checked": "2026-12-02T11:07:55+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5321.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 1039,
+"checked": "2026-12-02T11:07:55+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/4641.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": true,
+"ms": 334,
+"checked": "2026-12-02T11:07:55+00:00",
+"fails": 0
 }
 }
