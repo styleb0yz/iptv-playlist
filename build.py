@@ -2,7 +2,7 @@
 """Gabung index.m3u (iptv-org) + dhanytv.m3u jadi satu playlist TiviMate + laporan.md.
 Pakai: python build.py --index index.m3u --dhany dhanytv.m3u --draft draft_esensial.csv --out out
 """
-import argparse, collections, csv, datetime, json, re, sys, unicodedata
+import argparse, collections, csv, datetime, json, os, re, sys, unicodedata
 from pathlib import Path
 import yaml
 
@@ -90,6 +90,7 @@ def enrich(e, qual, order, known_cc):
 
 # ---------------------------------------------------------------- status & ranking
 class Status:
+    prefer_all = False
     prefer = frozenset()  # tvg-id (huruf kecil) yang entri links_user-nya menang pada seri; dari rules.yml prefer_links_user
 
     def __init__(self, local, github, exempt, min_fails=1):
@@ -112,7 +113,7 @@ class Status:
 
     def rank(self, e):
         # tes jalan > (DRM kalah) > resolusi > bukan Not 24/7 > bukan Geo-blocked > iptv-org > urutan
-        pref = 0 if (e.get('origin') == 'extra:links_user.m3u' and e.get('tvg', '').lower() in self.prefer) else 1
+        pref = 0 if (e.get('origin') == 'extra:links_user.m3u' and (self.prefer_all or e.get('tvg', '').lower() in self.prefer)) else 1
         return (self.st(e), e['drm'], pref, -self.res(e), e['n247'], e['geo'],
                 0 if e['src'] == 'iptv' else 1, e['order'])
 
@@ -157,6 +158,7 @@ def main():
                R['dead_exempt_countries'], R.get('github_dead_after_fails', 1))
 
     S.prefer = frozenset(str(x).lower() for x in (R.get('prefer_links_user') or []))
+    S.prefer_all = os.environ.get('PREFER_ALL') == '1' or bool(R.get('prefer_links_user_semua'))
 
     # --- baca sumber
     iptv, bad1 = parse_m3u(a.index, 'iptv')
@@ -289,7 +291,7 @@ def main():
                 held.append((m, hold_c[w['base']]))
             continue
         # gap Indonesia (hanya grup dhanytv-murni)
-        gap = None if has_iptv else next((g for g in R['gaps'] if
+        gap = None if (has_iptv and k in gdraft) else next((g for g in R['gaps'] if
               g.get('canon') == w['base'] or (g.get('name_regex') and re.search(g['name_regex'], w['name'], re.I))), None)
         if gap:
             if S.st(w) == 0 or not R.get('gap_require_local', True):
