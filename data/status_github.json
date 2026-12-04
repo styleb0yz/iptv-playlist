@@ -46867,9 +46867,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: FORBIDDEN",
 "drm": false,
-"ms": 342,
-"checked": "2026-11-26T03:03:34+00:00",
-"fails": 9
+"ms": 302,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 10
 },
 "https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8": {
 "ok": true,
@@ -53149,9 +53149,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 289,
-"checked": "2026-11-26T03:04:08+00:00",
-"fails": 7
+"ms": 319,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 8
 },
 "http://31.14.40.237:1935/live/Nabaa/playlist.m3u8": {
 "ok": false,
@@ -108009,13 +108009,13 @@
 "fails": 0
 },
 "https://live.skystream.in/live/kasaragodvsn/index.m3u8": {
-"ok": false,
-"height": 0,
-"reason": "HTTPError: HTTP Error 404: Not Found",
+"ok": true,
+"height": 576,
+"reason": "",
 "drm": false,
-"ms": 328,
-"checked": "2026-11-30T15:58:43+00:00",
-"fails": 5
+"ms": 1409,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
 },
 "https://live.skystream.in/live/krlatoday/index.m3u8": {
 "ok": false,
@@ -131740,5 +131740,464 @@
 "ms": 296,
 "checked": "2026-12-03T15:51:51+00:00",
 "fails": 1
+},
+"https://cdn.40mediagroup.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/mono.ts.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 149,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 0
+},
+"http://138.59.177.78:9999/play/a08q/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 534,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 0
+},
+"http://138.201.201.47/playlist.php?id=viasat_comedy": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 500: Internal Server Error",
+"drm": false,
+"ms": 277,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 1
+},
+"http://138.201.201.47/playlist.php?id=viasat_kino": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 500: Internal Server Error",
+"drm": false,
+"ms": 296,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 1
+},
+"http://138.201.201.47/playlist.php?id=viasat_action": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 500: Internal Server Error",
+"drm": false,
+"ms": 284,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 1
+},
+"http://138.201.201.47/playlist.php?id=viasat_world": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 500: Internal Server Error",
+"drm": false,
+"ms": 273,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 1
+},
+"http://186.33.57.100:8000/play/a2on/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 747,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a1t9/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 751,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a2r5/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 761,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a2po/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 777,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 0
+},
+"https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1001,
+"checked": "2026-12-04T09:19:36+00:00",
+"fails": 0
+},
+"https://tv.patefona.com/tv/live.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1032,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/cinemax/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1082,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/cctv/index.m3u8": {
+"ok": true,
+"height": 480,
+"reason": "",
+"drm": false,
+"ms": 1159,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1211,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1370,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a27a/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 750,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://live.agrotv.md/hls/agrotv/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1572,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://webtv.topwebhost.gr:3302/stream/play.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1549,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"http://185.121.1.163:8083/Kinoman/index.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 1601,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://live.busuioctv.md/hls/busuioctv/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1661,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://eu1.streams.gr:8081/choicetv/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1852,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1977,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 2001,
+"checked": "2026-12-04T09:19:37+00:00",
+"fails": 0
+},
+"https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 2076,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/dscience/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1093,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/eltrece/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1055,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/homehealth/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1200,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 963,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 2546,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 2628,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 2612,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://pro.free.hr:3887/live/pronewslive.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2981,
+"checked": "2026-12-04T09:19:38+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/hbopop/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1024,
+"checked": "2026-12-04T09:19:39+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 954,
+"checked": "2026-12-04T09:19:39+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1018,
+"checked": "2026-12-04T09:19:39+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/hbohd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1054,
+"checked": "2026-12-04T09:19:39+00:00",
+"fails": 0
+},
+"https://av.hellasnet.tv/rst/alf/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 3544,
+"checked": "2026-12-04T09:19:39+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1577,
+"checked": "2026-12-04T09:19:39+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1552,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1596,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/tnthd/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 967,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://dethich.pw/lamdong2/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 4296,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/tvchile/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1037,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://cdnbarinas.tvzamora.com/warner/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1036,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1759,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 4388,
+"checked": "2026-12-04T09:19:40+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1594,
+"checked": "2026-12-04T09:19:41+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1457,
+"checked": "2026-12-04T09:19:41+00:00",
+"fails": 0
+},
+"https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1572,
+"checked": "2026-12-04T09:19:41+00:00",
+"fails": 0
+},
+"https://stream.rcs.revma.com/9thenqqd2ncwv": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 33217,
+"checked": "2026-12-04T09:20:09+00:00",
+"fails": 0
 }
 }
