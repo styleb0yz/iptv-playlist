@@ -294,3 +294,59 @@ https://dsgtq5sngxkde.cloudfront.net/lifetime/index.m3u8
 # R8 (1 Des): CBS Sports Golazo Network dari Pluto, user konfirmasi gambar ada
 #EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us@SD" tvg-logo="" group-title="General",CBS Sports Golazo Network
 https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
+# R9 (3 Des): Metro TV dari frame 01 dan 02 yang dinilai user benar (dens.tv)
+#EXTINF:-1 tvg-id="MetroTV.id@SD" group-title="Indonesia Channels",Metro TV (Indonesia)
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+#EXTVLCOPT:http-referrer=http://dens.tv
+http://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8?app_type=web&userid=lite&chname=Metro_TV
+#EXTINF:-1 tvg-id="MetroTV.id@SD" group-title="Indonesia Channels",Metro TV (Indonesia)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
+# R10 (3 Des): pilihan user dari galeri3 (kebutuhan.py)
+#EXTINF:-1 tvg-id="RCTI.id@HD" group-title="Extra",RCTI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/rcti/index.m3u8
+#EXTINF:-1 tvg-id="SCTV.id@SD" group-title="Extra",SCTV
+#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
+http://gvisiontv2.channell.my.id/ch/id/oxy2.php/.m3u8?id=sctv
+#EXTINF:-1 tvg-id="Indosiar.id@HD" group-title="Extra",Indosiar HD
+#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
+http://gvisiontv2.channell.my.id/ch/id/oxy2.php/.m3u8?id=indosiar
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Extra",Animal Planet (United States) (720p)
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Extra",Animal Planet (United States) (720p)
+http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Extra",Animal Planet (United States) (720p)
+http://213.91.179.28:8000/play/a05r
+#EXTINF:-1 tvg-id="AnimalPlanet.us@East" group-title="Extra",Animal Planet (United States) (720p)
+http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East" group-title="Extra",Discovery Channel (United States) (1080p) [Geo-blocked]
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East" group-title="Extra",Discovery Channel (United States) (1080p) [Geo-blocked]
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East" group-title="Extra",Discovery Channel (United States) (1080p) [Geo-blocked]
+http://102.129.186.182:81/discovery/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East" group-title="Extra",Discovery Channel (United States) (1080p) [Geo-blocked]
+http://213.91.179.28:8000/play/a044
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East" group-title="Extra",Discovery Channel (United States) (1080p) [Geo-blocked]
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.us@East" group-title="Extra",Discovery Channel (United States) (1080p) [Geo-blocked]
+http://46.149.222.219:18002/discoverychannel
+#EXTINF:-1 tvg-id="NationalGeographic.us@HDEast" group-title="Extra",National Geographic (Mexico) (1080p)
+http://138.121.15.230:9002/NAT-GEO/index.m3u8
+#EXTINF:-1 tvg-id="NationalGeographic.us@HDEast" group-title="Extra",National Geographic (Czech Republic)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_ngc/playlist.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.us@HDEast" group-title="Extra",National Geographic Wild (Bulgaria)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
+http://213.91.179.28:8000/play/a0cu
+#EXTINF:-1 tvg-id="NationalGeographicWild.us@HDEast" group-title="Extra",National Geographic Wild (Czech Republic)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://88.212.15.50/live/test_ngw/playlist.m3u8
+#EXTINF:-1 tvg-id="NationalGeographicWild.us@HDEast" group-title="Extra",National Geographic Wild (Hungary)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://88.212.7.14/live/ngw_hun/index.m3u8
+# R11 (3 Des): Barca TV (astatv lewat dhanytv), lolos tes 1080p, tanpa frame, untuk dicoba di STB
+#EXTINF:-1 tvg-id="BarcaTV.es@SD" group-title="Extra",Barca TV
+https://astatv.karaa.web.id/api/s/5429.m3u8

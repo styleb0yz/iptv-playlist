@@ -230,7 +230,7 @@
 09 · Amerika · TV & Kabel,Paramount Network,ParamountNetwork.us@East,US,1080,,,
 09 · Amerika · TV & Kabel,MTV Live,MTVLive.us@SD,US,720,,,
 09 · Amerika · TV & Kabel,Comedy Central (United States) CA,ComedyCentral.us@CA,US,,,,ya
-09 · Amerika · TV & Kabel,Discovery Channel (United States) [BELUM],DiscoveryChannel.us@East,US,1080,,ya,
+09 · Amerika · TV & Kabel,Discovery Channel (United States),DiscoveryChannel.us@East,US,1080,,ya,
 09 · Amerika · TV & Kabel,Animal Planet (United States),AnimalPlanet.us@East,US,720,,,
 09 · Amerika · TV & Kabel,History (United States),History.us@East,US,720,,,
 09 · Amerika · TV & Kabel,CNN,CNN.us@SD,US,720,,,
@@ -327,8 +327,8 @@
 13 · Musik,Trace Africa [BELUM],TraceAfrica.fr@SD,FR,1080,,,
 13 · Musik,Classica,Classica.us@SD,US,720,,,ya
 13 · Musik,Deluxe Dance,DeluxeDance.de@SD,DE,1080,,,
-14 · Dokumenter & Sains,National Geographic (United States) HD East [MATI],NationalGeographic.us@HDEast,US,720,,,
-14 · Dokumenter & Sains,National Geographic Wild (United States) HD East [MATI],NationalGeographicWild.us@HDEast,US,720,,,
+14 · Dokumenter & Sains,National Geographic (United States) HD East,NationalGeographic.us@HDEast,US,720,,,
+14 · Dokumenter & Sains,National Geographic Wild (United States) HD East,NationalGeographicWild.us@HDEast,US,720,,,
 14 · Dokumenter & Sains,Discovery World,DiscoveryWorld.us@LatinAmerica,US,1080,,,
 14 · Dokumenter & Sains,Discovery Turbo (United States),DiscoveryTurbo.us@SD,US,720,,,
 14 · Dokumenter & Sains,BBC Earth US,BBCEarth.uk@US,UK,1080,,,
@@ -428,7 +428,7 @@
 09 · Amerika · TV & Kabel,Discovery Channel (United Kingdom) [MATI],DiscoveryChannel.uk@UK,UK,,,,
 09 · Amerika · TV & Kabel,History (Brazil) (720p) [MATI],History.br@SD,BR,,,,
 14 · Dokumenter & Sains,National Geographic (Mexico) (1080p) [MATI],NationalGeographic.mx@SD,MX,,,,
-14 · Dokumenter & Sains,National Geographic (United States) (720p) [BELUM],NationalGeographic.us@East,US,,,,
+14 · Dokumenter & Sains,National Geographic (United States) (720p),NationalGeographic.us@East,US,,,,
 12 · Anak & Kartun,Nick Jr. (India) (576p) [MATI],NickJr.in@SD,IN,,,,
 12 · Anak & Kartun,Nickelodeon (India) (576p) [MATI],Nickelodeon.in@SD,IN,,,,
 09 · Amerika · TV & Kabel,PBS (1080p) [Geo-blocked] [VPN],PBS.us@East,US,,,,

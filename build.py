@@ -229,7 +229,7 @@ def main():
     # --- draft: baris -> grup
     draft = list(csv.DictReader(open(a.draft, encoding='utf-8-sig', newline='')))
     entry_by_tvg = {}
-    for e in iptv:
+    for e in iptv + dh:
         entry_by_tvg.setdefault(e['tvg'].lower(), e)
     g_of = {id(e): k for k, ms in groups.items() for e in ms}
     gdraft, draft_missing, draft_dupe = {}, [], []
