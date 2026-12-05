@@ -12,7 +12,7 @@ ATTR = re.compile(r'\s*([\w-]+)="([^"]*)"')
 
 # ---------------------------------------------------------------- parsing
 def parse_extinf(line):
-    m = re.match(r'#EXTINF:\s*(-?[\d.]+)\s*', line)
+    m = re.match(r'#EXTINF:?\s*(-?[\d.]*)\s*', line)
     rest, pos, attrs = line[m.end():], 0, {}
     while True:
         a = ATTR.match(rest, pos)
