@@ -1984,9 +1984,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 45,
-"checked": "2026-12-01T07:23:58+00:00",
-"fails": 1
+"ms": 85,
+"checked": "2026-12-06T13:49:51+00:00",
+"fails": 2
 },
 "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8": {
 "ok": false,
@@ -97519,8 +97519,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 6137,
-"checked": "2026-12-03T15:29:24+00:00",
+"ms": 1503,
+"checked": "2026-12-06T13:49:52+00:00",
 "fails": 0
 },
 "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8": {
@@ -98239,9 +98239,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 1486,
-"checked": "2026-11-23T15:22:04+00:00",
-"fails": 10
+"ms": 853,
+"checked": "2026-12-06T13:49:54+00:00",
+"fails": 11
 },
 "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8": {
 "ok": false,
@@ -112050,13 +112050,13 @@
 "fails": 1
 },
 "https://astatv.karaa.web.id/api/s/341.m3u8": {
-"ok": false,
+"ok": true,
 "height": 0,
-"reason": "HTTPError: HTTP Error 502: Bad Gateway",
+"reason": "",
 "drm": false,
-"ms": 320,
-"checked": "2026-12-03T15:51:12+00:00",
-"fails": 1
+"ms": 3304,
+"checked": "2026-12-06T13:49:59+00:00",
+"fails": 0
 },
 "https://astatv.karaa.web.id/api/s/335.m3u8": {
 "ok": false,
@@ -112225,8 +112225,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 2516,
-"checked": "2026-11-27T03:16:15+00:00",
+"ms": 1888,
+"checked": "2026-12-06T13:49:59+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/417.m3u8": {
@@ -112519,11 +112519,11 @@
 },
 "https://astatv.karaa.web.id/api/s/2712.m3u8": {
 "ok": true,
-"height": 720,
+"height": 384,
 "reason": "",
 "drm": false,
-"ms": 2369,
-"checked": "2026-11-29T01:42:55+00:00",
+"ms": 1378,
+"checked": "2026-12-06T13:49:59+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/613.m3u8": {
@@ -115695,13 +115695,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/775.mpd": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
-"drm": true,
-"ms": 1924,
-"checked": "2026-12-03T15:28:56+00:00",
-"fails": 0
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 286,
+"checked": "2026-12-06T13:49:55+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/5134.mpd": {
 "ok": true,
@@ -115823,11 +115823,11 @@
 "https://astatv.karaa.web.id/api/s/333.m3u8": {
 "ok": false,
 "height": 0,
-"reason": "HTTPError: HTTP Error 502: Bad Gateway",
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
 "drm": false,
-"ms": 1741,
-"checked": "2026-12-03T15:51:12+00:00",
-"fails": 1
+"ms": 223,
+"checked": "2026-12-06T13:49:57+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/340.m3u8": {
 "ok": false,
@@ -115947,13 +115947,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/2873.mpd": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
-"drm": true,
-"ms": 3041,
-"checked": "2026-12-03T15:24:44+00:00",
-"fails": 0
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 251,
+"checked": "2026-12-06T13:49:52+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/2878.mpd": {
 "ok": true,
@@ -115967,11 +115967,11 @@
 "https://astatv.karaa.web.id/api/s/2874.mpd": {
 "ok": false,
 "height": 0,
-"reason": "HTTPError: HTTP Error 502: Bad Gateway",
-"drm": true,
-"ms": 280,
-"checked": "2026-12-03T15:51:33+00:00",
-"fails": 1
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 655,
+"checked": "2026-12-06T13:49:53+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/2880.mpd": {
 "ok": true,
@@ -116172,13 +116172,13 @@
 "fails": 1
 },
 "https://astatv.karaa.web.id/api/s/584.mpd": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
-"drm": true,
-"ms": 870,
-"checked": "2026-12-03T15:28:54+00:00",
-"fails": 0
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 274,
+"checked": "2026-12-06T13:49:54+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/5200.mpd": {
 "ok": true,
@@ -116208,13 +116208,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/4641.mpd": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
-"drm": true,
-"ms": 1813,
-"checked": "2026-12-03T15:29:08+00:00",
-"fails": 0
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 235,
+"checked": "2026-12-06T13:49:58+00:00",
+"fails": 1
 },
 "https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8": {
 "ok": true,
@@ -116397,13 +116397,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/7137.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
 "drm": true,
-"ms": 9319,
-"checked": "2026-12-03T15:24:52+00:00",
-"fails": 0
+"ms": 621,
+"checked": "2026-12-06T13:49:54+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/7095.m3u8": {
 "ok": false,
@@ -116626,9 +116626,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 424: Failed Dependency",
 "drm": false,
-"ms": 1029,
-"checked": "2026-12-03T15:25:53+00:00",
-"fails": 1
+"ms": 629,
+"checked": "2026-12-06T13:49:54+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/7126.m3u8": {
 "ok": true,
@@ -116730,13 +116730,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/7136.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
 "drm": true,
-"ms": 5430,
-"checked": "2026-12-03T15:26:17+00:00",
-"fails": 0
+"ms": 251,
+"checked": "2026-12-06T13:49:54+00:00",
+"fails": 1
 },
 "https://astatv.karaa.web.id/api/s/7232.m3u8": {
 "ok": true,
@@ -117139,9 +117139,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 424: Failed Dependency",
 "drm": false,
-"ms": 1861,
-"checked": "2026-12-03T15:27:38+00:00",
-"fails": 1
+"ms": 272,
+"checked": "2026-12-06T13:49:54+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/7183.m3u8": {
 "ok": true,
@@ -133027,5 +133027,68 @@
 "ms": 8001,
 "checked": "2026-12-06T01:50:51+00:00",
 "fails": 1
+},
+"https://tglmp02.akamaized.net/out/v1/f8119e31a0804f178a7d1f566d16600a/manifest.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 617,
+"checked": "2026-12-06T13:49:52+00:00",
+"fails": 0
+},
+"https://tglmp01.akamaized.net/out/v1/35baec6f2f1f47f89dde431d388d91ee/manifest.mpd": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 616,
+"checked": "2026-12-06T13:49:52+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/7035.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 300,
+"checked": "2026-12-06T13:49:55+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/6070.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 248,
+"checked": "2026-12-06T13:49:55+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/6087.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 248,
+"checked": "2026-12-06T13:49:56+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/6219.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 275,
+"checked": "2026-12-06T13:49:56+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/6730.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 3283,
+"checked": "2026-12-06T13:49:59+00:00",
+"fails": 0
 }
 }
