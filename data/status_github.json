@@ -14247,13 +14247,13 @@
 "fails": 1
 },
 "https://canalcoin.garjim.es/hls/directo.m3u8": {
-"ok": false,
+"ok": true,
 "height": 0,
-"reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+"reason": "",
 "drm": false,
-"ms": 233,
-"checked": "2026-11-21T12:55:56+00:00",
-"fails": 8
+"ms": 837,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
 },
 "https://stream.cvision.live/cvision_stream.m3u8": {
 "ok": false,
@@ -132640,5 +132640,392 @@
 "ms": 2806,
 "checked": "2026-12-05T18:45:14+00:00",
 "fails": 0
+},
+"https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 188,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 0
+},
+"https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 310,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 0
+},
+"https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 342,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 0
+},
+"https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 422,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 0
+},
+"https://edge.enhdtv.com/8220/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 463,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 0
+},
+"https://edge.enhdtv.com/conectatel/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 481,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 0
+},
+"https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 465,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 0
+},
+"http://138.201.201.47/playlist.php?id=suspilne-donbas": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 500: Internal Server Error",
+"drm": false,
+"ms": 235,
+"checked": "2026-12-06T01:50:35+00:00",
+"fails": 1
+},
+"https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 591,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 694,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 702,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://nimble.tuyapro.es/saltv/tv/playlist.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 766,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 791,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 797,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 799,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a2r7/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 807,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 865,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 867,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1019,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://dokagents.site/live/procinema/mono.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 523,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 1
+},
+"https://dokagents.site/live/digiworld/mono.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 526,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 1
+},
+"https://dokagents.site/live/primacomedy/mono.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 524,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 1
+},
+"https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 404: Not Found",
+"drm": false,
+"ms": 482,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 1
+},
+"https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1145,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://nimble.tuyapro.es/app/tv/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1149,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"http://194.213.121.1:4321/udp/228.0.3.174:1234": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1169,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"http://194.213.121.1:4321/udp/228.0.3.175:1234": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1169,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"http://194.213.121.1:4321/udp/228.0.3.173:1234": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1175,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1466,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1555,
+"checked": "2026-12-06T01:50:36+00:00",
+"fails": 0
+},
+"https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1669,
+"checked": "2026-12-06T01:50:37+00:00",
+"fails": 0
+},
+"https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1843,
+"checked": "2026-12-06T01:50:37+00:00",
+"fails": 0
+},
+"http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1905,
+"checked": "2026-12-06T01:50:37+00:00",
+"fails": 0
+},
+"https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 2048,
+"checked": "2026-12-06T01:50:37+00:00",
+"fails": 0
+},
+"https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 2223,
+"checked": "2026-12-06T01:50:37+00:00",
+"fails": 0
+},
+"https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2495,
+"checked": "2026-12-06T01:50:37+00:00",
+"fails": 0
+},
+"https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 3229,
+"checked": "2026-12-06T01:50:38+00:00",
+"fails": 0
+},
+"https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 3434,
+"checked": "2026-12-06T01:50:38+00:00",
+"fails": 0
+},
+"https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 4143,
+"checked": "2026-12-06T01:50:39+00:00",
+"fails": 0
+},
+"https://stream.ottlive.co.in/ctv/index.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 5282,
+"checked": "2026-12-06T01:50:40+00:00",
+"fails": 0
+},
+"https://31u.duckdns.org/hls/stream.m3u8": {
+"ok": true,
+"height": 480,
+"reason": "",
+"drm": false,
+"ms": 6290,
+"checked": "2026-12-06T01:50:41+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5398.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 7127,
+"checked": "2026-12-06T01:50:42+00:00",
+"fails": 0
+},
+"http://66.102.126.10:8000/play/a01e/index.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "URLError: <urlopen error timed out>",
+"drm": false,
+"ms": 8001,
+"checked": "2026-12-06T01:50:51+00:00",
+"fails": 1
 }
 }
