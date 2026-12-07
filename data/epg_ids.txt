@@ -35,7 +35,6 @@
 24NewsHD.pk@SD
 24TV.tr@SD
 250
-26
 2642
 2667
 2669
@@ -179,7 +178,6 @@
 5482
 5484
 5485
-5486
 5487
 5488
 5491
@@ -2205,7 +2203,6 @@ ItalianFishingTV.it@SD
 IuniorTV.it@SD
 JTV.id@Madiun
 JakTV.id
-JawaPosTV.id
 JawaPosTV.id@Jakarta
 JeddahRadio.sa@SD
 JiangsuTV.cn@SD
@@ -2255,7 +2252,6 @@ NET.id
 NHKWorldJapan.id
 NHKWorldPremium.id
 NTVUAEHD.ae@SD
-NickJr.id
 Nickelodeon.id
 NipponTV.jp@JOAXDTV
 NourTV.ae@SD
@@ -2274,7 +2270,6 @@ ROCKAction.id
 ROCKEntertainment.id
 RTV.id
 RabehSaqer.sa@HD
-Russia Today
 SCTV.id
 SMTV.id@SD
 SPOTV
@@ -2391,15 +2386,10 @@ auto.bloomberg.tv.australia
 auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
-auto.ccv4
 auto.cgtn
 auto.channel.44
 auto.channel.news.asia
-auto.channel.v
 auto.chroma.tv
-auto.cinemachi.action
-auto.cinemachi.kids
-auto.cinemachi.xtra
 auto.cnbc
 auto.cnn
 auto.cuba.vision
@@ -2409,7 +2399,6 @@ auto.dd.sports
 auto.dens.learning.knowledge
 auto.dhoho.tv
 auto.disney.jr.latin.america.576p
-auto.dubai.tv
 auto.dw.english
 auto.eurosport.1
 auto.eurosport.2
@@ -2445,8 +2434,6 @@ auto.nba.tv
 auto.new.kmovies
 auto.nickelodeon.junior.vision
 auto.okey
-auto.phoenix.chinese
-auto.phoenix.info
 auto.rai.italia
 auto.roll
 auto.romedy.now
@@ -2480,7 +2467,6 @@ auto.tvri.papua
 auto.tvri.riau
 auto.vtv
 auto.win.sports
-auto.xingkong
 auto.zee.news
 ava.family
 ava.series
@@ -2496,7 +2482,6 @@ bbc.earth.czechia
 beINSPORTSXTRA.us@SD
 beINSPORTSXTRAenEspanol.us@SD
 beINSports1.qa@France
-beINSportsXtraEspanol.us
 beInSports1.id
 beInSports2.id
 beInSports3.id
