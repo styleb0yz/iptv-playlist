@@ -14251,8 +14251,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 837,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 964,
+"checked": "2026-12-07T00:59:54+00:00",
 "fails": 0
 },
 "https://stream.cvision.live/cvision_stream.m3u8": {
@@ -91984,9 +91984,9 @@
 "height": 0,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "drm": false,
-"ms": 6,
-"checked": "2026-12-02T04:40:27+00:00",
-"fails": 18
+"ms": 36,
+"checked": "2026-12-07T00:59:58+00:00",
+"fails": 19
 },
 "https://amg00056-vevotv-vevo90saunz-samsungau-n6a0d.amagi.tv/playlist/amg00056-vevotv-vevo90saunz-samsungau/playlist.m3u8": {
 "ok": false,
@@ -101803,8 +101803,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 621,
-"checked": "2026-11-22T12:05:11+00:00",
+"ms": 797,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://d2lk5u59tns74c.cloudfront.net/out/v1/60ab07b02a2942498cdd81f045a625a1/index.m3u8": {
@@ -132646,8 +132646,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 188,
-"checked": "2026-12-06T01:50:35+00:00",
+"ms": 629,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8": {
@@ -132655,8 +132655,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 310,
-"checked": "2026-12-06T01:50:35+00:00",
+"ms": 761,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8": {
@@ -132664,8 +132664,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 342,
-"checked": "2026-12-06T01:50:35+00:00",
+"ms": 773,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8": {
@@ -132673,8 +132673,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 422,
-"checked": "2026-12-06T01:50:35+00:00",
+"ms": 462,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "https://edge.enhdtv.com/8220/index.m3u8": {
@@ -132682,8 +132682,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 463,
-"checked": "2026-12-06T01:50:35+00:00",
+"ms": 295,
+"checked": "2026-12-07T00:59:56+00:00",
 "fails": 0
 },
 "https://edge.enhdtv.com/conectatel/index.m3u8": {
@@ -132691,8 +132691,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 481,
-"checked": "2026-12-06T01:50:35+00:00",
+"ms": 379,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8": {
@@ -132700,26 +132700,26 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 465,
-"checked": "2026-12-06T01:50:35+00:00",
+"ms": 602,
+"checked": "2026-12-07T00:59:57+00:00",
 "fails": 0
 },
 "http://138.201.201.47/playlist.php?id=suspilne-donbas": {
-"ok": false,
-"height": 0,
-"reason": "HTTPError: HTTP Error 500: Internal Server Error",
+"ok": true,
+"height": 1080,
+"reason": "",
 "drm": false,
-"ms": 235,
-"checked": "2026-12-06T01:50:35+00:00",
-"fails": 1
+"ms": 2777,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
 },
 "https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 591,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1167,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8": {
@@ -132727,8 +132727,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 694,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 914,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8": {
@@ -132736,8 +132736,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 702,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 856,
+"checked": "2026-12-07T00:59:56+00:00",
 "fails": 0
 },
 "https://nimble.tuyapro.es/saltv/tv/playlist.m3u8": {
@@ -132745,8 +132745,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 766,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1023,
+"checked": "2026-12-07T00:59:57+00:00",
 "fails": 0
 },
 "http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8": {
@@ -132754,8 +132754,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 791,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1016,
+"checked": "2026-12-07T00:59:55+00:00",
 "fails": 0
 },
 "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8": {
@@ -132763,8 +132763,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 797,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1098,
+"checked": "2026-12-07T00:59:55+00:00",
 "fails": 0
 },
 "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8": {
@@ -132772,8 +132772,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 799,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 985,
+"checked": "2026-12-07T00:59:55+00:00",
 "fails": 0
 },
 "http://186.33.57.100:8000/play/a2r7/index.m3u8": {
@@ -132781,8 +132781,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 807,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 841,
+"checked": "2026-12-07T00:59:57+00:00",
 "fails": 0
 },
 "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8": {
@@ -132790,8 +132790,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 865,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 715,
+"checked": "2026-12-07T00:59:53+00:00",
 "fails": 0
 },
 "https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8": {
@@ -132799,8 +132799,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 867,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1662,
+"checked": "2026-12-07T00:59:54+00:00",
 "fails": 0
 },
 "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/playlist.m3u8": {
@@ -132808,8 +132808,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 1019,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 763,
+"checked": "2026-12-07T00:59:54+00:00",
 "fails": 0
 },
 "https://dokagents.site/live/procinema/mono.m3u8": {
@@ -132817,44 +132817,44 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 523,
-"checked": "2026-12-06T01:50:36+00:00",
-"fails": 1
+"ms": 675,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 2
 },
 "https://dokagents.site/live/digiworld/mono.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 526,
-"checked": "2026-12-06T01:50:36+00:00",
-"fails": 1
+"ms": 688,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 2
 },
 "https://dokagents.site/live/primacomedy/mono.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 524,
-"checked": "2026-12-06T01:50:36+00:00",
-"fails": 1
+"ms": 690,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 2
 },
 "https://servidor.islahostingla.com:3542/live/huelvaconecta3live.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 482,
-"checked": "2026-12-06T01:50:36+00:00",
-"fails": 1
+"ms": 703,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 2
 },
 "https://cdn.mediavisionuk.com:9000/jubbaldntv/index.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1145,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1785,
+"checked": "2026-12-07T00:59:57+00:00",
 "fails": 0
 },
 "https://nimble.tuyapro.es/app/tv/playlist.m3u8": {
@@ -132862,8 +132862,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 1149,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1507,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "http://194.213.121.1:4321/udp/228.0.3.174:1234": {
@@ -132871,8 +132871,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1169,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1229,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "http://194.213.121.1:4321/udp/228.0.3.175:1234": {
@@ -132880,8 +132880,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1169,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1229,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "http://194.213.121.1:4321/udp/228.0.3.173:1234": {
@@ -132889,8 +132889,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1175,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1221,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "https://v1.mediastreaming.ro/stream/hls/ploiestitv.m3u8": {
@@ -132898,8 +132898,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1466,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1628,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "https://panerextv.rudd-adhara.ts.net/hls/stream.m3u8": {
@@ -132907,8 +132907,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 1555,
-"checked": "2026-12-06T01:50:36+00:00",
+"ms": 1804,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8": {
@@ -132916,17 +132916,17 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1669,
-"checked": "2026-12-06T01:50:37+00:00",
+"ms": 2266,
+"checked": "2026-12-07T00:59:56+00:00",
 "fails": 0
 },
 "https://filmtvgroup.hopto.org:8080/NovosilkiTB/index.m3u8": {
 "ok": true,
-"height": 720,
+"height": 728,
 "reason": "",
 "drm": false,
-"ms": 1843,
-"checked": "2026-12-06T01:50:37+00:00",
+"ms": 2043,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
@@ -132934,8 +132934,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1905,
-"checked": "2026-12-06T01:50:37+00:00",
+"ms": 1830,
+"checked": "2026-12-07T00:59:59+00:00",
 "fails": 0
 },
 "https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8": {
@@ -132943,8 +132943,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 2048,
-"checked": "2026-12-06T01:50:37+00:00",
+"ms": 2698,
+"checked": "2026-12-07T00:59:55+00:00",
 "fails": 0
 },
 "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8": {
@@ -132952,53 +132952,53 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 2223,
-"checked": "2026-12-06T01:50:37+00:00",
+"ms": 2619,
+"checked": "2026-12-07T00:59:58+00:00",
 "fails": 0
 },
 "https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
+"reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 2495,
-"checked": "2026-12-06T01:50:37+00:00",
-"fails": 0
+"ms": 377,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 1
 },
 "https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 503: Service Unavailable",
 "drm": false,
-"ms": 3229,
-"checked": "2026-12-06T01:50:38+00:00",
-"fails": 0
+"ms": 979,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 1
 },
 "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 3434,
-"checked": "2026-12-06T01:50:38+00:00",
+"ms": 3688,
+"checked": "2026-12-07T01:00:01+00:00",
 "fails": 0
 },
 "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
+"reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 4143,
-"checked": "2026-12-06T01:50:39+00:00",
-"fails": 0
+"ms": 387,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 1
 },
 "https://stream.ottlive.co.in/ctv/index.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 5282,
-"checked": "2026-12-06T01:50:40+00:00",
+"ms": 2868,
+"checked": "2026-12-07T00:59:56+00:00",
 "fails": 0
 },
 "https://31u.duckdns.org/hls/stream.m3u8": {
@@ -133006,8 +133006,8 @@
 "height": 480,
 "reason": "",
 "drm": false,
-"ms": 6290,
-"checked": "2026-12-06T01:50:41+00:00",
+"ms": 2183,
+"checked": "2026-12-07T00:59:57+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/5398.m3u8": {
@@ -133015,8 +133015,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 7127,
-"checked": "2026-12-06T01:50:42+00:00",
+"ms": 5776,
+"checked": "2026-12-07T01:00:03+00:00",
 "fails": 0
 },
 "http://66.102.126.10:8000/play/a01e/index.m3u8": {
@@ -133024,9 +133024,9 @@
 "height": 0,
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
-"ms": 8001,
-"checked": "2026-12-06T01:50:51+00:00",
-"fails": 1
+"ms": 8008,
+"checked": "2026-12-07T01:00:08+00:00",
+"fails": 2
 },
 "https://tglmp02.akamaized.net/out/v1/f8119e31a0804f178a7d1f566d16600a/manifest.mpd": {
 "ok": true,
@@ -133090,5 +133090,788 @@
 "ms": 3283,
 "checked": "2026-12-06T13:49:59+00:00",
 "fails": 0
+},
+"https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 418,
+"checked": "2026-12-07T00:59:52+00:00",
+"fails": 0
+},
+"https://videoserver.tmcreativos.com:19360/hkbpjryheu/hkbpjryheu.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 745,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a1x9/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 866,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 901,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1008,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"https://flaskapihls-atv-avrupa-hd-trkvzlive.onrender.com/hls_stream/master.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 1175,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"http://92.5.166.217:3000/direct/1295685361": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1230,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/komedii-boeviki/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1248,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 352,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2746922057": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1482,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a1xa/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 855,
+"checked": "2026-12-07T00:59:53+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1283,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/2000s/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2042,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/70s/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2107,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"https://iptv.prosto.tv/ch171/index.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 2108,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 895,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"http://38.250.174.39:8199/play/a03o/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1459,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1253,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"https://5eaccbab48461.streamlock.net:1936/8222/8222/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1617,
+"checked": "2026-12-07T00:59:54+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/80s/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2600,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"https://cloudvideo.servers10.com:8081/8108/index.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 2696,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3097586562": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1279,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/priklyucheniya/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1607,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"http://186.33.57.100:8000/play/a2bk/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 837,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"https://live.aloreisdigilab.com/master.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 1632,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1249122834": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1724,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2052,
+"checked": "2026-12-07T00:59:55+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/anime/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1464,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/amoral/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1549,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/multfilmy/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1124,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1607,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"http://38.250.174.39:8199/play/a02y/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1552,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 2929,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3165750608": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1435,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/kitay/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1082,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 890,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"https://streaming.gitb.eus/hls/z.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1912,
+"checked": "2026-12-07T00:59:56+00:00",
+"fails": 0
+},
+"http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2030,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1978,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"http://38.250.174.39:8199/play/a03f/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1681,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8": {
+"ok": true,
+"height": 576,
+"reason": "",
+"drm": false,
+"ms": 926,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/detektivy/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1102,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/komedii/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1277,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"http://217.131.2.164:9999/stream/test/nickth/master.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1310,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/katastrofy/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1187,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/kriminal-film/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1587,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://laregionlive.flumotion.cloud/laregionlive/smil:channel1.smil/playlist.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 726,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1469,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 844,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://video.pppfan.com/hls/master.m3u8": {
+"ok": true,
+"height": 720,
+"reason": "",
+"drm": false,
+"ms": 1666,
+"checked": "2026-12-07T00:59:57+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2340,
+"checked": "2026-12-07T00:59:58+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2697,
+"checked": "2026-12-07T00:59:58+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/dlya-semi/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1359,
+"checked": "2026-12-07T00:59:58+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/epos/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1428,
+"checked": "2026-12-07T00:59:58+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/fentezi/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1256,
+"checked": "2026-12-07T00:59:58+00:00",
+"fails": 0
+},
+"https://freem3u.xyz/api/live/play.m3u8?vid=132": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 3837,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/nemeckoe/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1423,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1438,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5698.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 339,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/5692.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 357,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 1
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2646088747": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1362,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1382,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"https://freem3u.xyz/api/live/play.m3u8?vid=133": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 4547,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5744.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 343,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 1
+},
+"https://astatv.karaa.web.id/api/s/5710.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"drm": false,
+"ms": 345,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 1
+},
+"https://live.antenna-tv.com/gollivud-klassika/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1181,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/istoriya/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1278,
+"checked": "2026-12-07T00:59:59+00:00",
+"fails": 0
+},
+"https://freem3u.xyz/api/live/play.m3u8?vid=13": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 4970,
+"checked": "2026-12-07T01:00:00+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/uzhasy/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1467,
+"checked": "2026-12-07T01:00:00+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=937818566": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2411,
+"checked": "2026-12-07T01:00:00+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/komedii-uzhasov/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1517,
+"checked": "2026-12-07T01:00:00+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1257,
+"checked": "2026-12-07T01:00:00+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/detskoe/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 992,
+"checked": "2026-12-07T01:00:00+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1910,
+"checked": "2026-12-07T01:00:01+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/koreyskoe/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1421,
+"checked": "2026-12-07T01:00:01+00:00",
+"fails": 0
+},
+"https://freem3u.xyz/api/live/play.m3u8?vid=31": {
+"ok": true,
+"height": 1080,
+"reason": "",
+"drm": false,
+"ms": 4584,
+"checked": "2026-12-07T01:00:02+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=343931295": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1620,
+"checked": "2026-12-07T01:00:02+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/novinki/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1112,
+"checked": "2026-12-07T01:00:02+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/5697.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 4697,
+"checked": "2026-12-07T01:00:02+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/boevye-iskusstva/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 2552,
+"checked": "2026-12-07T01:00:03+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/mafiya/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 3208,
+"checked": "2026-12-07T01:00:03+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/noir/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1655,
+"checked": "2026-12-07T01:00:04+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/vesterny/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1185,
+"checked": "2026-12-07T01:00:04+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/voennye/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 1685,
+"checked": "2026-12-07T01:00:04+00:00",
+"fails": 0
+},
+"https://live.antenna-tv.com/monstry/index.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 7229,
+"checked": "2026-12-07T01:00:08+00:00",
+"fails": 0
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 503: Service Unavailable",
+"drm": false,
+"ms": 6778,
+"checked": "2026-12-07T01:00:11+00:00",
+"fails": 1
+},
+"https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 503: Service Unavailable",
+"drm": false,
+"ms": 6784,
+"checked": "2026-12-07T01:00:14+00:00",
+"fails": 1
 }
 }
