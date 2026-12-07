@@ -95,11 +95,33 @@ class Status:
 
     def __init__(self, local, github, exempt, min_fails=1):
         self.local, self.github, self.exempt, self.min_fails = local, github, set(exempt), min_fails
+        self.stale_hours = 48
+        self.now = datetime.datetime.now(datetime.timezone.utc)
+
+    def _t(self, x):
+        try:
+            t = datetime.datetime.fromisoformat(str(x).replace('Z', '+00:00'))
+        except (ValueError, TypeError):
+            return None
+        return t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)
+
+    def stale(self, e):
+        lr = self.local.get(e['url'], {})
+        t = self._t(lr.get('checked'))
+        return 1 if (lr.get('ok') and t and (self.now - t).total_seconds() > self.stale_hours * 3600) else 0
 
     def st(self, e):
         """0 lolos lokal, 1 belum dites, 2 gagal (dianggap mati)."""
-        l = self.local.get(e['url'], {}).get('ok')
-        if l is not None:          # tes di jaringan user selalu menang atas cek GitHub
+        lr = self.local.get(e['url'], {})
+        l = lr.get('ok')
+        if l is not None:          # tes di jaringan user menang atas cek GitHub, kecuali kegagalan GitHub yang lebih baru
+            if l:
+                g0 = self.github.get(e['url'], {})
+                if g0.get('ok') is False and g0.get('fails', 1) >= self.min_fails \
+                        and e['country'] not in self.exempt and not e['geo']:
+                    tl, tg = self._t(lr.get('checked')), self._t(g0.get('checked'))
+                    if tl and tg and tg > tl:
+                        return 2
             return 0 if l else 2
         g = self.github.get(e['url'], {})
         if g.get('ok') is False and g.get('fails', 1) >= self.min_fails \
@@ -114,7 +136,7 @@ class Status:
     def rank(self, e):
         # tes jalan > (DRM kalah) > resolusi > bukan Not 24/7 > bukan Geo-blocked > iptv-org > urutan
         pref = 0 if (e.get('origin') == 'extra:links_user.m3u' and (self.prefer_all or e.get('tvg', '').lower() in self.prefer)) else 1
-        return (self.st(e), e['drm'], pref, -self.res(e), e['n247'], e['geo'],
+        return (self.st(e), self.stale(e), e['drm'], pref, -self.res(e), e['n247'], e['geo'],
                 0 if e['src'] == 'iptv' else 1, e['order'])
 
 
@@ -159,6 +181,7 @@ def main():
 
     S.prefer = frozenset(str(x).lower() for x in (R.get('prefer_links_user') or []))
     S.prefer_all = os.environ.get('PREFER_ALL') == '1' or bool(R.get('prefer_links_user_semua'))
+    S.stale_hours = float(R.get('local_stale_hours', 48))
 
     # --- baca sumber
     iptv, bad1 = parse_m3u(a.index, 'iptv')

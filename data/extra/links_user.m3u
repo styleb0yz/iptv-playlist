@@ -393,3 +393,12 @@ https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
 https://dash2.antik.sk/stream/hisi_ngw/playlist_cbcs.mpd
+# R13 (6 Des): kartu 2 dan 5 cloudfront, 90p tapi channel benar (user), cadangan rotasi
+#EXTINF:-1 tvg-id="SCTV.id@SD" group-title="Extra",SCTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/sctv/index.m3u8
+#EXTINF:-1 tvg-id="Indosiar.id@HD" group-title="Extra",Indosiar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/indosiar/index.m3u8
