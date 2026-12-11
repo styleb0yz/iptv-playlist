@@ -10,9 +10,7 @@
 10TV.in@SD
 110
 111TV.it@SD
-1129
 113
-1130
 1157
 116
 117
@@ -51,6 +49,7 @@
 298
 2gb.sydney
 2tv
+30
 3008
 3009
 301
@@ -79,7 +78,6 @@
 312
 313
 314
-315
 316
 316Channel.sa@SD
 317
@@ -92,8 +90,10 @@
 333
 335
 337
+340
 341
 3446
+3488
 3489
 3557
 3589
@@ -1818,7 +1818,6 @@
 7146
 7147
 7148
-7149
 7150
 7151
 7152
@@ -1914,6 +1913,8 @@
 9XJhakaas.in@SD
 9XM.in@SD
 9XTashan.in@SD
+A1.ru@SD
+A2.ru@SD
 A2TV.tr@SD
 A2iTV.it@SD
 AB1.fr@SD
@@ -1944,6 +1945,8 @@ AadinathTV.in@SD
 AajKiKhabar.in@SD
 AajTak.in@HD
 AajTak.in@SD
+AakaashAath.in@SD
+AaryaaTV.in@SD
 AaseervathamTV.in@SD
 Aastha.in@HD
 Aastha.in@SD
@@ -1962,7 +1965,6 @@ Aflam.sa@SD
 Afontovo.ru@SD
 AfraFilm.ir@SD
 Africa24English.fr@SD
-AgroTV.tr@SD
 AhlulbaytTV.uk@SD
 AhsanTV.id@SD
 AirConnectTV.fr@SD
@@ -2059,6 +2061,7 @@ Boom.th@SD
 BoxHits.vn@SD
 BrideTV.ng@SD
 BuddyStar.id
+BuenisimaRadioTV.co@SD
 CBeebies.id
 CCM.id
 CGEntertainment.it@SD
@@ -2241,9 +2244,11 @@ RabehSaqer.sa@HD
 Reformed 21
 Russia Today
 SCTV.id
+SMTV.id@SD
 SPOTV
 SPOTV2.id
 SakuranboTV.jp@JOCYDTV
+SalamTV.id@SD
 SangajiTV.id@SD
 SindoNewsTV.id
 SoccerChannel.id
@@ -2255,7 +2260,7 @@ StaraTV.id@Parahyangan
 StudioUniversal.id
 Sukmaindera
 Superrix.id
-SurauTV.id@SD
+SurauTV.id
 Suria
 TNT Sports
 TRAVEL_AND_ADVENTURE
@@ -2263,7 +2268,6 @@ TRSport.it@SD
 TRT World
 TV5MondeAsia.fr@SD
 TV9Nusantara.id@SD
-TVMu.id
 TVRI.id
 TVTokyo.jp@JOTXDTV
 TVUYamagata.jp@JOWIDTV
@@ -2275,13 +2279,13 @@ Trans7.id
 TransTV.id
 Vasantham
 VisionPrime.id
-WarnerTVAsia.us@SD
 Weathernews.jp@SD
 YTSYamagataTV.jp@JOYIDTV
 ZooMoo.id
 a.r.canal.adventista
 aastha.kannada
 aastha.prime.1
+abhp.tv
 abn.afghanistan
 abn.africa
 abn.bible.movies
@@ -2301,6 +2305,7 @@ alien.nation.by.dust
 allblk.gems
 always.funny.videos
 amc.absolute.reality
+amc.europe
 amg.tv
 amou.yazid.tv
 andy.haryana
@@ -2350,8 +2355,11 @@ auto.cuba.vision
 auto.d.sports
 auto.dance.moms.24x7
 auto.dd.sports
+auto.dhoho.tv
+auto.dmi.tv
 auto.dw.english
 auto.fashion.tv
+auto.ficom.channel
 auto.fifa.toffee.direct.1080p
 auto.fitrah
 auto.fox.sports.1
@@ -2368,7 +2376,6 @@ auto.i.radio.jogja
 auto.jakarta.globenews.channel
 auto.jambi.tv
 auto.jr
-auto.jtv.vision
 auto.k.drama
 auto.lead
 auto.lingkartv
@@ -2380,6 +2387,7 @@ auto.mn
 auto.mnx
 auto.moji.tv
 auto.movies.now
+auto.muslim.tv
 auto.mystery.paranormal.geo
 auto.nba.tv
 auto.new.kmovies
@@ -2408,6 +2416,8 @@ auto.tsn.sports.5
 auto.tudn.sports
 auto.tv1
 auto.tv2
+auto.tv9.nu
+auto.tvmu
 auto.tvp.sports.poland
 auto.tvri.aceh
 auto.tvri.bali
@@ -2426,9 +2436,9 @@ ava.series
 avang.tv
 avto24
 baby.shark.tv
+babyfirst.spanish
 backstage
 balapan.hd
-balapan.international
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
@@ -2472,15 +2482,18 @@ i10003
 i10005
 i10010
 i10013
-i10019
 i10021
 i10023
 i10029
+i10032
 i10033
 i10035
 i10040
+i10042
 i10043
+i10047
 i10049
+i10052
 i10053
 i10057
 i10059
@@ -2514,6 +2527,7 @@ plex.tv.F1.Channel.plex
 plex.tv.MotoGP.Channel.plex
 positiv.tv
 powernation
+radar.tasikmalaya.tv
 ric
 shift.tv
 sts
