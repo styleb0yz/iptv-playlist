@@ -118,7 +118,8 @@ class Status:
             if l:
                 g0 = self.github.get(e['url'], {})
                 if g0.get('ok') is False and g0.get('fails', 1) >= self.min_fails \
-                        and e['country'] not in self.exempt and not e['geo']:
+                        and e['country'] not in self.exempt and not e['geo'] \
+                        and re.search('HTTP Error (404|410)\\b|Name or service not known|No address associated|Temporary failure in name resolution|Connection refused|playlist tanpa segmen|data cuma', str(g0.get('reason', ''))):
                     tl, tg = self._t(lr.get('checked')), self._t(g0.get('checked'))
                     if tl and tg and tg > tl:
                         return 2
