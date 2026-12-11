@@ -18896,8 +18896,8 @@
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
 "ms": 8008,
-"checked": "2026-12-06T16:37:33+00:00",
-"fails": 5
+"checked": "2026-12-11T19:16:22+00:00",
+"fails": 6
 },
 "https://edge-f.swagit.com/live/carlsbadca/live-3-a-1/playlist.m3u8": {
 "ok": true,
@@ -34429,9 +34429,9 @@
 "height": 0,
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
-"ms": 8008,
-"checked": "2026-12-06T16:39:44+00:00",
-"fails": 5
+"ms": 8007,
+"checked": "2026-12-11T19:16:22+00:00",
+"fails": 6
 },
 "https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8": {
 "ok": true,
@@ -104530,9 +104530,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Geoblock",
 "drm": false,
-"ms": 84,
-"checked": "2026-12-06T16:40:31+00:00",
-"fails": 11
+"ms": 110,
+"checked": "2026-12-11T19:16:07+00:00",
+"fails": 12
 },
 "http://proxy-v.rctiplus.id/live/GvisionTV/lifetime/index.m3u8": {
 "ok": false,
@@ -104557,9 +104557,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 195,
-"checked": "2026-12-06T16:46:25+00:00",
-"fails": 13
+"ms": 32,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 14
 },
 "https://amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8": {
 "ok": true,
@@ -104602,8 +104602,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 54807,
-"checked": "2026-12-02T04:42:11+00:00",
+"ms": 54705,
+"checked": "2026-12-11T19:17:00+00:00",
 "fails": 0
 },
 "https://az.tvstream.az/hls/stream9/index.m3u8": {
@@ -106771,9 +106771,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 38,
-"checked": "2026-12-06T16:44:23+00:00",
-"fails": 9
+"ms": 28,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 10
 },
 "https://dsgtq5sngxkde.cloudfront.net/trtw/index.m3u8": {
 "ok": false,
@@ -111559,8 +111559,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 3293,
-"checked": "2026-12-10T09:28:44+00:00",
+"ms": 4466,
+"checked": "2026-12-11T19:16:10+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/1130.m3u8": {
@@ -113962,9 +113962,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 66,
-"checked": "2026-12-06T16:35:39+00:00",
-"fails": 6
+"ms": 33,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 7
 },
 "https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8": {
 "ok": true,
@@ -113998,9 +113998,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 56,
-"checked": "2026-12-06T16:37:01+00:00",
-"fails": 6
+"ms": 30,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 7
 },
 "https://tv.daabaaru.bj/hls/live.m3u8": {
 "ok": true,
@@ -114052,9 +114052,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 53,
-"checked": "2026-12-06T16:38:57+00:00",
-"fails": 6
+"ms": 33,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 7
 },
 "http://46.244.99.71:8181/stream/18/index.m3u8": {
 "ok": true,
@@ -114079,9 +114079,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 42,
-"checked": "2026-12-06T16:39:34+00:00",
-"fails": 6
+"ms": 34,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 7
 },
 "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8": {
 "ok": true,
@@ -114093,22 +114093,22 @@
 "fails": 0
 },
 "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8": {
-"ok": false,
-"height": 0,
-"reason": "HTTPError: HTTP Error 403: Geoblock",
+"ok": true,
+"height": 720,
+"reason": "",
 "drm": false,
-"ms": 125,
-"checked": "2026-12-07T16:02:52+00:00",
-"fails": 2
+"ms": 949,
+"checked": "2026-12-11T19:16:07+00:00",
+"fails": 0
 },
 "https://dsgtq5sngxkde.cloudfront.net/lifetime/index.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 59,
-"checked": "2026-12-06T16:40:38+00:00",
-"fails": 6
+"ms": 27,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 7
 },
 "http://cloud.logichost.in:1935/live/malabarnews/index.m3u8": {
 "ok": true,
@@ -114142,9 +114142,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 41,
-"checked": "2026-12-07T16:09:53+00:00",
-"fails": 7
+"ms": 28,
+"checked": "2026-12-11T19:16:06+00:00",
+"fails": 8
 },
 "https://owncast.rudd-adhara.ts.net/hls/stream.m3u8": {
 "ok": false,
@@ -115510,8 +115510,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2262,
-"checked": "2026-12-10T09:25:02+00:00",
+"ms": 3228,
+"checked": "2026-12-11T19:16:09+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/399.m3u8": {
@@ -116590,8 +116590,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1753,
-"checked": "2026-12-08T23:54:11+00:00",
+"ms": 2303,
+"checked": "2026-12-11T19:16:08+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/7119.m3u8": {

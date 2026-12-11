@@ -10,6 +10,7 @@
 10TV.in@SD
 110
 111TV.it@SD
+1129
 113
 1157
 116
@@ -38,6 +39,7 @@
 2709
 2710
 2711
+2712
 2713
 2714
 2715
@@ -78,6 +80,7 @@
 312
 313
 314
+315
 316
 316Channel.sa@SD
 317
@@ -90,7 +93,6 @@
 333
 335
 337
-340
 341
 3446
 3488
@@ -1797,6 +1799,7 @@
 7116
 7117
 7119
+7121
 7123
 7125
 7126
@@ -1903,7 +1906,6 @@
 7TV.es@Jaen
 7TV.es@Jerez
 80sRewind.us@SD
-84
 8NTV.mx@SD
 90210.de@DACH
 92
@@ -1979,7 +1981,6 @@ AlHadath.sa@SD
 AlJazeera.qa@Arabic
 AlJazeera.qa@English
 AlMashhad.ae@SD
-AlQuranAlKareemTV.sa@SD
 AlRiyadhRadio.sa@SD
 AlSaudiyaAlaan.sa@SD
 AlShallalTV.ae@SD
@@ -2075,6 +2076,7 @@ CNBCIndonesia.id@SD
 CNNNews18.in@SD
 CNNj.jp@SD
 CaMauTV.vn@SD
+Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
@@ -2121,7 +2123,6 @@ EWTN
 EatNGo.id@SD
 Ent.id
 EsperiaTV.it@SD
-EtnaEspressoChannel.it@SD
 Euronews.id
 FGTV.kr@SD
 FIFAPlus.uk@English
@@ -2232,7 +2233,6 @@ Originals.id
 OutdoorChannel.id
 PONTV.id@SD
 PanoramaFM.sa@SD
-PlusMaisUm.br@HD
 PremierSports.ph@SD
 PremierSports2.ph@SD
 QVC.jp@SD
@@ -2260,7 +2260,7 @@ StaraTV.id@Parahyangan
 StudioUniversal.id
 Sukmaindera
 Superrix.id
-SurauTV.id
+SurauTV.id@SD
 Suria
 TNT Sports
 TRAVEL_AND_ADVENTURE
@@ -2277,8 +2277,10 @@ Thrill.hk@SD
 TraceSportStars.fr@HD
 Trans7.id
 TransTV.id
+UGTV.id@SD
 Vasantham
 VisionPrime.id
+WarnerTVAsia.us@SD
 Weathernews.jp@SD
 YTSYamagataTV.jp@JOYIDTV
 ZooMoo.id
@@ -2354,13 +2356,11 @@ auto.cnbc
 auto.cuba.vision
 auto.d.sports
 auto.dance.moms.24x7
-auto.dd.sports
 auto.dhoho.tv
 auto.dmi.tv
 auto.dw.english
 auto.fashion.tv
 auto.ficom.channel
-auto.fifa.toffee.direct.1080p
 auto.fitrah
 auto.fox.sports.1
 auto.fox.sports.1.alt
@@ -2436,7 +2436,6 @@ ava.series
 avang.tv
 avto24
 baby.shark.tv
-babyfirst.spanish
 backstage
 balapan.hd
 bbc.earth
@@ -2482,6 +2481,7 @@ i10003
 i10005
 i10010
 i10013
+i10020
 i10021
 i10023
 i10029
