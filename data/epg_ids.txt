@@ -12,6 +12,7 @@
 111TV.it@SD
 1129
 113
+1130
 1157
 116
 117
@@ -19,6 +20,7 @@
 158
 16AnnieIncinta.de@IT
 16tv.budapest
+1KZNTV.za@SD
 1almere.tv
 1tv
 1twente.tv
@@ -1821,6 +1823,7 @@
 7146
 7147
 7148
+7149
 7150
 7151
 7152
@@ -1915,8 +1918,6 @@
 9XJhakaas.in@SD
 9XM.in@SD
 9XTashan.in@SD
-A1.ru@SD
-A2.ru@SD
 A2TV.tr@SD
 A2iTV.it@SD
 AB1.fr@SD
@@ -1947,7 +1948,6 @@ AadinathTV.in@SD
 AajKiKhabar.in@SD
 AajTak.in@HD
 AajTak.in@SD
-AakaashAath.in@SD
 AaryaaTV.in@SD
 AaseervathamTV.in@SD
 Aastha.in@HD
@@ -1967,6 +1967,7 @@ Aflam.sa@SD
 Afontovo.ru@SD
 AfraFilm.ir@SD
 Africa24English.fr@SD
+AgroTV.tr@SD
 AhlulbaytTV.uk@SD
 AhsanTV.id@SD
 AirConnectTV.fr@SD
@@ -1981,7 +1982,6 @@ AlHadath.sa@SD
 AlJazeera.qa@Arabic
 AlJazeera.qa@English
 AlMashhad.ae@SD
-AlRiyadhRadio.sa@SD
 AlSaudiyaAlaan.sa@SD
 AlShallalTV.ae@SD
 AlSharqiyaMinKabla.ae@SD
@@ -2062,7 +2062,6 @@ Boom.th@SD
 BoxHits.vn@SD
 BrideTV.ng@SD
 BuddyStar.id
-BuenisimaRadioTV.co@SD
 CBeebies.id
 CCM.id
 CGEntertainment.it@SD
@@ -2084,6 +2083,7 @@ CanThoTV.vn@SD
 CanThoTV2.vn@SD
 Canale7.it@SD
 Canale8.it@SD
+CapeTownTV.za@SD
 CartoonNetwork.pk@SD
 CartoonNetworkAsia.sg@Thailand
 CasaItalia53.it@SD
@@ -2207,7 +2207,7 @@ MDTV.id
 MMoonbugKids.uk@SD
 MNCTV.id
 MTV.jp@SD
-MadaniTV.id@SD
+MadaniTV.id
 MagnaChannel.id
 MajidAlMohandis.sa@SD
 MakkahTV.sa@SD
@@ -2233,6 +2233,7 @@ Originals.id
 OutdoorChannel.id
 PONTV.id@SD
 PanoramaFM.sa@SD
+PlusMaisUm.br@HD
 PremierSports.ph@SD
 PremierSports2.ph@SD
 QVC.jp@SD
@@ -2297,7 +2298,6 @@ abnsat
 accdn
 activa.tv
 ada.tv
-ado.tv
 afarin.baxcha
 afrolandtv
 aghani.aghani.tv
@@ -2356,11 +2356,13 @@ auto.cnbc
 auto.cuba.vision
 auto.d.sports
 auto.dance.moms.24x7
+auto.dd.sports
 auto.dhoho.tv
 auto.dmi.tv
 auto.dw.english
 auto.fashion.tv
 auto.ficom.channel
+auto.fifa.toffee.direct.1080p
 auto.fitrah
 auto.fox.sports.1
 auto.fox.sports.1.alt
@@ -2376,6 +2378,7 @@ auto.i.radio.jogja
 auto.jakarta.globenews.channel
 auto.jambi.tv
 auto.jr
+auto.jtv.vision
 auto.k.drama
 auto.lead
 auto.lingkartv
@@ -2436,8 +2439,10 @@ ava.series
 avang.tv
 avto24
 baby.shark.tv
+babyfirst.spanish
 backstage
 balapan.hd
+balapan.international
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
