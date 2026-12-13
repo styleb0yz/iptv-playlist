@@ -3,7 +3,6 @@
 1.1.marafon
 1.1.ukraina
 10
-100.news
 1082
 1084
 1091
@@ -25,12 +24,12 @@
 1tv
 1twente.tv
 2.2
-216
 24
 24.kanal
 247BoxTV.ir@SD
 24News.in@SD
 24NewsHD.pk@SD
+24TV.tr@SD
 250
 26
 2642
@@ -102,7 +101,7 @@
 3557
 3589
 36.tv.huacho
-360.ru@SD
+360.tr@SD
 360News.ru@SD
 360tunebox
 365daysTV.ru@SD
@@ -785,6 +784,7 @@
 6097
 6098
 6099
+60DaysInbyAE.us@SD
 610
 6100
 6101
@@ -1522,6 +1522,7 @@
 6828
 6829
 6830
+6831
 6832
 6833
 6834
@@ -1792,7 +1793,6 @@
 7104
 7106
 7107
-7108
 7109
 7112
 7113
@@ -1823,7 +1823,6 @@
 7146
 7147
 7148
-7149
 7150
 7151
 7152
@@ -1908,7 +1907,6 @@
 7TV.es@Cordoba
 7TV.es@Jaen
 7TV.es@Jerez
-80sRewind.us@SD
 8NTV.mx@SD
 90210.de@DACH
 92
@@ -1943,11 +1941,12 @@ ATVAlanya.tr@SD
 ATVColombia.co@SD
 AWTV.br@HD
 AXN.id
-AXNAsia.sg@Vietnam
+AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
 AajTak.in@HD
 AajTak.in@SD
+AakaashAath.in@SD
 AaryaaTV.in@SD
 AaseervathamTV.in@SD
 Aastha.in@HD
@@ -1999,7 +1998,6 @@ AmarinTV.th@SD
 AmazonSat.br@SD
 AmericaTV.ar@SD
 AnGiangTV1.vn@SD
-AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
 Aneka
 AngelTV.in@Portuguese
@@ -2032,7 +2030,6 @@ AztecaUno.mx@SD
 AzzurraTV.it@SD
 BBC News
 BBCEarth.id
-BBCFirst.uk@Turkiye
 BBCFourCBeebies.uk@HD
 BBCNewsPashto.uk@HD
 BBCWorldNews.id
@@ -2062,6 +2059,7 @@ Boom.th@SD
 BoxHits.vn@SD
 BrideTV.ng@SD
 BuddyStar.id
+BuenisimaRadioTV.co@SD
 CBeebies.id
 CCM.id
 CGEntertainment.it@SD
@@ -2075,7 +2073,6 @@ CNBCIndonesia.id@SD
 CNNNews18.in@SD
 CNNj.jp@SD
 CaMauTV.vn@SD
-Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
@@ -2123,6 +2120,7 @@ EWTN
 EatNGo.id@SD
 Ent.id
 EsperiaTV.it@SD
+EtnaEspressoChannel.it@SD
 Euronews.id
 FGTV.kr@SD
 FIFAPlus.uk@English
@@ -2130,6 +2128,7 @@ FMITALIA.it@SD
 FOXNews.id
 FTV.tw@SD
 Fairuz.sa@HD
+Fatafeat.ae@SD
 FightSports.id
 FilAmTVNetwork.us@HD
 FoodTravel.id
@@ -2153,6 +2152,8 @@ HBOCinemax.id
 HBOFamily.id
 HITS Now.id
 HITS.sg@SD
+HLAODTV.kr@SD
+HLCGDTV.kr@SD
 HanacarakaTV.id
 History.id
 HitsMovies.id
@@ -2207,7 +2208,7 @@ MDTV.id
 MMoonbugKids.uk@SD
 MNCTV.id
 MTV.jp@SD
-MadaniTV.id
+MadaniTV.id@SD
 MagnaChannel.id
 MajidAlMohandis.sa@SD
 MakkahTV.sa@SD
@@ -2231,6 +2232,7 @@ NourTV.ae@SD
 NusantaraTV.id
 Originals.id
 OutdoorChannel.id
+PKTV.id@SD
 PONTV.id@SD
 PanoramaFM.sa@SD
 PlusMaisUm.br@HD
@@ -2298,6 +2300,7 @@ abnsat
 accdn
 activa.tv
 ada.tv
+ado.tv
 afarin.baxcha
 afrolandtv
 aghani.aghani.tv
@@ -2374,7 +2377,6 @@ auto.golf.channel
 auto.history.geo
 auto.home.crasher
 auto.i.radio.jakarta
-auto.i.radio.jogja
 auto.jakarta.globenews.channel
 auto.jambi.tv
 auto.jr
@@ -2441,8 +2443,6 @@ avto24
 baby.shark.tv
 babyfirst.spanish
 backstage
-balapan.hd
-balapan.international
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
@@ -2493,14 +2493,13 @@ i10029
 i10032
 i10033
 i10035
+i10037
 i10040
 i10042
 i10043
 i10047
 i10049
 i10052
-i10053
-i10057
 i10059
 i10102
 i10103
