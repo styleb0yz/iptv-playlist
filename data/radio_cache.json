@@ -3,7 +3,7 @@
 "name": "I-Radio Jakarta",
 "url": "http://stream.radiojar.com/4ywdgup3bnzuv",
 "logo": "",
-"votes": 17301,
+"votes": 17314,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -19,7 +19,7 @@
 "name": "Wijaya FM 103.5 FM Surabaya",
 "url": "http://wijayafm.onlivestreaming.net:9880/stream?",
 "logo": "https://radiowijayafm.com/wp-content/uploads/2017/10/favicon.png",
-"votes": 10152,
+"votes": 10160,
 "codec": "AAC+",
 "bitrate": 64
 },
@@ -27,7 +27,7 @@
 "name": "Retjo Buntung 99.4 FM",
 "url": "http://45.64.97.82:9940/",
 "logo": "",
-"votes": 9001,
+"votes": 9004,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -35,7 +35,7 @@
 "name": "CNN Indonesia",
 "url": "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8",
 "logo": "",
-"votes": 7366,
+"votes": 7376,
 "codec": "UNKNOWN",
 "bitrate": 384
 },
@@ -43,7 +43,7 @@
 "name": "Suara Muslim Surabaya",
 "url": "http://pu.klikhost.com:8052/",
 "logo": "",
-"votes": 6678,
+"votes": 6682,
 "codec": "MP3",
 "bitrate": 96
 },
@@ -51,7 +51,7 @@
 "name": "EL SHADDAI FM SOLO",
 "url": "http://shaddai.onlivestreaming.net:9130/live",
 "logo": "",
-"votes": 5820,
+"votes": 5822,
 "codec": "MP3",
 "bitrate": 48
 },
@@ -59,7 +59,7 @@
 "name": "V Radio",
 "url": "http://202.147.199.100:8000/;stream.nsv",
 "logo": "",
-"votes": 4413,
+"votes": 4415,
 "codec": "MP3",
 "bitrate": 256
 },
@@ -67,7 +67,7 @@
 "name": "RRI Pro 3 KBRN",
 "url": "https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3",
 "logo": "",
-"votes": 4296,
+"votes": 4301,
 "codec": "AAC+",
 "bitrate": 128
 },
@@ -75,7 +75,7 @@
 "name": "Iradio FM",
 "url": "http://n03.radiojar.com/4ywdgup3bnzuv",
 "logo": "https://iradiofm.com/wp-content/uploads/2022/08/favicon-newtra-150x150.png",
-"votes": 4181,
+"votes": 4186,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -83,7 +83,7 @@
 "name": "SB FM tembang kenangan",
 "url": "https://stream.zeno.fm/d16n50mkzhhvv",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsvhuPMFD_2DOKsTyBEUtR2KoFa56Xk0FU_Q&usqp=CAU",
-"votes": 3943,
+"votes": 3946,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -91,7 +91,7 @@
 "name": "Sindo Trijaya 104.6 FM Jakarta",
 "url": "http://202.147.199.101:8000/;stream.nsv",
 "logo": "http://www.mnctrijayafm.com/favicon.ico",
-"votes": 3919,
+"votes": 3921,
 "codec": "MP3",
 "bitrate": 96
 },
@@ -99,7 +99,7 @@
 "name": "M-Stream Indo",
 "url": "https://stream.zeno.fm/iln4upodbvuuv",
 "logo": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2F996bWxQ_VQRrXNPXFc0G4r6Y12RBOiwMSdcID72FM0g%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zLzBkNmYyNjMxLTZmMGItNDc2Ni1iMThmLThkMGMwNmQxMWQ4MC9pbWFnZS8_dXBkYXRlZD0xNjk4MzkyOTk3MDAw.webp&w=750&q=100",
-"votes": 3652,
+"votes": 3657,
 "codec": "AAC",
 "bitrate": 128
 },
@@ -107,7 +107,7 @@
 "name": "Dangdut2",
 "url": "https://stream.zeno.fm/vwhplynnpfjtv",
 "logo": "https://zeno.fm/favicon.ico",
-"votes": 3634,
+"votes": 3637,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -115,7 +115,7 @@
 "name": "Jak 101 FM",
 "url": "http://103.246.184.62:1935/noice_jakfm/jakfm/chunklist_w1246572933.m3u8",
 "logo": "https://jak101fm.com/wp-content/uploads/2020/08/cropped-logo-jak-bar-1-180x180.png",
-"votes": 3402,
+"votes": 3405,
 "codec": "UNKNOWN",
 "bitrate": 0
 },
@@ -123,7 +123,7 @@
 "name": "Suara Soneta",
 "url": "https://a2.siar.us//listen//suarasoneta//radio.mp3",
 "logo": "",
-"votes": 2934,
+"votes": 2935,
 "codec": "AAC",
 "bitrate": 48
 },
@@ -131,7 +131,7 @@
 "name": "Radio Sholawat",
 "url": "https://stream.zeno.fm/us5bsznu3rptv",
 "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbNBG5NvUTwrCiRWp7fuzobqInbh3431c_4w5a4pmNgEqbnH8QdWpGgaTR_QbkxfYcnVEWy_hbnbSTgR7IR9VoEQaNG_9N_1WXYebMMBfzWfs4IRdBqq-cn0pQyHBJZkRX7aMLpkdZptptTRD_r3On5JdkSuRMOFtUdXyjMOAnmGEASEd5nDBKWWVT9g/s320/radio%20sholawat.jpg",
-"votes": 2836,
+"votes": 2840,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -147,7 +147,7 @@
 "name": "RDI 97.1 FM Jakarta",
 "url": "http://202.147.199.99:8000/stream",
 "logo": "https://i.imgur.com/4abdtyl.jpeg",
-"votes": 2396,
+"votes": 2398,
 "codec": "MP3",
 "bitrate": 192
 },
@@ -155,7 +155,7 @@
 "name": "Hot 93.2 FM",
 "url": "http://103.246.184.62:1935/noice_hotfm/hotfm/chunklist_w167204702.m3u8",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTafsfnt77RQ7mCjBKKimH__-YITkokUF9bfQ&usqp=CAU",
-"votes": 2275,
+"votes": 2279,
 "codec": "UNKNOWN",
 "bitrate": 0
 },
@@ -163,7 +163,7 @@
 "name": "Andika FM Kediri",
 "url": "http://andikafm.onlivestreaming.net:1057/stream",
 "logo": "",
-"votes": 2124,
+"votes": 2127,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -171,7 +171,7 @@
 "name": "DJ BARU",
 "url": "https://stream.zeno.fm/iwcyhq56nwiuv",
 "logo": "",
-"votes": 1821,
+"votes": 1822,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -187,7 +187,7 @@
 "name": "Tarbiyah Sunnah",
 "url": "https://radioislamindonesia.com/tarbiyah.mp3",
 "logo": "",
-"votes": 1674,
+"votes": 1676,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -219,7 +219,7 @@
 "name": "101.4 FM I-Radio JAKARTA",
 "url": "https://stream.radiojar.com/4ywdgup3bnzuv?1739561339",
 "logo": "https://iradiofm.com/streaming-dontdelete/image/irad-vinyl.png",
-"votes": 1150,
+"votes": 1151,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -227,7 +227,7 @@
 "name": "Rama FM Bandung 104.7 FM",
 "url": "https://i.klikhost.com/8330/;",
 "logo": "https://ramafm.com/wp-content/uploads/2019/03/icon.png",
-"votes": 1131,
+"votes": 1132,
 "codec": "MP3",
 "bitrate": 48
 },
@@ -243,7 +243,7 @@
 "name": "Suara Giri FM",
 "url": "http://streaming.girifm.com:8010/;stream.nsv",
 "logo": "http://girifm.com/upload/theme/logo-suaragiri-fm-2.png",
-"votes": 1021,
+"votes": 1022,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -251,7 +251,7 @@
 "name": "Pejuang Kopi",
 "url": "https://stream.zeno.fm/sthgzynfcd0uv",
 "logo": "https://zeno.fm/_next/image/?url=https%3A%2F%2Fimages.zeno.fm%2FsOfjIWRv4-5ZrxZ8IQTZ4VNWGwiL9yNhOdFDQEUe1nQ%2Frs%3Afit%3A240%3A240%2Fg%3Ace%3A0%3A0%2FaHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURRX1BTWHBRZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRdk1EZzhBa01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NjE2OTIwMTUwMDA.webp&w=750&q=100",
-"votes": 923,
+"votes": 925,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -259,7 +259,7 @@
 "name": "Gen 98.7 FM Jakarta",
 "url": "http://103.246.184.62:1935/noice_genfm/genfm/chunklist.m3u8",
 "logo": "https://static.mytuner.mobi/media/tvos_radios/k9kKLX6VTr.png",
-"votes": 911,
+"votes": 914,
 "codec": "UNKNOWN",
 "bitrate": 0
 },
@@ -267,7 +267,7 @@
 "name": "PARAMUDA Radio Bandung",
 "url": "https://i.klikhost.com/8332/;",
 "logo": "https://www.paramudaradio.com/images/LOGO-PARAMUDA.png",
-"votes": 801,
+"votes": 803,
 "codec": "MP3",
 "bitrate": 96
 },
@@ -275,7 +275,7 @@
 "name": "Imelda FM",
 "url": "https://server.radioimeldafm.co.id:8030/imeldafm",
 "logo": "",
-"votes": 794,
+"votes": 795,
 "codec": "MP3",
 "bitrate": 160
 },
@@ -291,7 +291,7 @@
 "name": "iSWARA JAKARTA",
 "url": "https://stream.radiojar.com/4ywdgup3bnzuv",
 "logo": "https://assets-static.iswaranetwork.com/2025/03/PLAYER-ISWARA-2025-COVER.jpg",
-"votes": 766,
+"votes": 769,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -299,7 +299,7 @@
 "name": "Suara Muslim Surabaya",
 "url": "http://pu.klikhost.com:8052/stream/1/",
 "logo": "",
-"votes": 713,
+"votes": 714,
 "codec": "MP3",
 "bitrate": 96
 },
@@ -315,7 +315,7 @@
 "name": "Alternatif radio jakarta",
 "url": "https://void.idserverhost.com/8016/stream",
 "logo": "https://tokopemancar99.blogspot.com/2022/09/live-streaming-alternatif-radio.html",
-"votes": 689,
+"votes": 690,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -323,7 +323,7 @@
 "name": "Mustang 88.0 FM",
 "url": "http://103.246.184.62:1935/noice_mustangfm/mustangfm/chunklist.m3u8",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wjuHNFe5weSdEoU0L1uq2LrEuzJOKAAHkw&usqp=CAU",
-"votes": 663,
+"votes": 664,
 "codec": "UNKNOWN",
 "bitrate": 0
 },
@@ -339,7 +339,7 @@
 "name": "Elgangga FM",
 "url": "https://b.alhastream.com:5140/radio",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDf5Vp1kWiJseC9HkXtRf2tJGK8J2FXPpGlL4N1AkdXY2wvCOl04pEXHI&s=10",
-"votes": 633,
+"votes": 634,
 "codec": "AAC",
 "bitrate": 48
 },
@@ -347,7 +347,7 @@
 "name": "RASIKA FM USA SEMARANG",
 "url": "https://svara-stream.radioddns.net/rasikafm_stereo",
 "logo": "",
-"votes": 630,
+"votes": 632,
 "codec": "MP3",
 "bitrate": 0
 },
@@ -355,7 +355,7 @@
 "name": "SmartRadio Indonesia",
 "url": "http://radio.forumcerdas.net:8000/",
 "logo": "https://i0.wp.com/www.forumcerdas.net/wp-content/uploads/2021/04/cropped-SmartRadio.jpg?fit=192%2C192",
-"votes": 588,
+"votes": 589,
 "codec": "AAC+",
 "bitrate": 32
 },
@@ -363,7 +363,7 @@
 "name": "PT. Radio Elshinta",
 "url": "https://stream-ssl.arenastreaming.com:8000/jakarta",
 "logo": "",
-"votes": 555,
+"votes": 556,
 "codec": "MP3",
 "bitrate": 64
 },
@@ -371,7 +371,7 @@
 "name": "Radio Losta FM Blitar 89.2 MHz",
 "url": "https://stream.zeno.fm/ar3nv92ahfhvv",
 "logo": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIEzZXn0s9WCJ5CxIaN_bhoC7eRPHm5CGM7S2a9mwUnXf9FfZXb6f1MugDmsgp7cSIuS2bbYTzbhbztqZwY_zb8xPoH8H2VOzhQ1QAipp5jLAaj8uj4syCnbuE4ruW_h9SkBtytcHduk13/s1600/WhatsApp+Image+2020-02-01+at+07.07.40.jpeg",
-"votes": 536,
+"votes": 537,
 "codec": "MP3",
 "bitrate": 96
 },
@@ -379,7 +379,7 @@
 "name": "hard rock FM surabaya",
 "url": "https://n0c.radiojar.com/yg8ne2v80k8uv",
 "logo": "",
-"votes": 527,
+"votes": 528,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -395,7 +395,7 @@
 "name": "Mettaswara Indonesia",
 "url": "https://mettaswara.com:8700/indo",
 "logo": "https://cdn.onlineradiobox.com/img/l/9/112609.v10.png",
-"votes": 515,
+"votes": 516,
 "codec": "AAC",
 "bitrate": 64
 },
@@ -435,7 +435,7 @@
 "name": "Mettaswara Dangdut",
 "url": "https://mettaswara.com:8700/d4d",
 "logo": "",
-"votes": 456,
+"votes": 459,
 "codec": "AAC",
 "bitrate": 64
 },
@@ -443,9 +443,17 @@
 "name": "Ronggohadi 97.8 FM Lamongan",
 "url": "https://c3.siar.us/proxy/ronggohadifm/stream",
 "logo": "https://www.ronggohadi.com/favicon.ico",
-"votes": 434,
+"votes": 435,
 "codec": "AAC+",
 "bitrate": 32
+},
+{
+"name": "Rodja Bandung 104.3 FM",
+"url": "https://radioislamindonesia.com/rodja-bandung.mp3",
+"logo": "https://rodjabandung.com/site/wp-content/uploads/2021/10/favicon.png",
+"votes": 412,
+"codec": "MP3",
+"bitrate": 128
 },
 {
 "name": "Loker Musik Indonesia",
@@ -454,14 +462,6 @@
 "votes": 412,
 "codec": "AAC",
 "bitrate": 64
-},
-{
-"name": "Rodja Bandung 104.3 FM",
-"url": "https://radioislamindonesia.com/rodja-bandung.mp3",
-"logo": "https://rodjabandung.com/site/wp-content/uploads/2021/10/favicon.png",
-"votes": 411,
-"codec": "MP3",
-"bitrate": 128
 },
 {
 "name": "trax fm semarang",
@@ -480,6 +480,14 @@
 "bitrate": 64
 },
 {
+"name": "Mettaswara Indo 2000",
+"url": "https://mettaswara.com:8700//indo00",
+"logo": "https://static.mytuner.mobi/media/radios-150px/119/mettaswara-indo-2000.117802d9.png",
+"votes": 388,
+"codec": "AAC",
+"bitrate": 64
+},
+{
 "name": "Kis 95.1 FM",
 "url": "http://103.246.184.62:1935/noice_kisfm/kisfm/chunklist_w1678859544.m3u8",
 "logo": "https://kis951fm.com/assets/img/favicon.ico",
@@ -488,18 +496,10 @@
 "bitrate": 0
 },
 {
-"name": "Mettaswara Indo 2000",
-"url": "https://mettaswara.com:8700//indo00",
-"logo": "https://static.mytuner.mobi/media/radios-150px/119/mettaswara-indo-2000.117802d9.png",
-"votes": 387,
-"codec": "AAC",
-"bitrate": 64
-},
-{
 "name": "RRI Pro1 Banjarmasin",
 "url": "https://stream-node0.rri.co.id/streaming/19/9019/rribanjarmasinpro1.mp3",
 "logo": "https://www.rri.co.id/assets/images/favicon-rri.ico",
-"votes": 374,
+"votes": 375,
 "codec": "AAC+",
 "bitrate": 64
 },
@@ -507,25 +507,25 @@
 "name": "Radio Rodja 756 AM & 100.1 FM",
 "url": "http://live2.radiorodja.com:8000/;stream.mp3",
 "logo": "",
-"votes": 370,
+"votes": 371,
 "codec": "MP3",
 "bitrate": 32
-},
-{
-"name": "Radio Dahlia FM",
-"url": "https://svara-stream.radioddns.net/bandung_dahliafm",
-"logo": "",
-"votes": 355,
-"codec": "MP3",
-"bitrate": 128
 },
 {
 "name": "Delta FM",
 "url": "https://stream.rcs.revma.com/k02rmq48kxcwv",
 "logo": "https://static2.mytuner.mobi/media/tvos_radios/854/delta-fm.57e81899.png",
-"votes": 354,
+"votes": 358,
 "codec": "AAC",
 "bitrate": 0
+},
+{
+"name": "Radio Dahlia FM",
+"url": "https://svara-stream.radioddns.net/bandung_dahliafm",
+"logo": "",
+"votes": 356,
+"codec": "MP3",
+"bitrate": 128
 },
 {
 "name": "Tidar Sakti FM Batu",
@@ -547,7 +547,7 @@
 "name": "Fress FM",
 "url": "http://streaming.fressfm.com:11185/stream",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOM4Hu71atAn0HP-2Ye-TYCceB3QTwwXM2FA&usqp=CAU",
-"votes": 332,
+"votes": 333,
 "codec": "AAC+",
 "bitrate": 96
 },
@@ -632,20 +632,20 @@
 "bitrate": 32
 },
 {
+"name": "Mettaswara DhutKop Remix",
+"url": "https://mettaswara.com:8700/mix",
+"logo": "https://cdn.onlineradiobox.com/img/l/6/128386.v10.png",
+"votes": 265,
+"codec": "AAC",
+"bitrate": 64
+},
+{
 "name": "Radio Indah Siar Cirebon",
 "url": "https://az2.radioislam.my.id:8150/;stream.nsv",
 "logo": "https://i0.wp.com/www.salafycirebon.com/wp-content/uploads/2017/10/cropped-logo-sccom8.png?fit=180%2c180&#038;ssl=1",
 "votes": 264,
 "codec": "AAC+",
 "bitrate": 32
-},
-{
-"name": "Mettaswara DhutKop Remix",
-"url": "https://mettaswara.com:8700/mix",
-"logo": "https://cdn.onlineradiobox.com/img/l/6/128386.v10.png",
-"votes": 264,
-"codec": "AAC",
-"bitrate": 64
 },
 {
 "name": "Akurat FM Solo",
@@ -672,19 +672,19 @@
 "bitrate": 24
 },
 {
+"name": "RRI Pro 1 Bandung",
+"url": "https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro1.mp3",
+"logo": "",
+"votes": 248,
+"codec": "AAC+",
+"bitrate": 128
+},
+{
 "name": "PTPN Solo",
 "url": "https://ssg.streamingmurah.com:8040/stream",
 "logo": "https://ptpnradio.com/open/wp-content/uploads/2020/01/PTPNlogo.png",
 "votes": 248,
 "codec": "MP3",
-"bitrate": 128
-},
-{
-"name": "RRI Pro 1 Bandung",
-"url": "https://stream-node0.rri.co.id/streaming/15/9015/rribandungpro1.mp3",
-"logo": "",
-"votes": 247,
-"codec": "AAC+",
 "bitrate": 128
 },
 {
@@ -731,7 +731,7 @@
 "name": "Radio Elshinta Bandung",
 "url": "https://stream-ssl.arenastreaming.com:8005/bandung",
 "logo": "",
-"votes": 232,
+"votes": 233,
 "codec": "MP3",
 "bitrate": 96
 },
@@ -755,9 +755,25 @@
 "name": "Gen 103.1 FM Surabaya New",
 "url": "http://103.246.184.62:1935/noice_genfmsby/gensbyic.stream/playlist.m3u8",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBaJEd4HJ1LVG9gxSWGfxrM-MfLrMsXakCWwO8CZ8MBTuIbQv2EP-gdJc&s=10",
-"votes": 218,
+"votes": 219,
 "codec": "AAC",
 "bitrate": 42
+},
+{
+"name": "FeMale Radio",
+"url": "https://stream.rcs.revma.com/9thenqqd2ncwv",
+"logo": "https://cdn.onlineradiobox.com/img/l/6/60996.v19.png",
+"votes": 218,
+"codec": "AAC",
+"bitrate": 0
+},
+{
+"name": "Bahana FM Ngawi",
+"url": "http://bahanafm.onlivestreaming.net:10450/live",
+"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQyyuhJ7WoyN_ccyGvIjCT2qUBtBNGzVlkA&usqp=CAU",
+"votes": 217,
+"codec": "AAC+",
+"bitrate": 32
 },
 {
 "name": "Prambors FM",
@@ -768,33 +784,17 @@
 "bitrate": 0
 },
 {
-"name": "Bahana FM Ngawi",
-"url": "http://bahanafm.onlivestreaming.net:10450/live",
-"logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQyyuhJ7WoyN_ccyGvIjCT2qUBtBNGzVlkA&usqp=CAU",
-"votes": 216,
-"codec": "AAC+",
-"bitrate": 32
-},
-{
 "name": "Mettaswara Relax",
 "url": "https://mettaswara.com:8700//metta",
 "logo": "https://static.mytuner.mobi/media/tvos_radios/3cvLu6e8Dg.jpg",
-"votes": 215,
+"votes": 216,
 "codec": "AAC",
 "bitrate": 64
 },
 {
-"name": "FeMale Radio",
-"url": "https://stream.rcs.revma.com/9thenqqd2ncwv",
-"logo": "https://cdn.onlineradiobox.com/img/l/6/60996.v19.png",
-"votes": 215,
-"codec": "AAC",
-"bitrate": 0
-},
-{
-"name": "Radio ANDIKA",
-"url": "https://r5.siar.us:1057/andikafm",
-"logo": "",
+"name": "Bandung Death Metal Syndicate",
+"url": "https://stream.zeno.fm/t9wdzppre5zuv",
+"logo": "https://i0.wp.com/metallagi.com/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-31-at-11.44.37.jpeg?w=720",
 "votes": 215,
 "codec": "MP3",
 "bitrate": 128
