@@ -98761,8 +98761,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 32395,
-"checked": "2026-12-12T06:32:41+00:00",
+"ms": 32125,
+"checked": "2026-12-16T15:34:05+00:00",
 "fails": 0
 },
 "http://streaming.bahterayudhafm.com:8050/;rojer.mp3": {
@@ -99144,13 +99144,13 @@
 "fails": 0
 },
 "https://r5.siar.us:1057/andikafm": {
-"ok": false,
+"ok": true,
 "height": 0,
-"reason": "URLError: <urlopen error timed out>",
+"reason": "",
 "drm": false,
-"ms": 8018,
-"checked": "2026-12-14T04:26:44+00:00",
-"fails": 1
+"ms": 33570,
+"checked": "2026-12-16T15:34:06+00:00",
+"fails": 0
 },
 "https://mettaswara.com:8700/indo": {
 "ok": false,
@@ -111703,8 +111703,8 @@
 "height": 240,
 "reason": "",
 "drm": false,
-"ms": 3095,
-"checked": "2026-12-14T04:09:07+00:00",
+"ms": 5892,
+"checked": "2026-12-16T15:33:39+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/5197.m3u8": {
@@ -115834,9 +115834,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 424: Failed Dependency",
 "drm": false,
-"ms": 2485,
-"checked": "2026-12-11T06:33:52+00:00",
-"fails": 1
+"ms": 827,
+"checked": "2026-12-16T15:33:38+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/2709.m3u8": {
 "ok": true,
@@ -138292,5 +138292,14 @@
 "ms": 798,
 "checked": "2026-12-16T01:12:47+00:00",
 "fails": 1
+},
+"https://astatv.karaa.web.id/api/s/i10029.m3u8": {
+"ok": true,
+"height": 360,
+"reason": "",
+"drm": false,
+"ms": 3761,
+"checked": "2026-12-16T15:33:37+00:00",
+"fails": 0
 }
 }
