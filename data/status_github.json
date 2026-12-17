@@ -1984,9 +1984,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 117,
-"checked": "2026-12-07T16:35:03+00:00",
-"fails": 3
+"ms": 112,
+"checked": "2026-12-17T11:10:41+00:00",
+"fails": 4
 },
 "https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8": {
 "ok": false,
@@ -98122,18 +98122,18 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 964,
-"checked": "2026-11-27T03:15:45+00:00",
-"fails": 13
+"ms": 941,
+"checked": "2026-12-17T11:10:43+00:00",
+"fails": 14
 },
 "https://cdn10jtedge.indihometv.com/atm/DASH/hbohits/manifest.mpd": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 1030,
-"checked": "2026-11-27T03:15:44+00:00",
-"fails": 13
+"ms": 946,
+"checked": "2026-12-17T11:10:43+00:00",
+"fails": 14
 },
 "https://cdn10jtedge.indihometv.com/atm/DASH/hbo/manifest.mpd": {
 "ok": false,
@@ -98239,9 +98239,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 958,
-"checked": "2026-12-07T16:35:09+00:00",
-"fails": 12
+"ms": 1023,
+"checked": "2026-12-17T11:10:44+00:00",
+"fails": 13
 },
 "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8": {
 "ok": false,
@@ -98570,11 +98570,11 @@
 "https://tv.ngebutz.my.id:443/play/55c8cVrvhcFPEgTjgh2C80nmAc3kfgfnlJ4q2odTO7M/ts": {
 "ok": false,
 "height": 0,
-"reason": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+"reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "drm": false,
-"ms": 8898,
-"checked": "2026-11-26T14:13:28+00:00",
-"fails": 5
+"ms": 120,
+"checked": "2026-12-17T11:10:41+00:00",
+"fails": 6
 },
 "https://live.nagaswarafm.com:9900/stream": {
 "ok": false,
@@ -100053,13 +100053,13 @@
 "fails": 1
 },
 "https://op-flashcon-digdayahd-1.dens.tv/h/h18/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 3746,
-"checked": "2026-11-24T04:55:06+00:00",
-"fails": 0
+"ms": 3107,
+"checked": "2026-12-17T11:10:48+00:00",
+"fails": 1
 },
 "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8": {
 "ok": false,
@@ -111609,13 +111609,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/3488.m3u8": {
-"ok": false,
-"height": 0,
-"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"ok": true,
+"height": 1080,
+"reason": "",
 "drm": false,
-"ms": 2767,
-"checked": "2026-12-14T04:24:50+00:00",
-"fails": 1
+"ms": 16703,
+"checked": "2026-12-17T11:10:58+00:00",
+"fails": 0
 },
 "https://astatv.karaa.web.id/api/s/653.m3u8": {
 "ok": true,
@@ -112144,8 +112144,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1980,
-"checked": "2026-12-16T01:12:49+00:00",
+"ms": 4636,
+"checked": "2026-12-17T11:10:46+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/430.m3u8": {
@@ -133033,18 +133033,18 @@
 "height": 0,
 "reason": "IncompleteRead: IncompleteRead(1805 bytes read)",
 "drm": false,
-"ms": 83,
-"checked": "2026-12-07T16:39:09+00:00",
-"fails": 1
+"ms": 62,
+"checked": "2026-12-17T11:10:42+00:00",
+"fails": 2
 },
 "https://tglmp01.akamaized.net/out/v1/35baec6f2f1f47f89dde431d388d91ee/manifest.mpd": {
 "ok": false,
 "height": 0,
 "reason": "IncompleteRead: IncompleteRead(1807 bytes read)",
 "drm": false,
-"ms": 89,
-"checked": "2026-12-07T16:39:09+00:00",
-"fails": 1
+"ms": 39,
+"checked": "2026-12-17T11:10:42+00:00",
+"fails": 2
 },
 "https://astatv.karaa.web.id/api/s/7035.m3u8": {
 "ok": true,
@@ -133087,8 +133087,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 3946,
-"checked": "2026-12-07T16:19:25+00:00",
+"ms": 7442,
+"checked": "2026-12-17T11:10:49+00:00",
 "fails": 0
 },
 "https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8": {
@@ -138849,6 +138849,15 @@
 "drm": false,
 "ms": 1267,
 "checked": "2026-12-17T01:43:55+00:00",
+"fails": 0
+},
+"https://astatv.karaa.web.id/api/s/6944.m3u8": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 4673,
+"checked": "2026-12-17T11:10:46+00:00",
 "fails": 0
 }
 }
