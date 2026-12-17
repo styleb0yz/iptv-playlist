@@ -2,7 +2,6 @@
 1.1.international.hd
 1.1.marafon
 1.1.ukraina
-100.news
 1082
 10TV.in@SD
 110
@@ -12,6 +11,7 @@
 116
 117
 119
+13SiamThai.th@SD
 13emeRue.fr@SD
 15PlusMusic.ru@HD
 16AnnieIncinta.de@IT
@@ -44,7 +44,6 @@
 2716
 2717
 2719
-28.kanala
 298
 2gb.sydney
 2tv
@@ -97,7 +96,6 @@
 3589
 36.tv.huacho
 360.tr@SD
-360News.ru@SD
 360tunebox
 365daysTV.ru@SD
 398
@@ -105,7 +103,6 @@
 3ABNFrench.us@SD
 3ABNKids.us@SD
 3ABNLatino.us@SD
-3ABNProclaimNetwork.us@SD
 3CatCameresdeltemps.es@SD
 3CatExclusiu1.es@SD
 3CatExclusiu2.es@SD
@@ -154,6 +151,7 @@
 5481
 5482
 5485
+5486
 5494
 5495
 5496
@@ -868,7 +866,6 @@
 6187
 6188
 6189
-619
 6190
 6191
 6192
@@ -1783,7 +1780,6 @@
 7108
 7109
 7112
-7113
 7114
 7115
 7116
@@ -1851,6 +1847,7 @@
 7197
 7198
 7200
+7201
 7202
 7203
 7205
@@ -1892,7 +1889,6 @@
 7TV.es@Bahia
 7TV.es@Cordoba
 7TV.es@CostaNoroeste
-84
 8NTV.mx@SD
 90210.de@DACH
 92
@@ -1911,10 +1907,9 @@ ABN.kr@SD
 ABTVBariloche.ar@SD
 ACISportTV.it@SD
 ACNN.ng@SD
-AELatinAmerica.us@Brazil
+ADN40.mx@SD
 AFNTV.ir@SD
 AHaber.tr@SD
-ALTV.th@SD
 AMCLatinAmerica.us@Panregional
 ANTV.id
 ANews.tr@SD
@@ -1928,6 +1923,7 @@ ATVAvrupa.tr@SD
 ATVColombia.co@SD
 AXN.id
 AXNAsia.sg@Vietnam
+AXNLatinAmerica.us@Andes
 AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
@@ -1946,7 +1942,6 @@ AathavanTV.uk@SD
 AbanteTV.ph@HD
 AbdulmajeedAbdullah.sa@SD
 Action.fr@SD
-AcustikTV.mx@SD
 AdessoTV.br@SD
 AdvocateBroadcastingNetwork.ng@SD
 AfraFilm.ir@SD
@@ -2009,7 +2004,6 @@ AtfalMawahebTV.sa@SD
 AuctionHunters.de@DACH
 AuroraArte.it@SD
 Automotolachaine.fr@SD
-Avatar.de@GB
 AvatarAlendadeAang.us@BR
 Awkward.de@DACH
 AztecaUno.mx@Plus1
@@ -2018,12 +2012,12 @@ AzzurraTV.it@SD
 BBC News
 BBCEarth.id
 BBCEarth.uk@MiddleEast
+BBCFourCBeebies.uk@HD
 BBCNewsPashto.uk@HD
 BBCWorldNews.id
 BBSTV.kr@SD
 BCSStarCrossTV.ng@SD
 BNChannel.id
-BTLTV.nl@SD
 BTNTV.kr@SD
 BaanBaanTV73.th@SD
 BabAlHara.sa@SD
@@ -2032,7 +2026,6 @@ BandNews.br@SD
 BandSports.br@SD
 BandungTV.id@SD
 BeJoykids.it@HD
-BendicionChannel.co@HD
 BergamoTV.it@SD
 BigTimePlus.sa@SD
 BilyonaryoNewsChannel.ph@SD
@@ -2040,6 +2033,7 @@ BinhThuanTV.vn@SD
 BioskopIndonesia.id@SD
 BomChannel.it@SD
 Boom.th@SD
+BoonniyomTV.th@SD
 BrideTV.ng@SD
 BuddyStar.id
 BuenisimaRadioTV.co@SD
@@ -2056,12 +2050,13 @@ CNBCArabiya.ae@SD
 CNBCIndonesia.id@SD
 CNNNews18.in@SD
 CNNj.jp@SD
+CaMauTV.vn@SD
 Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
-CanThoTV.vn@SD
 CanThoTV2.vn@SD
+CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
@@ -2141,6 +2136,7 @@ GugakTV.kr@SD
 HBOCinemax.id
 HITS Now.id
 HITS.sg@SD
+HLAODTV.kr@SD
 HanacarakaTV.id
 History.id
 HitsMovies.id
@@ -2230,7 +2226,6 @@ SPOTV
 SPOTV2.id
 SakuranboTV.jp@JOCYDTV
 SalamTV.id@SD
-SangajiTV.id@SD
 SindoNewsTV.id
 SoccerChannel.id
 Sportstars.id
@@ -2262,6 +2257,7 @@ TheIndonesiaChannel.id@SD
 Thrill.hk@SD
 Trans7.id
 TransTV.id
+UGTV.id@SD
 VTV.id@SD
 Vasantham
 VisionPrime.id
@@ -2330,7 +2326,6 @@ auto.aura
 auto.ayo.balikan
 auto.baby.shark.tv
 auto.banjar.tv
-auto.banten.tv
 auto.bbc.first
 auto.bbc.lifestyle
 auto.bein.sports.1.vision
@@ -2342,7 +2337,6 @@ auto.bloomberg.tv.australia
 auto.bs.tv.tokyo
 auto.btv
 auto.bu.tejo.sowan.jakarta
-auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cbs.sports.hq
@@ -2382,6 +2376,7 @@ auto.galaxy.premium.vs
 auto.golf.channel
 auto.gtv
 auto.hamka.siti.raham.vol.2
+auto.hard.rock.fm.bali
 auto.hbo.family.osc
 auto.hbo.hits.osc
 auto.hbo.signature.osc
@@ -2389,7 +2384,6 @@ auto.history.geo
 auto.history.us
 auto.home.crasher
 auto.i.radio.jakarta
-auto.i.radio.jogja
 auto.jambi.tv
 auto.jowo
 auto.jr
@@ -2420,6 +2414,7 @@ auto.mukidi
 auto.muslim.tv
 auto.mystery.paranormal.geo
 auto.nba.philippines
+auto.nba.tv
 auto.new.kfood
 auto.new.kmovies
 auto.nhk.world.japan
@@ -2450,7 +2445,6 @@ auto.slovakia.nova.sport.1
 auto.slovakia.nova.sport.2
 auto.slovakia.sport.1
 auto.slovakia.sport.2
-auto.smooth.fm.jakarta
 auto.snap
 auto.sportsone
 auto.sporttv.1
@@ -2503,6 +2497,7 @@ avto24
 baby.shark.tv
 babyfirst.spanish
 backstage
+balapan.hd
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
@@ -2544,6 +2539,7 @@ fun.roads
 garage.tv.latin.america
 garuda.tv
 i10003
+i10005
 i10010
 i10013
 i10020
@@ -2583,7 +2579,6 @@ i10126
 iNews.id
 itzplay.id
 jakartaglobenewschannel
-mbc.5
 my.cinema.europe
 pershyi.avtomobilnyi
 plex.tv.F1.Channel.plex
