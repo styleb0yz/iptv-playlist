@@ -98757,13 +98757,13 @@
 "fails": 0
 },
 "https://stream.radiojar.com/hnf2cbv80k8uv": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
+"reason": "HTTPError: HTTP Error 503: Service Unavailable",
 "drm": false,
-"ms": 32125,
-"checked": "2026-12-16T15:34:05+00:00",
-"fails": 0
+"ms": 5503,
+"checked": "2026-12-17T18:00:09+00:00",
+"fails": 1
 },
 "http://streaming.bahterayudhafm.com:8050/;rojer.mp3": {
 "ok": false,
@@ -99148,8 +99148,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 33570,
-"checked": "2026-12-16T15:34:06+00:00",
+"ms": 33476,
+"checked": "2026-12-17T18:00:34+00:00",
 "fails": 0
 },
 "https://mettaswara.com:8700/indo": {
@@ -111703,8 +111703,8 @@
 "height": 240,
 "reason": "",
 "drm": false,
-"ms": 5892,
-"checked": "2026-12-16T15:33:39+00:00",
+"ms": 4625,
+"checked": "2026-12-17T18:00:05+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/5197.m3u8": {
@@ -115830,13 +115830,13 @@
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/340.m3u8": {
-"ok": false,
-"height": 0,
-"reason": "HTTPError: HTTP Error 424: Failed Dependency",
+"ok": true,
+"height": 720,
+"reason": "",
 "drm": false,
-"ms": 827,
-"checked": "2026-12-16T15:33:38+00:00",
-"fails": 2
+"ms": 4844,
+"checked": "2026-12-17T18:00:06+00:00",
+"fails": 0
 },
 "https://astatv.karaa.web.id/api/s/2709.m3u8": {
 "ok": true,
