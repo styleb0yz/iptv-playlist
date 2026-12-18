@@ -98761,9 +98761,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 503: Service Unavailable",
 "drm": false,
-"ms": 5503,
-"checked": "2026-12-17T18:00:09+00:00",
-"fails": 1
+"ms": 5485,
+"checked": "2026-12-18T17:48:20+00:00",
+"fails": 2
 },
 "http://streaming.bahterayudhafm.com:8050/;rojer.mp3": {
 "ok": true,
@@ -99148,8 +99148,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 33476,
-"checked": "2026-12-17T18:00:34+00:00",
+"ms": 33678,
+"checked": "2026-12-18T17:48:43+00:00",
 "fails": 0
 },
 "https://mettaswara.com:8700/indo": {
@@ -111703,8 +111703,8 @@
 "height": 240,
 "reason": "",
 "drm": false,
-"ms": 4625,
-"checked": "2026-12-17T18:00:05+00:00",
+"ms": 5164,
+"checked": "2026-12-18T17:48:14+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/5197.m3u8": {
@@ -115834,8 +115834,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 4844,
-"checked": "2026-12-17T18:00:06+00:00",
+"ms": 4480,
+"checked": "2026-12-18T17:48:14+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/2709.m3u8": {
