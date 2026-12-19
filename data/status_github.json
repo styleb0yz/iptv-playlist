@@ -98761,9 +98761,9 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 503: Service Unavailable",
 "drm": false,
-"ms": 5485,
-"checked": "2026-12-18T17:48:20+00:00",
-"fails": 2
+"ms": 5500,
+"checked": "2026-12-19T17:14:25+00:00",
+"fails": 3
 },
 "http://streaming.bahterayudhafm.com:8050/;rojer.mp3": {
 "ok": true,
@@ -99148,8 +99148,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 33678,
-"checked": "2026-12-18T17:48:43+00:00",
+"ms": 33439,
+"checked": "2026-12-19T17:14:50+00:00",
 "fails": 0
 },
 "https://mettaswara.com:8700/indo": {
@@ -111703,8 +111703,8 @@
 "height": 240,
 "reason": "",
 "drm": false,
-"ms": 5164,
-"checked": "2026-12-18T17:48:14+00:00",
+"ms": 4995,
+"checked": "2026-12-19T17:14:22+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/5197.m3u8": {
@@ -115834,8 +115834,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 4480,
-"checked": "2026-12-18T17:48:14+00:00",
+"ms": 5653,
+"checked": "2026-12-19T17:14:22+00:00",
 "fails": 0
 },
 "https://astatv.karaa.web.id/api/s/2709.m3u8": {
@@ -140316,6 +140316,24 @@
 "drm": false,
 "ms": 835,
 "checked": "2026-12-19T10:14:42+00:00",
+"fails": 0
+},
+"https://dsgtq5sngxkde.cloudfront.net/rockaction/1024.m3u8": {
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
+"drm": false,
+"ms": 17,
+"checked": "2026-12-19T17:14:17+00:00",
+"fails": 1
+},
+"https://streaming.klcbs.id/listen/klcbs/klcbs": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 52844,
+"checked": "2026-12-19T17:15:10+00:00",
 "fails": 0
 }
 }
