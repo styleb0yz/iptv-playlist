@@ -93,6 +93,7 @@
 340
 341
 3446
+3488
 3489
 3557
 3589
@@ -101,6 +102,7 @@
 360News.ru@SD
 360tunebox
 365daysTV.ru@SD
+398
 399
 3ABNFrench.us@SD
 3ABNKids.us@SD
@@ -1673,7 +1675,6 @@
 6996
 6997
 6999
-6TVTelugu.in@SD
 6pr.perth
 7.info
 7001
@@ -1806,6 +1807,7 @@
 7140
 7141
 7142
+7143
 7144
 7145
 7146
@@ -1815,6 +1817,7 @@
 7150
 7151
 7152
+7153
 7154
 7156
 7157
@@ -1892,6 +1895,7 @@
 7TV.es@Bahia
 7TV.es@Cordoba
 7TV.es@CostaNoroeste
+84
 8NTV.mx@SD
 90210.de@DACH
 92
@@ -1901,7 +1905,6 @@
 9XJhakaas.in@SD
 9XM.in@SD
 9XTashan.in@SD
-A1.ru@SD
 A2TV.tr@SD
 A2iTV.it@SD
 ABC Australia
@@ -1945,6 +1948,7 @@ AbanteTV.ph@HD
 AbdulmajeedAbdullah.sa@SD
 Action.fr@SD
 AdessoTV.br@SD
+AdrenalinaPuraTV.us@Brazil
 AdvocateBroadcastingNetwork.ng@SD
 AfraFilm.ir@SD
 Africa24.fr@SD
@@ -1983,10 +1987,10 @@ AltasTV.tr@SD
 AltoAdigeTV.it@SD
 AmarinTV.th@SD
 AmazonSat.br@SD
-AmericaTV.ar@SD
 AnGiangTV1.vn@SD
 AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
+Andromeda.us@Italy
 Andromeda.us@UK
 Aneka
 AngelTV.in@Portuguese
@@ -2004,13 +2008,16 @@ AsharqDiscovery.sa@SD
 AsharqDocumentary.sa@SD
 AsharqNews.sa@SD
 AshiilTV.id@SD
+AsianFoodNetwork.sg@Vietnam
 AstroAwani.my
 AtfalMawahebTV.sa@SD
 AuctionHunters.de@DACH
 AuroraArte.it@SD
 Automotolachaine.fr@SD
+Avatar.de@GB
 AvatarAlendadeAang.us@BR
 Awkward.de@DACH
+AztecaInternacional.mx@SD
 AztecaUno.mx@Plus1
 AztecaUno.mx@SD
 AzzurraTV.it@SD
@@ -2018,8 +2025,7 @@ BBC News
 BBCEarth.id
 BBCEarth.uk@MiddleEast
 BBCFirst.uk@Turkiye
-BBCFourCBeebies.uk@HD
-BBCNews.uk@UKHD
+BBCNewsPashto.uk@HD
 BBCWorldNews.id
 BBSTV.kr@SD
 BCSStarCrossTV.ng@SD
@@ -2033,12 +2039,12 @@ Band.br@SD
 BandRS.br@SD
 BandSports.br@SD
 BandungTV.id@SD
+BayresTV.ar@SD
 BeJoykids.it@HD
 BendicionChannel.co@HD
 BergamoTV.it@SD
 BigTimePlus.sa@SD
 BilyonaryoNewsChannel.ph@SD
-BinhThuanTV.vn@SD
 BioskopIndonesia.id@SD
 BomChannel.it@SD
 Boom.th@SD
@@ -2066,8 +2072,8 @@ Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
+CanThoTV.vn@SD
 CanThoTV2.vn@SD
-CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
@@ -2148,6 +2154,7 @@ HBOCinemax.id
 HITS Now.id
 HITS.sg@SD
 HLAODTV.kr@SD
+HLCGDTV.kr@SD
 HanacarakaTV.id
 History.id
 HitsMovies.id
@@ -2216,7 +2223,6 @@ OutdoorChannel.id
 PKTV.id@SD
 PONTV.id@SD
 PanoramaFM.sa@SD
-PlusMaisUm.br@HD
 PremierSports.ph@SD
 PremierSports2.ph@SD
 QVC.jp@SD
@@ -2228,6 +2234,7 @@ RabehSaqer.sa@HD
 Reformed 21
 Russia Today
 SCTV.id
+SMTV.id@SD
 SPOTV
 SPOTV2.id
 SakuranboTV.jp@JOCYDTV
@@ -2264,7 +2271,6 @@ TheIndonesiaChannel.id@SD
 Thrill.hk@SD
 Trans7.id
 TransTV.id
-UGTV.id@SD
 VTV.id@SD
 Vasantham
 VisionPrime.id
@@ -2333,6 +2339,7 @@ auto.aura
 auto.ayo.balikan
 auto.baby.shark.tv
 auto.banjar.tv
+auto.banten.tv
 auto.bbc.first
 auto.bbc.lifestyle
 auto.bein.sports.1.vision
@@ -2342,9 +2349,9 @@ auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bn.channel
-auto.bs.tv.tokyo
 auto.btv
 auto.bu.tejo.sowan.jakarta
+auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cbs.sports.hq
@@ -2383,7 +2390,6 @@ auto.fubo.sports.2
 auto.galaxy.premium.vs
 auto.golf.channel
 auto.hamka.siti.raham.vol.2
-auto.hard.rock.fm.bali
 auto.hbo.family.osc
 auto.hbo.hits.osc
 auto.hbo.signature.osc
@@ -2391,6 +2397,7 @@ auto.history.geo
 auto.history.us
 auto.home.crasher
 auto.i.radio.jakarta
+auto.i.radio.jogja
 auto.jambi.tv
 auto.jowo
 auto.jr
@@ -2453,6 +2460,7 @@ auto.slovakia.nova.sport.1
 auto.slovakia.nova.sport.2
 auto.slovakia.sport.1
 auto.slovakia.sport.2
+auto.smooth.fm.jakarta
 auto.snap
 auto.sportsone
 auto.sporttv.1
@@ -2559,6 +2567,7 @@ i10037
 i10040
 i10042
 i10043
+i10047
 i10049
 i10052
 i10053
