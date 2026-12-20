@@ -20,6 +20,7 @@
 1HDMusicTelevision.ru@HD
 1KZNTV.za@SD
 1almere.tv
+1tv
 1twente.tv
 2.2
 24
@@ -85,6 +86,7 @@
 3288
 329
 331
+332
 333
 335
 337
@@ -105,7 +107,6 @@
 3ABNFrench.us@SD
 3ABNKids.us@SD
 3ABNLatino.us@SD
-3ABNProclaimNetwork.us@SD
 3CatCameresdeltemps.es@SD
 3CatExclusiu1.es@SD
 3CatExclusiu2.es@SD
@@ -667,6 +668,8 @@
 5Cops.us@UK
 5Sport.il@SD
 5f4fb4cf605ddf000748e16f
+5minuttishiny.ru@SD
+5tv.ar@SD
 6.sotok
 6.wise.tv
 600
@@ -1671,7 +1674,6 @@
 6996
 6997
 6999
-6TVGorlovka.ru@SD
 6TVTelugu.in@SD
 6pr.perth
 7.info
@@ -1781,7 +1783,6 @@
 7104
 7106
 7107
-7108
 7109
 7112
 7114
@@ -1806,7 +1807,6 @@
 7141
 7142
 7143
-7144
 7145
 7146
 7147
@@ -1819,6 +1819,7 @@
 7154
 7156
 7157
+7158
 7159
 7160
 7162
@@ -1829,7 +1830,6 @@
 7168
 7170
 7171
-7172
 7174
 7175
 7176
@@ -1901,6 +1901,8 @@
 9XJhakaas.in@SD
 9XM.in@SD
 9XTashan.in@SD
+A1.ru@SD
+A2.ru@SD
 A2TV.tr@SD
 A2iTV.it@SD
 ABC Australia
@@ -1925,6 +1927,7 @@ ATVAlanya.tr@SD
 ATVColombia.co@SD
 AXN.id
 AXNAsia.sg@Vietnam
+AXNLatinAmerica.us@Andes
 AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
@@ -1952,7 +1955,6 @@ AgroTV.tr@SD
 AhlulbaytTV.uk@SD
 AhsanTV.id@SD
 AirConnectTV.fr@SD
-AiredeSantaFe.ar@SD
 AjmanTV.ae@SD
 AkaalChannel.uk@SD
 AksuTV.tr@SD
@@ -1985,6 +1987,7 @@ AmarinTV.th@SD
 AmazonSat.br@SD
 AmericaTV.ar@SD
 AnGiangTV1.vn@SD
+AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
 Andromeda.us@Italy
 Andromeda.us@UK
@@ -1996,6 +1999,7 @@ Animax.id
 Antenna2TV.it@SD
 ApprovalTV.ng@HD
 ArarunaTV.br@SD
+ArgentinisimaSatelital.ar@SD
 Arirang.id
 ArirangTV.kr@SD
 Arte1.br@SD
@@ -2003,6 +2007,7 @@ AsharqDiscovery.sa@SD
 AsharqDocumentary.sa@SD
 AsharqNews.sa@SD
 AshiilTV.id@SD
+AsianFoodNetwork.sg@Vietnam
 AstroAwani.my
 AtfalMawahebTV.sa@SD
 AuctionHunters.de@DACH
@@ -2021,22 +2026,19 @@ BBCEarth.uk@MiddleEast
 BBCFirst.uk@Turkiye
 BBCNewsPashto.uk@HD
 BBCWorldNews.id
-BBSTV.kr@SD
 BCSStarCrossTV.ng@SD
 BNChannel.id
 BTLTV.nl@SD
 BTNTV.kr@SD
 BaanBaanTV73.th@SD
+BabAlHara.sa@SD
 BabyTV.uk@Turkiye
 Band.br@SD
 BandRS.br@SD
 BandSports.br@SD
-Bandamax.mx@SD
 BandungTV.id@SD
-BanglaVision.bd@SD
 BayresTV.ar@SD
 BeJoykids.it@HD
-BendicionChannel.co@HD
 BerbereTV.fr@SD
 BergamoTV.it@SD
 BigTimePlus.sa@SD
@@ -2068,15 +2070,15 @@ Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
-CanThoTV.vn@SD
 CanThoTV2.vn@SD
+CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
 CartoonNetwork.jp@HD
+CartoonNetwork.pk@SD
 CartoonNetworkAsia.sg@Thailand
 CarubanTV.id@HD
-CasaItalia53.it@SD
 CelebritiesTV.id
 CelestialMovies.id
 Ch 5
@@ -2086,6 +2088,7 @@ Channel Jowo
 Channel5.th@SD
 Channel7.th@SD
 Channel8.th@SD
+ChannelA.kr@SD
 ChannelsTV.ng@SD
 CharoenCable37TV.th@SD
 CineEdge.id
@@ -2170,7 +2173,6 @@ JakTV.id
 JawaPosTV.id
 JawaPosTV.id@Jakarta
 JiangsuTV.cn@SD
-Juwelo.it@SD
 KBS.World.id
 KIX.id
 KawanuaTV.id@SD
@@ -2386,6 +2388,7 @@ auto.fubo.sports.2
 auto.galaxy.premium.vs
 auto.golf.channel
 auto.hamka.siti.raham.vol.2
+auto.hard.rock.fm.bali
 auto.hbo.family.osc
 auto.hbo.hits.osc
 auto.hbo.signature.osc
@@ -2455,7 +2458,6 @@ auto.slovakia.nova.sport.1
 auto.slovakia.nova.sport.2
 auto.slovakia.sport.1
 auto.slovakia.sport.2
-auto.smooth.fm.jakarta
 auto.snap
 auto.sportsone
 auto.sporttv.1
