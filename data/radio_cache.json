@@ -3,7 +3,7 @@
 "name": "I-Radio Jakarta",
 "url": "http://stream.radiojar.com/4ywdgup3bnzuv",
 "logo": "",
-"votes": 17422,
+"votes": 17424,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -11,7 +11,7 @@
 "name": "Suara Giri 98.4 FM",
 "url": "http://streaming.girifm.com:8010/",
 "logo": "",
-"votes": 11102,
+"votes": 11103,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -19,7 +19,7 @@
 "name": "Wijaya FM 103.5 FM Surabaya",
 "url": "http://wijayafm.onlivestreaming.net:9880/stream?",
 "logo": "https://radiowijayafm.com/wp-content/uploads/2017/10/favicon.png",
-"votes": 10209,
+"votes": 10210,
 "codec": "AAC+",
 "bitrate": 64
 },
@@ -35,7 +35,7 @@
 "name": "CNN Indonesia",
 "url": "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8",
 "logo": "",
-"votes": 7427,
+"votes": 7428,
 "codec": "UNKNOWN",
 "bitrate": 384
 },
@@ -83,7 +83,7 @@
 "name": "SB FM tembang kenangan",
 "url": "https://stream.zeno.fm/d16n50mkzhhvv",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsvhuPMFD_2DOKsTyBEUtR2KoFa56Xk0FU_Q&usqp=CAU",
-"votes": 3993,
+"votes": 3994,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -291,7 +291,7 @@
 "name": "iSWARA JAKARTA",
 "url": "https://stream.radiojar.com/4ywdgup3bnzuv",
 "logo": "https://assets-static.iswaranetwork.com/2025/03/PLAYER-ISWARA-2025-COVER.jpg",
-"votes": 797,
+"votes": 798,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -387,7 +387,7 @@
 "name": "Mettaswara Indonesia",
 "url": "https://mettaswara.com:8700/indo",
 "logo": "https://cdn.onlineradiobox.com/img/l/9/112609.v10.png",
-"votes": 526,
+"votes": 527,
 "codec": "AAC",
 "bitrate": 64
 },
@@ -472,19 +472,19 @@
 "bitrate": 0
 },
 {
+"name": "Mettaswara Indo 2000",
+"url": "https://mettaswara.com:8700//indo00",
+"logo": "https://static.mytuner.mobi/media/radios-150px/119/mettaswara-indo-2000.117802d9.png",
+"votes": 404,
+"codec": "AAC",
+"bitrate": 64
+},
+{
 "name": "Hang 106 FM",
 "url": "http://185.47.62.52:8000/listen.mp3/stats?sid=1&json=1&callback=jQuery1124046759743595637016_1677813104799&_=1677813104800",
 "logo": "https://cdn-profiles.tunein.com/s100288/images/logog.png",
 "votes": 404,
 "codec": "MP3",
-"bitrate": 64
-},
-{
-"name": "Mettaswara Indo 2000",
-"url": "https://mettaswara.com:8700//indo00",
-"logo": "https://static.mytuner.mobi/media/radios-150px/119/mettaswara-indo-2000.117802d9.png",
-"votes": 403,
-"codec": "AAC",
 "bitrate": 64
 },
 {
@@ -504,20 +504,20 @@
 "bitrate": 64
 },
 {
+"name": "Delta FM",
+"url": "https://stream.rcs.revma.com/k02rmq48kxcwv",
+"logo": "https://static2.mytuner.mobi/media/tvos_radios/854/delta-fm.57e81899.png",
+"votes": 375,
+"codec": "AAC",
+"bitrate": 0
+},
+{
 "name": "Radio Rodja 756 AM & 100.1 FM",
 "url": "http://live2.radiorodja.com:8000/;stream.mp3",
 "logo": "",
 "votes": 374,
 "codec": "MP3",
 "bitrate": 32
-},
-{
-"name": "Delta FM",
-"url": "https://stream.rcs.revma.com/k02rmq48kxcwv",
-"logo": "https://static2.mytuner.mobi/media/tvos_radios/854/delta-fm.57e81899.png",
-"votes": 373,
-"codec": "AAC",
-"bitrate": 0
 },
 {
 "name": "Radio Dahlia FM",
@@ -539,7 +539,7 @@
 "name": "Mosh Head Black Metal ID",
 "url": "https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal",
 "logo": "https://i.imgur.com/ldM8wDn.jpeg",
-"votes": 342,
+"votes": 343,
 "codec": "MP3",
 "bitrate": 128
 },
@@ -683,7 +683,7 @@
 "name": "Radio AR Bali",
 "url": "https://live.radioarbali.com:8450/radioar",
 "logo": "https://static.mytuner.mobi/media/tvos_radios/rb7qsaes7dmq.jpg",
-"votes": 244,
+"votes": 245,
 "codec": "AAC",
 "bitrate": 56
 },
@@ -731,7 +731,7 @@
 "name": "Prambors FM",
 "url": "https://stream.rcs.revma.com/h77wwp48kxcwv",
 "logo": "https://www.pramborsfm.com/logo.png",
-"votes": 233,
+"votes": 234,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -755,7 +755,7 @@
 "name": "FeMale Radio",
 "url": "https://stream.rcs.revma.com/9thenqqd2ncwv",
 "logo": "https://cdn.onlineradiobox.com/img/l/6/60996.v19.png",
-"votes": 227,
+"votes": 228,
 "codec": "AAC",
 "bitrate": 0
 },
@@ -787,7 +787,7 @@
 "name": "Bandung Death Metal Syndicate",
 "url": "https://stream.zeno.fm/t9wdzppre5zuv",
 "logo": "https://i0.wp.com/metallagi.com/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-31-at-11.44.37.jpeg?w=720",
-"votes": 216,
+"votes": 217,
 "codec": "MP3",
 "bitrate": 128
 },
