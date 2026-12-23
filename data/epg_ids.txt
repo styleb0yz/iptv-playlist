@@ -2,6 +2,7 @@
 1.1.international.hd
 1.1.marafon
 1.1.ukraina
+100.news
 1082
 1092
 110
@@ -9,6 +10,7 @@
 113
 1130
 119
+13SiamThai.th@SD
 13emeRue.fr@SD
 15PlusMusic.ru@HD
 16AnnieIncinta.de@IT
@@ -93,6 +95,7 @@
 360.tr@SD
 360News.ru@SD
 360tunebox
+398
 399
 3ABNFrench.us@SD
 3ABNKids.us@SD
@@ -1644,7 +1647,6 @@
 6996
 6997
 6999
-6TVTelugu.in@SD
 7.info
 7000
 7001
@@ -1848,6 +1850,7 @@
 775
 7Gold.it@SD
 7News.pk@SD
+7SMusic.in@SD
 7TV.es@Andalucia
 7TV.es@Bahia
 7TV.es@Cordoba
@@ -1858,11 +1861,10 @@
 92
 956
 99TV.in@SD
-9XJalwa.in@SD
+9PlusNews.in@SD
 9XM.in@SD
 9XTashan.in@SD
 A1.ru@SD
-A2.ru@SD
 A24.ar@SD
 A2TV.tr@SD
 A2iTV.it@SD
@@ -1875,7 +1877,6 @@ ADN40.mx@SD
 AELatinAmerica.us@Brazil
 AFNTV.ir@SD
 AHaber.tr@SD
-ALTV.th@SD
 AMCSeriesLatinAmerica.us@Panregional
 ANTV.id
 ANews.tr@SD
@@ -1890,7 +1891,6 @@ AXN.id
 AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
-AajTak.in@SD
 AakaashAath.in@SD
 AaryaaTV.in@SD
 AaseervathamTV.in@SD
@@ -1908,7 +1908,6 @@ Action.fr@SD
 AdessoTV.br@SD
 AdrenalinaPuraTV.us@Brazil
 AdvocateBroadcastingNetwork.ng@SD
-Afontovo.ru@SD
 AfraFilm.ir@SD
 Africa24.fr@SD
 AgroTV.tr@SD
@@ -1996,7 +1995,6 @@ Band.br@SD
 BandNews.br@SD
 BandSports.br@SD
 BandungTV.id@SD
-BanglaVision.bd@SD
 BayresTV.ar@SD
 BeJoykids.it@HD
 BemMaisTV.br@HD
@@ -2032,11 +2030,12 @@ Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
-CanThoTV.vn@SD
 CanThoTV2.vn@SD
+CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
+CartoonNetwork.pk@SD
 CartoonNetworkAsia.sg@Thailand
 CarubanTV.id@HD
 CasaItalia53.it@SD
@@ -2182,7 +2181,6 @@ OutdoorChannel.id
 PKTV.id@SD
 PONTV.id@SD
 PanoramaFM.sa@SD
-PremierSports2.ph@SD
 QVC.jp@SD
 ROCKAction.id
 ROCKEntertainment.id
@@ -2204,7 +2202,6 @@ StaraTV.id@Parahyangan
 StaraTV.id@SumedangMajalengka
 StudioUniversal.id
 Superrix.id
-SurauTV.id@SD
 Suria
 TLCSoutheastAsia.sg@SD
 TNT Sports
@@ -2263,6 +2260,7 @@ abnsat
 accdn
 activa.tv
 ada.tv
+ado.tv
 afarin.baxcha
 afrolandtv
 aghani.aghani.tv
@@ -2306,14 +2304,12 @@ auto.aura
 auto.ayo.balikan
 auto.baby.shark.tv
 auto.banjar.tv
-auto.banten.tv
 auto.bassmaster
 auto.bbc.first
 auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bu.tejo.sowan.jakarta
-auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cek.ombak.lagi
@@ -2328,6 +2324,7 @@ auto.dance.moms.24x7
 auto.dd.sports
 auto.demi.si.buah.hati
 auto.dens.learning.knowledge
+auto.dhoho.tv
 auto.dinda
 auto.dmi.tv
 auto.dw.english
@@ -2354,7 +2351,6 @@ auto.history.geo
 auto.home.crasher
 auto.hunt.fish.tv
 auto.i.radio.jakarta
-auto.i.radio.jogja
 auto.jowo
 auto.jr
 auto.just.fishing
@@ -2453,6 +2449,7 @@ auto.tvri.lampung
 auto.tvri.papua
 auto.tvri.riau
 auto.virgo.and.the.sparklings
+auto.vtv
 auto.wb.tv
 auto.wfn
 auto.win.sports
@@ -2509,14 +2506,14 @@ i10004
 i10010
 i10020
 i10021
+i10032
 i10035
 i10040
 i10043
+i10051
 i10052
 i10053
 i10057
-i10059
-i10102
 i10103
 i10106
 i10107
