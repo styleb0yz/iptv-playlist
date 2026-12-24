@@ -660,7 +660,6 @@
 5Cops.us@UK
 5Sport.il@SD
 5f4fb4cf605ddf000748e16f
-5minuttishiny.ru@SD
 5tv.ar@SD
 6.sotok
 6.wise.tv
@@ -1187,7 +1186,6 @@
 6527
 6528
 6529
-653
 6530
 6531
 6532
@@ -1647,6 +1645,7 @@
 6996
 6997
 6999
+6TVGorlovka.ru@SD
 7.info
 7000
 7001
@@ -1891,6 +1890,7 @@ AXN.id
 AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
+AajTak.in@SD
 AakaashAath.in@SD
 AaryaaTV.in@SD
 AaseervathamTV.in@SD
@@ -1908,6 +1908,7 @@ Action.fr@SD
 AdessoTV.br@SD
 AdrenalinaPuraTV.us@Brazil
 AdvocateBroadcastingNetwork.ng@SD
+Afontovo.ru@SD
 AfraFilm.ir@SD
 Africa24.fr@SD
 AgroTV.tr@SD
@@ -1949,7 +1950,6 @@ AmericaTV.ar@SD
 AnGiangTV1.vn@SD
 AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
-Andromeda.us@Italy
 Andromeda.us@UK
 Aneka
 AngelTV.in@Portuguese
@@ -2030,8 +2030,8 @@ Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
+CanThoTV.vn@SD
 CanThoTV2.vn@SD
-CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
@@ -2181,8 +2181,8 @@ OutdoorChannel.id
 PKTV.id@SD
 PONTV.id@SD
 PanoramaFM.sa@SD
+PlusMaisUm.br@HD
 QVC.jp@SD
-ROCKAction.id
 ROCKEntertainment.id
 RTV.id
 RabehSaqer.sa@HD
@@ -2191,7 +2191,6 @@ Russia Today
 SCTV.id
 SMTV.id@SD
 SakuranboTV.jp@JOCYDTV
-SalamTV.id@SD
 SangajiTV.id@SD
 SindoNewsTV.id
 StaraTV.id@Bandung
@@ -2304,12 +2303,14 @@ auto.aura
 auto.ayo.balikan
 auto.baby.shark.tv
 auto.banjar.tv
+auto.banten.tv
 auto.bassmaster
 auto.bbc.first
 auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bu.tejo.sowan.jakarta
+auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cek.ombak.lagi
@@ -2351,6 +2352,7 @@ auto.history.geo
 auto.home.crasher
 auto.hunt.fish.tv
 auto.i.radio.jakarta
+auto.i.radio.jogja
 auto.jowo
 auto.jr
 auto.just.fishing
@@ -2445,7 +2447,7 @@ auto.tvri.bali
 auto.tvri.bengkulu
 auto.tvri.gorontalo
 auto.tvri.jambi
-auto.tvri.lampung
+auto.tvri.lampung.720p
 auto.tvri.papua
 auto.tvri.riau
 auto.virgo.and.the.sparklings
@@ -2506,7 +2508,6 @@ i10004
 i10010
 i10020
 i10021
-i10032
 i10035
 i10040
 i10043
