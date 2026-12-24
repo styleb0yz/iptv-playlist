@@ -3,8 +3,16 @@
 "name": "I-Radio Jakarta",
 "url": "http://stream.radiojar.com/4ywdgup3bnzuv",
 "logo": "",
-"votes": 35,
+"votes": 36,
 "codec": "AAC",
+"bitrate": 0
+},
+{
+"name": "Jak 101 FM",
+"url": "http://103.246.184.62:1935/noice_jakfm/jakfm/chunklist_w1246572933.m3u8",
+"logo": "https://jak101fm.com/wp-content/uploads/2020/08/cropped-logo-jak-bar-1-180x180.png",
+"votes": 19,
+"codec": "UNKNOWN",
 "bitrate": 0
 },
 {
@@ -24,19 +32,19 @@
 "bitrate": 0
 },
 {
-"name": "Jak 101 FM",
-"url": "http://103.246.184.62:1935/noice_jakfm/jakfm/chunklist_w1246572933.m3u8",
-"logo": "https://jak101fm.com/wp-content/uploads/2020/08/cropped-logo-jak-bar-1-180x180.png",
-"votes": 18,
-"codec": "UNKNOWN",
-"bitrate": 0
-},
-{
 "name": "Wijaya FM 103.5 FM Surabaya",
 "url": "http://wijayafm.onlivestreaming.net:9880/stream?",
 "logo": "https://radiowijayafm.com/wp-content/uploads/2017/10/favicon.png",
 "votes": 17,
 "codec": "AAC+",
+"bitrate": 64
+},
+{
+"name": "Mettaswara Koplo",
+"url": "https://mettaswara.com:8700//koplo",
+"logo": "https://static.mytuner.mobi/media/tvos_radios/4kU6XKQHap.png",
+"votes": 15,
+"codec": "AAC",
 "bitrate": 64
 },
 {
@@ -46,14 +54,6 @@
 "votes": 15,
 "codec": "MP3",
 "bitrate": 128
-},
-{
-"name": "Mettaswara Koplo",
-"url": "https://mettaswara.com:8700//koplo",
-"logo": "https://static.mytuner.mobi/media/tvos_radios/4kU6XKQHap.png",
-"votes": 14,
-"codec": "AAC",
-"bitrate": 64
 },
 {
 "name": "Voks Radio Bandung",
@@ -75,9 +75,17 @@
 "name": "SB FM tembang kenangan",
 "url": "https://stream.zeno.fm/d16n50mkzhhvv",
 "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsvhuPMFD_2DOKsTyBEUtR2KoFa56Xk0FU_Q&usqp=CAU",
-"votes": 11,
+"votes": 12,
 "codec": "MP3",
 "bitrate": 128
+},
+{
+"name": "Mettaswara Dangdut",
+"url": "https://mettaswara.com:8700/d4d",
+"logo": "",
+"votes": 12,
+"codec": "AAC",
+"bitrate": 64
 },
 {
 "name": "Mettaswara Relax",
@@ -86,6 +94,14 @@
 "votes": 11,
 "codec": "AAC",
 "bitrate": 64
+},
+{
+"name": "Rama FM Bandung 104.7 FM",
+"url": "https://i.klikhost.com/8330/;",
+"logo": "https://ramafm.com/wp-content/uploads/2019/03/icon.png",
+"votes": 11,
+"codec": "MP3",
+"bitrate": 128
 },
 {
 "name": "Delta FM Bandung",
@@ -104,20 +120,12 @@
 "bitrate": 128
 },
 {
-"name": "Mettaswara Dangdut",
-"url": "https://mettaswara.com:8700/d4d",
+"name": "EL SHADDAI FM SOLO",
+"url": "http://shaddai.onlivestreaming.net:9130/live",
 "logo": "",
-"votes": 11,
-"codec": "AAC",
-"bitrate": 64
-},
-{
-"name": "Rama FM Bandung 104.7 FM",
-"url": "https://i.klikhost.com/8330/;",
-"logo": "https://ramafm.com/wp-content/uploads/2019/03/icon.png",
-"votes": 10,
+"votes": 9,
 "codec": "MP3",
-"bitrate": 128
+"bitrate": 48
 },
 {
 "name": "Suara Muslim Surabaya",
@@ -150,14 +158,6 @@
 "votes": 8,
 "codec": "AAC",
 "bitrate": 64
-},
-{
-"name": "EL SHADDAI FM SOLO",
-"url": "http://shaddai.onlivestreaming.net:9130/live",
-"logo": "",
-"votes": 7,
-"codec": "MP3",
-"bitrate": 48
 },
 {
 "name": "Voks Radio Jakarta",
@@ -200,6 +200,14 @@
 "bitrate": 112
 },
 {
+"name": "PT. Radio Elshinta",
+"url": "https://stream-ssl.arenastreaming.com:8000/jakarta",
+"logo": "",
+"votes": 6,
+"codec": "MP3",
+"bitrate": 64
+},
+{
 "name": "FeMale Radio",
 "url": "https://stream.rcs.revma.com/9thenqqd2ncwv",
 "logo": "https://cdn.onlineradiobox.com/img/l/6/60996.v19.png",
@@ -238,14 +246,6 @@
 "votes": 5,
 "codec": "AAC",
 "bitrate": 128
-},
-{
-"name": "PT. Radio Elshinta",
-"url": "https://stream-ssl.arenastreaming.com:8000/jakarta",
-"logo": "",
-"votes": 5,
-"codec": "MP3",
-"bitrate": 64
 },
 {
 "name": "Pejuang Kopi",
@@ -472,6 +472,14 @@
 "bitrate": 128
 },
 {
+"name": "Mosh Head Black Metal ID",
+"url": "https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal",
+"logo": "https://i.imgur.com/ldM8wDn.jpeg",
+"votes": 2,
+"codec": "MP3",
+"bitrate": 128
+},
+{
 "name": "RADIO MAS FM MALANG",
 "url": "https://svara-stream.radioddns.net/malang_masfm_",
 "logo": "https://masfm.id/wp-content/uploads/2024/12/301675907_158878650142984_7133906681712587437_n-768x768.jpg",
@@ -584,6 +592,14 @@
 "bitrate": 128
 },
 {
+"name": "Bandung Death Metal Syndicate",
+"url": "https://stream.zeno.fm/t9wdzppre5zuv",
+"logo": "https://i0.wp.com/metallagi.com/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-31-at-11.44.37.jpeg?w=720",
+"votes": 2,
+"codec": "MP3",
+"bitrate": 128
+},
+{
 "name": "RRI Pro1 Banjarmasin",
 "url": "https://stream-node0.rri.co.id/streaming/19/9019/rribanjarmasinpro1.mp3",
 "logo": "https://www.rri.co.id/assets/images/favicon-rri.ico",
@@ -688,14 +704,6 @@
 "bitrate": 128
 },
 {
-"name": "Mosh Head Black Metal ID",
-"url": "https://moshhead-blackmetal.stream.laut.fm/moshhead-blackmetal",
-"logo": "https://i.imgur.com/ldM8wDn.jpeg",
-"votes": 1,
-"codec": "MP3",
-"bitrate": 128
-},
-{
 "name": "Fourtyfive Radio Jakarta 107.8",
 "url": "https://a5.siar.us/listen/fourtyfiveradio/stream",
 "logo": "https://www.fourtyfiveradio.com/assets/SERBA_SERBI_WEBSITE/ASSETS/Logo_ori.png",
@@ -744,6 +752,14 @@
 "bitrate": 128
 },
 {
+"name": "Hardrock 87.6 FM Jakarta",
+"url": "http://stream.radiojar.com/7csmg90fuqruv",
+"logo": "https://hardrockfm.com/favicon.ico",
+"votes": 1,
+"codec": "AAC",
+"bitrate": 0
+},
+{
 "name": "Chinese Music World",
 "url": "https://radio.chinesemusicworld.com/chinesemusic.ogg",
 "logo": "https://static-roov.rctiplus.id/images/radio/chinese-music-world-1753776328.jpg",
@@ -782,21 +798,5 @@
 "votes": 1,
 "codec": "MP3",
 "bitrate": 128
-},
-{
-"name": "KLCBS Tropical",
-"url": "https://streaming.klcbsofficial.com/listen/tropical/klcbs-tropical",
-"logo": "https://klcbsofficial.com/wp-content/uploads/2024/07/fav-klcbs_11zon-100x100.png",
-"votes": 1,
-"codec": "AAC",
-"bitrate": 128
-},
-{
-"name": "Gajahmada FM Semarang",
-"url": "https://server.radioimeldafm.co.id/radio/8040/gajahmadafm",
-"logo": "https://static.mytuner.mobi/media/tvos_radios/CpvRgznUmJ.jpg",
-"votes": 1,
-"codec": "MP3",
-"bitrate": 112
 }
 ]
