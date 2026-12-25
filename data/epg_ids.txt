@@ -2,6 +2,7 @@
 1.1.international.hd
 1.1.marafon
 1.1.ukraina
+100.news
 1082
 1092
 110
@@ -13,7 +14,6 @@
 15PlusMusic.ru@HD
 16AnnieIncinta.de@IT
 16tv.budapest
-1HDMusicTelevision.ru@HD
 1KZNTV.za@SD
 1almere.tv
 1tv
@@ -26,7 +26,6 @@
 24TV.tr@SD
 250
 26
-2642
 2667
 2669
 2709
@@ -98,7 +97,6 @@
 3ABNFrench.us@SD
 3ABNKids.us@SD
 3ABNLatino.us@SD
-3ABNProclaimNetwork.us@SD
 3CatCameresdeltemps.es@SD
 3CatExclusiu1.es@SD
 3CatExclusiu2.es@SD
@@ -658,7 +656,6 @@
 5Cops.us@UK
 5Sport.il@SD
 5f4fb4cf605ddf000748e16f
-5minuttishiny.ru@SD
 5tv.ar@SD
 6.sotok
 6.wise.tv
@@ -1645,6 +1642,7 @@
 6996
 6997
 6999
+6TVGorlovka.ru@SD
 7.info
 7000
 7001
@@ -1825,7 +1823,6 @@
 7214
 7217
 7218
-7219
 7221
 7223
 7224
@@ -1879,6 +1876,7 @@ AHaber.tr@SD
 ALTV.th@SD
 AMCSeriesLatinAmerica.us@Panregional
 ANTV.id
+ANews.tr@SD
 APara.tr@SD
 ARDalpha.de@SD
 ASTV.tr@SD
@@ -1907,6 +1905,7 @@ AbanteTV.ph@HD
 AbdulmajeedAbdullah.sa@SD
 Action.fr@SD
 AdessoTV.br@SD
+AdrenalinaPuraTV.us@Brazil
 AdvocateBroadcastingNetwork.ng@SD
 Afontovo.ru@SD
 AfraFilm.ir@SD
@@ -2034,8 +2033,8 @@ Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
+CanThoTV.vn@SD
 CanThoTV2.vn@SD
-CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
@@ -2051,6 +2050,7 @@ Channel Jowo
 Channel5.th@SD
 Channel7.th@SD
 Channel8.th@SD
+ChannelA.kr@SD
 ChannelsTV.ng@SD
 CharoenCable37TV.th@SD
 CineEdge.id
@@ -2190,7 +2190,9 @@ RabehSaqer.sa@HD
 Reformed 21
 Russia Today
 SCTV.id
+SMTV.id@SD
 SakuranboTV.jp@JOCYDTV
+SalamTV.id@SD
 SangajiTV.id@SD
 SindoNewsTV.id
 StaraTV.id@Bandung
@@ -2303,12 +2305,14 @@ auto.aura
 auto.ayo.balikan
 auto.baby.shark.tv
 auto.banjar.tv
+auto.banten.tv
 auto.bassmaster
 auto.bbc.first
 auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bu.tejo.sowan.jakarta
+auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cek.ombak.lagi
@@ -2350,6 +2354,7 @@ auto.history.geo
 auto.home.crasher
 auto.hunt.fish.tv
 auto.i.radio.jakarta
+auto.i.radio.jogja
 auto.jowo
 auto.jr
 auto.just.fishing
@@ -2461,6 +2466,7 @@ baby.shark.tv
 babyfirst.spanish
 backstage
 balapan.hd
+balapan.international
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
@@ -2496,6 +2502,7 @@ disney.channel.latin.america
 disney.channel.latin.america.mexico
 disney.channel.latin.america.panregional.hd
 disney.jr.latin.america
+disney.jr.latin.america.south
 dove.channel
 etvNewsSport.za@SD
 fun.roads
