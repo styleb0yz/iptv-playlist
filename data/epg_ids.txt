@@ -10,6 +10,7 @@
 113
 1130
 119
+13SiamThai.th@SD
 13emeRue.fr@SD
 15PlusMusic.ru@HD
 16AnnieIncinta.de@IT
@@ -27,6 +28,7 @@
 24TV.tr@SD
 250
 26
+2642
 2667
 2669
 2709
@@ -90,6 +92,7 @@
 3489
 3557
 3589
+36.tv.huacho
 360.tr@SD
 360News.ru@SD
 360tunebox
@@ -1825,7 +1828,6 @@
 7214
 7217
 7218
-7219
 7221
 7223
 7224
@@ -1863,6 +1865,7 @@
 9XM.in@SD
 9XTashan.in@SD
 A1.ru@SD
+A2.ru@SD
 A24.ar@SD
 A2TV.tr@SD
 A2iTV.it@SD
@@ -1876,11 +1879,11 @@ ADN40.mx@SD
 AELatinAmerica.us@Brazil
 AFNTV.ir@SD
 AHaber.tr@SD
-ALTV.th@SD
 AMCSeriesLatinAmerica.us@Panregional
 ANTV.id
 ANews.tr@SD
 APara.tr@SD
+ARDalpha.de@HD
 ARDalpha.de@SD
 ASTV.tr@SD
 ASpor.tr@SD
@@ -1949,6 +1952,7 @@ AmarinTV.th@SD
 AmazonSat.br@SD
 AmericaTV.ar@SD
 AnGiangTV1.vn@SD
+AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
 Andromeda.us@UK
 Aneka
@@ -1977,12 +1981,12 @@ AztecaUno.mx@Plus1
 AztecaUno.mx@SD
 AzzurraTV.it@SD
 BBC News
+BBCAlba.uk@SD
 BBCEarth.id
 BBCEarth.uk@MiddleEast
 BBCFirst.uk@Turkiye
 BBCNews.uk@UKHD
 BBCNewsPashto.uk@HD
-BBCOne.uk@London
 BBCWorldNews.id
 BBSTV.kr@SD
 BCSStarCrossTV.ng@SD
@@ -2004,7 +2008,6 @@ BerbereTV.fr@SD
 BergamoTV.it@SD
 BigTimePlus.sa@SD
 BilyonaryoNewsChannel.ph@SD
-BinhThuanTV.vn@SD
 BloombergTV.id
 BomChannel.it@SD
 Boom.th@SD
@@ -2032,7 +2035,6 @@ Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
-CanThoTV.vn@SD
 CanThoTV2.vn@SD
 CanThoTV3.vn@SD
 Canale7.it@SD
@@ -2135,7 +2137,8 @@ JiangsuTV.cn@SD
 Juwelo.it@SD
 KBS.World.id
 KIX.id
-KilisuciTV.id
+KawanuaTV.id@SD
+KilisuciTV.id@SD
 KissKissNapoliTV.it@SD
 KissKissTV.it@SD
 KompasTV.id
@@ -2181,13 +2184,11 @@ PKTV.id@SD
 PONTV.id@SD
 PanoramaFM.sa@SD
 PlusMaisUm.br@HD
-QVC.jp@SD
-ROCKAction.id
+PremierSports2.ph@SD
 ROCKEntertainment.id
 RTV.id
 RabehSaqer.sa@HD
 Reformed 21
-RiauTV.id@SD
 Russia Today
 SCTV.id
 SMTV.id@SD
@@ -2312,7 +2313,6 @@ auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bu.tejo.sowan.jakarta
-auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cek.ombak.lagi
@@ -2354,12 +2354,10 @@ auto.history.geo
 auto.home.crasher
 auto.hunt.fish.tv
 auto.i.radio.jakarta
-auto.i.radio.jogja
 auto.jowo
 auto.jr
 auto.just.fishing
 auto.kartoon.channel
-auto.kawanua.tv
 auto.kereta
 auto.kereta.berdarah
 auto.kisah.tanah.jawa.pocong.gundul
@@ -2401,6 +2399,7 @@ auto.ritual.tumbal.terakhir
 auto.roll
 auto.romedy.now
 auto.rtm.asean
+auto.sangaji.tv.720p.not.24.7
 auto.saranjana.kota.ghaib
 auto.seinfeld.24x7
 auto.siksa.neraka
@@ -2465,6 +2464,7 @@ avto24
 baby.shark.tv
 babyfirst.spanish
 backstage
+balapan.hd
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
