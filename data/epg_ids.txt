@@ -10,11 +10,11 @@
 113
 1130
 119
-13SiamThai.th@SD
 13emeRue.fr@SD
 15PlusMusic.ru@HD
 16AnnieIncinta.de@IT
 16tv.budapest
+1HDMusicTelevision.ru@HD
 1KZNTV.za@SD
 1almere.tv
 1tv
@@ -27,10 +27,10 @@
 24TV.tr@SD
 250
 26
-2642
 2667
 2669
 2709
+2710
 2712
 2713
 2714
@@ -90,7 +90,6 @@
 3489
 3557
 3589
-36.tv.huacho
 360.tr@SD
 360News.ru@SD
 360tunebox
@@ -99,6 +98,7 @@
 3ABNFrench.us@SD
 3ABNKids.us@SD
 3ABNLatino.us@SD
+3ABNProclaimNetwork.us@SD
 3CatCameresdeltemps.es@SD
 3CatExclusiu1.es@SD
 3CatExclusiu2.es@SD
@@ -1185,6 +1185,7 @@
 6527
 6528
 6529
+653
 6530
 6531
 6532
@@ -1875,6 +1876,7 @@ ADN40.mx@SD
 AELatinAmerica.us@Brazil
 AFNTV.ir@SD
 AHaber.tr@SD
+ALTV.th@SD
 AMCSeriesLatinAmerica.us@Panregional
 ANTV.id
 ANews.tr@SD
@@ -1886,10 +1888,10 @@ ATV.tr@SD
 ATVAlanya.tr@SD
 ATVColombia.co@SD
 AXN.id
+AXNLatinAmerica.us@Andes
 AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
-AajTak.in@SD
 AakaashAath.in@SD
 AaryaaTV.in@SD
 AaseervathamTV.in@SD
@@ -1920,7 +1922,6 @@ AksuTV.tr@SD
 AlArabiyaEnglish.sa@SD
 AlEkhbariya.sa@SD
 AlGhadTV.eg@SD
-AlHadath.sa@SD
 AlJazeera.qa@Arabic
 AlJazeeraEnglish.id
 AlKaheraWalNas.eg@SD
@@ -1948,9 +1949,7 @@ AmarinTV.th@SD
 AmazonSat.br@SD
 AmericaTV.ar@SD
 AnGiangTV1.vn@SD
-AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
-Andromeda.us@Italy
 Andromeda.us@UK
 Aneka
 AngelTV.in@Portuguese
@@ -1997,7 +1996,6 @@ Band.br@SD
 BandNews.br@SD
 BandSports.br@SD
 BandungTV.id@SD
-BanglaVision.bd@SD
 BayresTV.ar@SD
 BeJoykids.it@HD
 BemMaisTV.br@HD
@@ -2006,6 +2004,7 @@ BerbereTV.fr@SD
 BergamoTV.it@SD
 BigTimePlus.sa@SD
 BilyonaryoNewsChannel.ph@SD
+BinhThuanTV.vn@SD
 BloombergTV.id
 BomChannel.it@SD
 Boom.th@SD
@@ -2035,9 +2034,11 @@ CalabriaTV.it@SD
 CameradeiDeputati.it@SD
 CanThoTV.vn@SD
 CanThoTV2.vn@SD
+CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
+CartoonNetwork.pk@SD
 CartoonNetworkAsia.sg@Thailand
 CarubanTV.id@HD
 CasaItalia53.it@SD
@@ -2109,6 +2110,7 @@ HBOCinemax.id
 HITS Now.id
 HITS.sg@SD
 HLAODTV.kr@SD
+HLCGDTV.kr@SD
 HanacarakaTV.id
 History.id
 HitsMovies.id
@@ -2178,7 +2180,7 @@ OutdoorChannel.id
 PKTV.id@SD
 PONTV.id@SD
 PanoramaFM.sa@SD
-PremierSports2.ph@SD
+PlusMaisUm.br@HD
 QVC.jp@SD
 ROCKAction.id
 ROCKEntertainment.id
@@ -2188,6 +2190,7 @@ Reformed 21
 RiauTV.id@SD
 Russia Today
 SCTV.id
+SMTV.id@SD
 SakuranboTV.jp@JOCYDTV
 SalamTV.id@SD
 SangajiTV.id@SD
@@ -2302,12 +2305,14 @@ auto.aura
 auto.ayo.balikan
 auto.baby.shark.tv
 auto.banjar.tv
+auto.banten.tv
 auto.bassmaster
 auto.bbc.first
 auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bu.tejo.sowan.jakarta
+auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cek.ombak.lagi
@@ -2349,6 +2354,7 @@ auto.history.geo
 auto.home.crasher
 auto.hunt.fish.tv
 auto.i.radio.jakarta
+auto.i.radio.jogja
 auto.jowo
 auto.jr
 auto.just.fishing
@@ -2459,7 +2465,6 @@ avto24
 baby.shark.tv
 babyfirst.spanish
 backstage
-balapan.hd
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
