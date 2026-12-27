@@ -94,7 +94,6 @@
 3589
 36.tv.huacho
 360.tr@SD
-360News.ru@SD
 360tunebox
 398
 399
@@ -1188,7 +1187,6 @@
 6527
 6528
 6529
-653
 6530
 6531
 6532
@@ -1828,6 +1826,7 @@
 7214
 7217
 7218
+7219
 7221
 7223
 7224
@@ -1850,7 +1849,6 @@
 775
 7Gold.it@SD
 7News.pk@SD
-7SMusic.in@SD
 7TV.es@Andalucia
 7TV.es@Bahia
 7TV.es@Cordoba
@@ -1895,6 +1893,7 @@ AXNLatinAmerica.us@Andes
 AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
+AajTak.in@SD
 AakaashAath.in@SD
 AaryaaTV.in@SD
 AaseervathamTV.in@SD
@@ -2000,6 +1999,7 @@ Band.br@SD
 BandNews.br@SD
 BandSports.br@SD
 BandungTV.id@SD
+BanglaVision.bd@SD
 BayresTV.ar@SD
 BeJoykids.it@HD
 BemMaisTV.br@HD
@@ -2035,12 +2035,12 @@ Cablenoticias.co@SD
 CafeTV24.it@SD
 CalabriaTV.it@SD
 CameradeiDeputati.it@SD
+CanThoTV.vn@SD
 CanThoTV2.vn@SD
 CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
-CartoonNetwork.pk@SD
 CartoonNetworkAsia.sg@Thailand
 CarubanTV.id@HD
 CasaItalia53.it@SD
@@ -2313,6 +2313,7 @@ auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bu.tejo.sowan.jakarta
+auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cek.ombak.lagi
@@ -2464,7 +2465,7 @@ avto24
 baby.shark.tv
 babyfirst.spanish
 backstage
-balapan.hd
+balapan.international
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
@@ -2500,7 +2501,6 @@ disney.channel.latin.america
 disney.channel.latin.america.mexico
 disney.channel.latin.america.panregional.hd
 disney.jr.latin.america
-disney.jr.latin.america.south
 dove.channel
 etvNewsSport.za@SD
 fun.roads
