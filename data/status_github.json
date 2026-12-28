@@ -8725,8 +8725,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 2662,
-"checked": "2026-12-26T23:53:25+00:00",
+"ms": 2844,
+"checked": "2026-12-28T00:08:30+00:00",
 "fails": 0
 },
 "http://178.134.1.158:8081/babytime/index.m3u8": {
@@ -8770,8 +8770,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1124,
-"checked": "2026-12-26T23:53:23+00:00",
+"ms": 1292,
+"checked": "2026-12-28T00:08:29+00:00",
 "fails": 0
 },
 "https://vdo.plathong.net/live8794/live8794/playlist.m3u8": {
@@ -9886,8 +9886,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 1729,
-"checked": "2026-12-26T23:53:30+00:00",
+"ms": 1748,
+"checked": "2026-12-28T00:08:33+00:00",
 "fails": 0
 },
 "https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8": {
@@ -11998,11 +11998,11 @@
 },
 "http://41.205.93.154/BRAVO/index.m3u8": {
 "ok": true,
-"height": 1080,
+"height": 432,
 "reason": "",
 "drm": false,
-"ms": 1803,
-"checked": "2026-12-26T23:53:31+00:00",
+"ms": 2062,
+"checked": "2026-12-28T00:08:34+00:00",
 "fails": 0
 },
 "https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8": {
@@ -16654,8 +16654,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 444,
-"checked": "2026-12-26T23:53:32+00:00",
+"ms": 138,
+"checked": "2026-12-28T00:08:34+00:00",
 "fails": 0
 },
 "http://74.91.26.218:82/live/cctv11hd.m3u8": {
@@ -17131,8 +17131,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 5788,
-"checked": "2026-12-26T23:53:37+00:00",
+"ms": 8681,
+"checked": "2026-12-28T00:08:42+00:00",
 "fails": 0
 },
 "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8": {
@@ -23764,8 +23764,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 550,
-"checked": "2026-12-26T23:53:34+00:00",
+"ms": 771,
+"checked": "2026-12-28T00:08:36+00:00",
 "fails": 0
 },
 "https://streaming.cloud.innovasur.es/mmj/index.m3u8": {
@@ -26347,8 +26347,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1380,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 1606,
+"checked": "2026-12-28T00:08:38+00:00",
 "fails": 0
 },
 "http://stream.cammonitorplus.net/1712/index.m3u8": {
@@ -26860,8 +26860,8 @@
 "height": 360,
 "reason": "",
 "drm": false,
-"ms": 5983,
-"checked": "2026-12-26T23:53:41+00:00",
+"ms": 10146,
+"checked": "2026-12-28T00:08:46+00:00",
 "fails": 0
 },
 "https://5f22d76e220e1.streamlock.net/EntellaTV/EntellaTV/playlist.m3u8": {
@@ -41143,8 +41143,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 601,
-"checked": "2026-12-26T23:53:39+00:00",
+"ms": 853,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "https://streamer.nknews.org/tvdash/stream.mpd": {
@@ -73642,8 +73642,8 @@
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1826,
-"checked": "2026-12-26T23:53:51+00:00",
+"ms": 772,
+"checked": "2026-12-28T00:08:41+00:00",
 "fails": 0
 },
 "http://37.49.224.5/stream/70/index.m3u8": {
@@ -74295,13 +74295,13 @@
 "fails": 0
 },
 "http://15.204.246.24:8080/SonyMoviesHD/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 282,
-"checked": "2026-12-26T23:53:51+00:00",
-"fails": 0
+"ms": 136,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://178.33.11.6:8696/live/rtshsport/playlist.m3u8": {
 "ok": false,
@@ -92758,8 +92758,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1426,
-"checked": "2026-12-26T23:54:00+00:00",
+"ms": 1622,
+"checked": "2026-12-28T00:08:52+00:00",
 "fails": 0
 },
 "https://live.vipnews24x7.co.in/vipnews24x7/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8": {
@@ -98680,8 +98680,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 21925,
-"checked": "2026-12-26T23:54:22+00:00",
+"ms": 21938,
+"checked": "2026-12-28T00:09:13+00:00",
 "fails": 0
 },
 "http://malang.radioislam.my.id:11132/": {
@@ -98703,21 +98703,21 @@
 "fails": 0
 },
 "http://streaming.radiomediafm.com:8400/;": {
-"ok": false,
+"ok": true,
 "height": 0,
-"reason": "TimeoutError: timed out",
+"reason": "",
 "drm": false,
-"ms": 9439,
-"checked": "2026-12-21T21:49:34+00:00",
-"fails": 1
+"ms": 21994,
+"checked": "2026-12-28T00:09:14+00:00",
+"fails": 0
 },
 "http://103.246.184.62:1935/noice_mostfm/mostfm/chunklist_w118038145.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1674,
-"checked": "2026-12-26T23:54:02+00:00",
+"ms": 1280,
+"checked": "2026-12-28T00:08:52+00:00",
 "fails": 0
 },
 "https://svara-stream.radioddns.net/rasikafm_stereo": {
@@ -98995,8 +98995,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 38242,
-"checked": "2026-12-23T19:26:49+00:00",
+"ms": 38215,
+"checked": "2026-12-28T00:09:30+00:00",
 "fails": 0
 },
 "https://svara-stream.radioddns.net/bandung_dahliafm": {
@@ -99157,8 +99157,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 67467,
-"checked": "2026-12-26T23:55:07+00:00",
+"ms": 67401,
+"checked": "2026-12-28T00:09:58+00:00",
 "fails": 0
 },
 "https://stream.zeno.fm/3wiuocujuobtv": {
@@ -99220,8 +99220,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 67637,
-"checked": "2026-12-26T23:55:08+00:00",
+"ms": 67434,
+"checked": "2026-12-28T00:09:58+00:00",
 "fails": 0
 },
 "https://stream-node0.rri.co.id/streaming/19/9019/rribanjarmasinpro1.mp3": {
@@ -103171,9 +103171,9 @@
 "height": 0,
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
-"ms": 8002,
-"checked": "2026-12-26T23:53:52+00:00",
-"fails": 4
+"ms": 8008,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 5
 },
 "http://90.170.214.40:9700/stream/avatel/nickelodeon/master.m3u8": {
 "ok": false,
@@ -113431,8 +113431,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 901,
-"checked": "2026-12-26T23:53:58+00:00",
+"ms": 1017,
+"checked": "2026-12-28T00:08:50+00:00",
 "fails": 0
 },
 "http://190.61.42.218:9000/play/a01s/index.m3u8": {
@@ -134293,8 +134293,8 @@
 "height": 480,
 "reason": "",
 "drm": false,
-"ms": 1393,
-"checked": "2026-12-26T23:53:45+00:00",
+"ms": 1687,
+"checked": "2026-12-28T00:08:43+00:00",
 "fails": 0
 },
 "https://limited12.todostreaming.es/live/ptvcantabria-livestream.m3u8": {
@@ -138235,8 +138235,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 369,
-"checked": "2026-12-26T23:54:00+00:00",
+"ms": 199,
+"checked": "2026-12-28T00:08:51+00:00",
 "fails": 0
 },
 "https://dsgtq5sngxkde.cloudfront.net/DMI/512.m3u8": {
@@ -139783,8 +139783,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1318,
-"checked": "2026-12-26T23:53:41+00:00",
+"ms": 1565,
+"checked": "2026-12-28T00:08:40+00:00",
 "fails": 0
 },
 "https://183.giatvcdn.com/ssh101/ssh101/montonestvrd/chunks.m3u8": {
@@ -143302,8 +143302,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 39298,
-"checked": "2026-12-26T23:54:39+00:00",
+"ms": 39517,
+"checked": "2026-12-28T00:09:31+00:00",
 "fails": 0
 },
 "http://radio.garden/api/ara/content/listen/823zxnHk/channel.mp3": {
@@ -143829,238 +143829,238 @@
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden_almustakilla/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 952,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 982,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 0
+"ms": 303,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ye/xx/aden/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 994,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 966,
-"checked": "2026-12-26T23:53:48+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "http://200.50.155.180:8010/play/animal/index.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "URLError: <urlopen error [Errno 111] Connection refused>",
 "drm": false,
-"ms": 165,
-"checked": "2026-12-26T23:53:22+00:00",
-"fails": 1
+"ms": 182,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 2
 },
 "http://185.121.1.163:8083/Avto24/index.m3u8": {
 "ok": true,
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1653,
-"checked": "2026-12-26T23:53:24+00:00",
+"ms": 1852,
+"checked": "2026-12-28T00:08:29+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 982,
-"checked": "2026-12-26T23:53:34+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 932,
-"checked": "2026-12-26T23:53:25+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 968,
-"checked": "2026-12-26T23:53:25+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 966,
-"checked": "2026-12-26T23:53:25+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8": {
 "ok": true,
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 1952,
-"checked": "2026-12-26T23:53:24+00:00",
+"ms": 2583,
+"checked": "2026-12-28T00:08:30+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 938,
-"checked": "2026-12-26T23:53:35+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 952,
-"checked": "2026-12-26T23:53:26+00:00",
-"fails": 0
+"ms": 280,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 943,
-"checked": "2026-12-26T23:53:35+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 968,
-"checked": "2026-12-26T23:53:26+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "https://p-tr1.planetcast.in/B4U_Bhojpuri/master.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 4154,
-"checked": "2026-12-26T23:53:30+00:00",
-"fails": 2
+"ms": 4206,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 3
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 945,
-"checked": "2026-12-26T23:53:26+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 940,
-"checked": "2026-12-26T23:53:27+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 977,
-"checked": "2026-12-26T23:53:27+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:31+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 961,
-"checked": "2026-12-26T23:53:27+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:31+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 974,
-"checked": "2026-12-26T23:53:28+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:31+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 962,
-"checked": "2026-12-26T23:53:28+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 932,
-"checked": "2026-12-26T23:53:28+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 951,
-"checked": "2026-12-26T23:53:28+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 915,
-"checked": "2026-12-26T23:53:29+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:31+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 954,
-"checked": "2026-12-26T23:53:29+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:31+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8": {
 "ok": true,
@@ -144072,57 +144072,57 @@
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 942,
-"checked": "2026-12-26T23:53:40+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 978,
-"checked": "2026-12-26T23:54:06+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/canale-5/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 928,
-"checked": "2026-12-26T23:53:40+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1037,
-"checked": "2026-12-26T23:54:06+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1041,
-"checked": "2026-12-26T23:53:32+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8": {
 "ok": true,
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 2057,
-"checked": "2026-12-26T23:53:33+00:00",
+"ms": 2355,
+"checked": "2026-12-28T00:08:35+00:00",
 "fails": 0
 },
 "https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8": {
@@ -144130,125 +144130,125 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 44,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 2
+"ms": 7,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 3
 },
 "https://reflect-creatv.cablecast.tv/live-19/live/stream-4/live.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 33,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 2
+"ms": 11,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 3
 },
 "https://reflect-creatv.cablecast.tv/live-14/live/stream-2/live.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 34,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 2
+"ms": 9,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 3
 },
 "https://reflect-creatv.cablecast.tv/live-16/live/stream-3/live.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 45,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 2
+"ms": 8,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 3
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 960,
-"checked": "2026-12-26T23:53:30+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:32+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 967,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_drama_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 982,
-"checked": "2026-12-26T23:53:31+00:00",
-"fails": 0
+"ms": 309,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 949,
-"checked": "2026-12-26T23:53:42+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8": {
 "ok": true,
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 2756,
-"checked": "2026-12-26T23:53:34+00:00",
+"ms": 2212,
+"checked": "2026-12-28T00:08:35+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_1/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 958,
-"checked": "2026-12-26T23:53:31+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 975,
-"checked": "2026-12-26T23:53:24+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 955,
-"checked": "2026-12-26T23:54:00+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/tn/xx/elhiwar_ettounsi/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 930,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1957,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 4018,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "https://p14.usnlive.com/stream/foxnews.m3u8": {
@@ -144256,8 +144256,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 451,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 556,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a03i/index.m3u8": {
@@ -144265,8 +144265,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1409,
-"checked": "2026-12-26T23:53:37+00:00",
+"ms": 1608,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a01l/index.m3u8": {
@@ -144274,144 +144274,144 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1768,
-"checked": "2026-12-26T23:53:37+00:00",
+"ms": 2018,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 940,
-"checked": "2026-12-26T23:54:01+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 973,
-"checked": "2026-12-26T23:53:36+00:00",
-"fails": 0
+"ms": 293,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 937,
-"checked": "2026-12-26T23:53:41+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 973,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 0
+"ms": 322,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://138.59.177.78:9999/play/a0fx/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 590,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 1750,
+"checked": "2026-12-28T00:08:38+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 982,
-"checked": "2026-12-26T23:53:38+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8": {
-"ok": true,
-"height": 1082,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1037,
-"checked": "2026-12-26T23:53:38+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/kw/xx/albawadi/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1010,
-"checked": "2026-12-26T23:53:32+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/italia-1/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 957,
-"checked": "2026-12-26T23:54:04+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/k2/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 958,
-"checked": "2026-12-26T23:53:39+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 928,
-"checked": "2026-12-26T23:53:39+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 935,
-"checked": "2026-12-26T23:53:39+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 954,
-"checked": "2026-12-26T23:53:35+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:35+00:00",
+"fails": 1
 },
 "http://185.121.1.163:8083/Kinopremyera/index.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1650,
-"checked": "2026-12-26T23:53:40+00:00",
+"ms": 1859,
+"checked": "2026-12-28T00:08:40+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1031,
-"checked": "2026-12-26T23:54:07+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://31.148.48.15/365_dney/index.m3u8": {
 "ok": false,
@@ -144419,17 +144419,17 @@
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
 "ms": 8008,
-"checked": "2026-12-26T23:53:38+00:00",
-"fails": 5
+"checked": "2026-12-28T00:08:43+00:00",
+"fails": 6
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_4/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 989,
-"checked": "2026-12-26T23:54:00+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8": {
 "ok": true,
@@ -144445,35 +144445,35 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 34,
-"checked": "2026-12-26T23:53:41+00:00",
-"fails": 2
+"ms": 10,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 3
 },
 "https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 31,
-"checked": "2026-12-26T23:53:41+00:00",
-"fails": 2
+"ms": 10,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 3
 },
 "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_max/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 964,
-"checked": "2026-12-26T23:53:48+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://185.121.1.163:8083/Kinosemya/index.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1679,
-"checked": "2026-12-26T23:53:40+00:00",
+"ms": 1860,
+"checked": "2026-12-28T00:08:40+00:00",
 "fails": 0
 },
 "https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8": {
@@ -144481,17 +144481,17 @@
 "height": 0,
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
-"ms": 8663,
-"checked": "2026-12-26T23:53:40+00:00",
-"fails": 5
+"ms": 9141,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 6
 },
 "http://185.121.1.163:8083/Kinouzhas/index.m3u8": {
 "ok": true,
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1636,
-"checked": "2026-12-26T23:53:40+00:00",
+"ms": 1887,
+"checked": "2026-12-28T00:08:40+00:00",
 "fails": 0
 },
 "https://jmp2.uk/plu-60e5ea9a9bb4200008376f76.m3u8": {
@@ -144499,405 +144499,405 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 30,
-"checked": "2026-12-26T23:53:41+00:00",
-"fails": 5
+"ms": 24,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 6
 },
 "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1040,
-"checked": "2026-12-26T23:53:58+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_3/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 946,
-"checked": "2026-12-26T23:54:01+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:35+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_2/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 966,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/unit/nuta_tv/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 935,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 0
+"ms": 280,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://185.121.1.163:8083/MuzhskoeKino/index.m3u8": {
 "ok": true,
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1621,
-"checked": "2026-12-26T23:53:42+00:00",
+"ms": 1860,
+"checked": "2026-12-28T00:08:42+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 966,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 945,
-"checked": "2026-12-26T23:54:01+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 977,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 894,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 977,
-"checked": "2026-12-26T23:54:02+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 987,
-"checked": "2026-12-26T23:53:44+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 929,
-"checked": "2026-12-26T23:53:52+00:00",
-"fails": 0
+"ms": 278,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 942,
-"checked": "2026-12-26T23:53:44+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:51+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 953,
-"checked": "2026-12-26T23:53:44+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:55+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/unit/polonia_1/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 947,
-"checked": "2026-12-26T23:53:45+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/unit/paramount_channel_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 957,
-"checked": "2026-12-26T23:54:03+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_sport_5/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 947,
-"checked": "2026-12-26T23:53:45+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-3/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 960,
-"checked": "2026-12-26T23:53:46+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-5/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 945,
-"checked": "2026-12-26T23:53:56+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ro/ro/unit/pro_cinema/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 921,
-"checked": "2026-12-26T23:54:04+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-movie/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 968,
-"checked": "2026-12-26T23:53:56+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:43+00:00",
+"fails": 1
 },
 "http://31.148.48.15/Bridge_TV_Classic/index.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
-"ms": 8008,
-"checked": "2026-12-26T23:53:46+00:00",
-"fails": 5
+"ms": 8003,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 6
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-news-24/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 946,
-"checked": "2026-12-26T23:53:56+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-premium/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 940,
-"checked": "2026-12-26T23:53:47+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:43+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 910,
-"checked": "2026-12-26T23:53:47+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-yoyo/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 963,
-"checked": "2026-12-26T23:53:47+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 1
 },
 "http://200.59.191.177:8000/play/a0lf/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 868,
-"checked": "2026-12-26T23:53:49+00:00",
+"ms": 1033,
+"checked": "2026-12-28T00:08:45+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8": {
-"ok": true,
-"height": 1082,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 982,
-"checked": "2026-12-26T23:53:38+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1014,
-"checked": "2026-12-26T23:53:58+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 991,
-"checked": "2026-12-26T23:53:49+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1035,
-"checked": "2026-12-26T23:53:49+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 961,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 0
+"ms": 293,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 954,
-"checked": "2026-12-26T23:53:50+00:00",
-"fails": 0
+"ms": 280,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-1/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 975,
-"checked": "2026-12-26T23:53:50+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_8/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 959,
-"checked": "2026-12-26T23:53:34+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-5/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 960,
-"checked": "2026-12-26T23:53:50+00:00",
-"fails": 0
+"ms": 293,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-4/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 957,
-"checked": "2026-12-26T23:53:50+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-10/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 978,
-"checked": "2026-12-26T23:53:51+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-16/index.m3u8": {
-"ok": true,
-"height": 800,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 954,
-"checked": "2026-12-26T23:53:51+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 1
 },
 "http://31.148.48.15/Zee_TV_Russia/index.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
-"ms": 8007,
-"checked": "2026-12-26T23:53:53+00:00",
-"fails": 5
+"ms": 8008,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 6
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-18/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1006,
-"checked": "2026-12-26T23:53:51+00:00",
-"fails": 0
+"ms": 282,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 949,
-"checked": "2026-12-26T23:53:51+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:45+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 934,
-"checked": "2026-12-26T23:53:52+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:55+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 959,
-"checked": "2026-12-26T23:54:01+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://31.148.48.15/Istoriya/index.m3u8": {
 "ok": false,
@@ -144905,125 +144905,125 @@
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
 "ms": 8008,
-"checked": "2026-12-26T23:53:53+00:00",
-"fails": 5
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 6
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-uno/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 966,
-"checked": "2026-12-26T23:53:52+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 941,
-"checked": "2026-12-26T23:54:08+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sd/xx/ssbc/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 951,
-"checked": "2026-12-26T23:53:53+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:51+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1011,
-"checked": "2026-12-26T23:53:53+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/svt_2/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 939,
-"checked": "2026-12-26T23:54:03+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:47+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 967,
-"checked": "2026-12-26T23:54:03+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8": {
-"ok": true,
-"height": 1082,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1029,
-"checked": "2026-12-26T23:53:54+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sd/xx/tayba_tv/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 917,
-"checked": "2026-12-26T23:54:04+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:47+00:00",
+"fails": 1
 },
 "https://amg00426-lds-amg00426c11-rakuten-uk-3888.playouts.now.amagi.tv/playlist.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 403: Forbidden",
 "drm": false,
-"ms": 153,
-"checked": "2026-12-26T23:53:55+00:00",
-"fails": 5
+"ms": 233,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 6
 },
 "http://edge02.cdn.omxx.net/live/es/es/unit/tcm/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1100,
-"checked": "2026-12-26T23:53:54+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:47+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ua/ua/unit/tet/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 970,
-"checked": "2026-12-26T23:54:05+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/tn/xx/telvza/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 949,
-"checked": "2026-12-26T23:54:05+00:00",
-"fails": 0
+"ms": 281,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 950,
-"checked": "2026-12-26T23:53:55+00:00",
-"fails": 0
+"ms": 281,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "http://31.148.48.15/Multilandiya/index.m3u8": {
 "ok": false,
@@ -145031,16 +145031,16 @@
 "reason": "URLError: <urlopen error timed out>",
 "drm": false,
 "ms": 8008,
-"checked": "2026-12-26T23:53:57+00:00",
-"fails": 5
+"checked": "2026-12-28T00:08:59+00:00",
+"fails": 6
 },
 "http://38.250.174.39:8199/play/a03b/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1814,
-"checked": "2026-12-26T23:53:56+00:00",
+"ms": 1626,
+"checked": "2026-12-28T00:08:49+00:00",
 "fails": 0
 },
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37": {
@@ -145048,234 +145048,234 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 500,
-"checked": "2026-12-26T23:53:56+00:00",
+"ms": 736,
+"checked": "2026-12-28T00:08:49+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 959,
-"checked": "2026-12-26T23:54:05+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/tn/xx/attessia/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 954,
-"checked": "2026-12-26T23:53:29+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:32+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 995,
-"checked": "2026-12-26T23:54:06+00:00",
-"fails": 0
+"ms": 280,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 915,
-"checked": "2026-12-26T23:53:56+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_3/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 925,
-"checked": "2026-12-26T23:53:57+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1013,
-"checked": "2026-12-26T23:54:07+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_golf/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 968,
-"checked": "2026-12-26T23:54:07+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 992,
-"checked": "2026-12-26T23:53:24+00:00",
-"fails": 0
+"ms": 293,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "https://planeta.mediacdn.ru/cdn/tnvplanet/playlist.m3u8": {
 "ok": true,
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 2467,
-"checked": "2026-12-26T23:53:57+00:00",
+"ms": 2506,
+"checked": "2026-12-28T00:08:51+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_vinter/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 945,
-"checked": "2026-12-26T23:54:08+00:00",
-"fails": 0
+"ms": 280,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/v_sport_motor/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1062,
-"checked": "2026-12-26T23:53:58+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8": {
-"ok": true,
-"height": 1082,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 954,
-"checked": "2026-12-26T23:53:44+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/tn/xx/hannibal/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1003,
-"checked": "2026-12-26T23:54:02+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "http://38.250.174.39:8199/play/a03u/index.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 324,
-"checked": "2026-12-26T23:54:00+00:00",
-"fails": 5
+"ms": 323,
+"checked": "2026-12-28T00:08:51+00:00",
+"fails": 6
 },
 "http://185.121.1.163:8083/TV1000/index.m3u8": {
 "ok": true,
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1668,
-"checked": "2026-12-26T23:54:00+00:00",
+"ms": 1871,
+"checked": "2026-12-28T00:08:52+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ru/ru/unit/rossiya_1_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1137,
-"checked": "2026-12-26T23:53:58+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ye/xx/sheba/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 973,
-"checked": "2026-12-26T23:54:09+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:55+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 914,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 0
+"ms": 292,
+"checked": "2026-12-28T00:08:30+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ye/xx/alhawyah/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 969,
-"checked": "2026-12-26T23:53:32+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a": {
 "ok": false,
 "height": 0,
 "reason": "TimeoutError: timed out",
 "drm": false,
-"ms": 8319,
-"checked": "2026-12-26T23:54:13+00:00",
-"fails": 4
+"ms": 8271,
+"checked": "2026-12-28T00:09:05+00:00",
+"fails": 5
 },
 "http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8": {
 "ok": true,
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1613,
-"checked": "2026-12-26T23:54:00+00:00",
+"ms": 1862,
+"checked": "2026-12-28T00:08:52+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 935,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/italia-2/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1006,
-"checked": "2026-12-26T23:53:54+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:51+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 931,
-"checked": "2026-12-26T23:53:55+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_5/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 961,
-"checked": "2026-12-26T23:53:34+00:00",
-"fails": 0
+"ms": 280,
+"checked": "2026-12-28T00:08:39+00:00",
+"fails": 1
 },
 "http://202.147.199.99:8000/": {
 "ok": true,
@@ -145287,310 +145287,310 @@
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-primafila-2/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 983,
-"checked": "2026-12-26T23:54:00+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 943,
-"checked": "2026-12-26T23:53:25+00:00",
-"fails": 0
+"ms": 293,
+"checked": "2026-12-28T00:08:35+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 940,
-"checked": "2026-12-26T23:53:36+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 968,
-"checked": "2026-12-26T23:53:35+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:39+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 974,
-"checked": "2026-12-26T23:53:36+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:39+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1069,
-"checked": "2026-12-26T23:53:49+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 937,
-"checked": "2026-12-26T23:53:26+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_variety/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 912,
-"checked": "2026-12-26T23:53:41+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_shoof_1/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 957,
-"checked": "2026-12-26T23:54:02+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8": {
-"ok": true,
-"height": 432,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 947,
-"checked": "2026-12-26T23:53:52+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/nickelodeon/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 965,
-"checked": "2026-12-26T23:53:42+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 926,
-"checked": "2026-12-26T23:53:42+00:00",
-"fails": 0
+"ms": 282,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_6/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 964,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:35+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sd/xx/sudan/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 929,
-"checked": "2026-12-26T23:53:53+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 983,
-"checked": "2026-12-26T23:53:27+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:31+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/svt_1/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 923,
-"checked": "2026-12-26T23:53:53+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_10/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 971,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_3/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 957,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 941,
-"checked": "2026-12-26T23:54:02+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_2/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 909,
-"checked": "2026-12-26T23:53:45+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/kw/xx/alrai/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 919,
-"checked": "2026-12-26T23:54:04+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/kw/xx/alshahed/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 970,
-"checked": "2026-12-26T23:53:45+00:00",
-"fails": 0
+"ms": 282,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 951,
-"checked": "2026-12-26T23:53:40+00:00",
-"fails": 0
+"ms": 280,
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8": {
-"ok": true,
-"height": 2160,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 958,
-"checked": "2026-12-26T23:53:31+00:00",
-"fails": 0
+"ms": 315,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_1/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 936,
-"checked": "2026-12-26T23:53:57+00:00",
-"fails": 0
+"ms": 281,
+"checked": "2026-12-28T00:08:54+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/no/no/unit/c_more_hits_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 957,
-"checked": "2026-12-26T23:54:06+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sport_live_2/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 987,
-"checked": "2026-12-26T23:53:57+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:49+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 919,
-"checked": "2026-12-26T23:53:31+00:00",
-"fails": 0
+"ms": 315,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_4/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 984,
-"checked": "2026-12-26T23:53:24+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 941,
-"checked": "2026-12-26T23:53:34+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:53+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 930,
-"checked": "2026-12-26T23:53:24+00:00",
-"fails": 0
+"ms": 301,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 938,
-"checked": "2026-12-26T23:53:41+00:00",
-"fails": 0
+"ms": 295,
+"checked": "2026-12-28T00:08:29+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ru/ru/unit/tv1000_action_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1292,
-"checked": "2026-12-26T23:54:08+00:00",
-"fails": 0
+"ms": 289,
+"checked": "2026-12-28T00:08:51+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1003,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 1
 },
 "http://202.147.199.98/;?1737921496499": {
 "ok": true,
@@ -145633,8 +145633,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 22888,
-"checked": "2026-12-26T23:54:23+00:00",
+"ms": 22870,
+"checked": "2026-12-28T00:09:14+00:00",
 "fails": 0
 },
 "https://stream-ssl.arenastreaming.com:8030/surabaya": {
@@ -145696,8 +145696,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 123947,
-"checked": "2026-12-26T23:56:05+00:00",
+"ms": 123876,
+"checked": "2026-12-28T00:10:56+00:00",
 "fails": 0
 },
 "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/gvy1a4vy7l/out/v1/f2b9732c6f04452492e03f1f849093e7/cenc-sd.mpd": {
@@ -160690,8 +160690,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 17957,
-"checked": "2026-12-26T23:54:19+00:00",
+"ms": 18361,
+"checked": "2026-12-28T00:09:10+00:00",
 "fails": 0
 },
 "http://stream.werdimedia.com:8200/": {
@@ -161694,103 +161694,103 @@
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1022,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 0
+"ms": 294,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 975,
-"checked": "2026-12-26T23:53:32+00:00",
-"fails": 0
+"ms": 281,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 927,
-"checked": "2026-12-26T23:53:40+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 992,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8": {
-"ok": true,
-"height": 404,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 986,
-"checked": "2026-12-26T23:53:42+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:47+00:00",
+"fails": 1
 },
 "https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 551,
-"checked": "2026-12-26T23:53:35+00:00",
+"ms": 554,
+"checked": "2026-12-28T00:08:36+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1083,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "http://88.212.15.50/live/test_jim_jam/playlist.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 779,
-"checked": "2026-12-26T23:53:38+00:00",
+"ms": 987,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8": {
-"ok": true,
-"height": 406,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 963,
-"checked": "2026-12-26T23:53:48+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "https://tv.theindiebeat.fm/hls/stream.m3u8": {
 "ok": true,
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 1685,
-"checked": "2026-12-26T23:53:56+00:00",
+"ms": 1958,
+"checked": "2026-12-28T00:08:49+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 958,
-"checked": "2026-12-26T23:54:03+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8": {
 "ok": true,
@@ -161802,13 +161802,13 @@
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 987,
-"checked": "2026-12-26T23:53:41+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 1
 },
 "https://streaming.onnethn.com/TNH/index.m3u8": {
 "ok": true,
@@ -161878,8 +161878,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 34573,
-"checked": "2026-12-26T11:15:57+00:00",
+"ms": 48890,
+"checked": "2026-12-28T00:09:49+00:00",
 "fails": 0
 },
 "http://45.251.32.131:8096/TLC_HD/index.m3u8": {
@@ -161923,53 +161923,53 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 99,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 2
+"ms": 100,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 3
 },
 "https://mcncdndigital.com/BalleBalle/livestream/playlist.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 576,
-"checked": "2026-12-26T23:53:23+00:00",
+"ms": 837,
+"checked": "2026-12-28T00:08:28+00:00",
 "fails": 0
 },
 "http://138.201.201.47/playlist.php?id=avtoradio_fm": {
-"ok": false,
-"height": 0,
-"reason": "HTTPError: HTTP Error 500: Internal Server Error",
+"ok": true,
+"height": 1080,
+"reason": "",
 "drm": false,
-"ms": 279,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 2
+"ms": 3475,
+"checked": "2026-12-28T00:08:31+00:00",
+"fails": 0
 },
 "https://m3u8-byte.alwaysdata.net/live/2.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "drm": false,
-"ms": 332,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 2
+"ms": 381,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 3
 },
 "https://m3u8-byte.alwaysdata.net/live/4.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "drm": false,
-"ms": 332,
-"checked": "2026-12-26T23:53:23+00:00",
-"fails": 2
+"ms": 380,
+"checked": "2026-12-28T00:08:28+00:00",
+"fails": 3
 },
 "http://38.250.174.39:8199/play/a017/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1917,
-"checked": "2026-12-26T23:53:24+00:00",
+"ms": 2939,
+"checked": "2026-12-28T00:08:30+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a03e/index.m3u8": {
@@ -161977,8 +161977,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1564,
-"checked": "2026-12-26T23:53:24+00:00",
+"ms": 2091,
+"checked": "2026-12-28T00:08:29+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a012/index.m3u8": {
@@ -161986,8 +161986,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1250,
-"checked": "2026-12-26T23:53:23+00:00",
+"ms": 2764,
+"checked": "2026-12-28T00:08:30+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a03x/index.m3u8": {
@@ -161995,8 +161995,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1252,
-"checked": "2026-12-26T23:53:23+00:00",
+"ms": 1988,
+"checked": "2026-12-28T00:08:29+00:00",
 "fails": 0
 },
 "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8": {
@@ -162004,71 +162004,71 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 2234,
-"checked": "2026-12-26T23:53:24+00:00",
+"ms": 3389,
+"checked": "2026-12-28T00:08:31+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_1/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 996,
-"checked": "2026-12-26T23:53:29+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:32+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_2/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 941,
-"checked": "2026-12-26T23:53:30+00:00",
-"fails": 0
+"ms": 293,
+"checked": "2026-12-28T00:08:32+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_3/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 953,
-"checked": "2026-12-26T23:53:30+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:32+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/bg/bg/unit/bnt_4/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 941,
-"checked": "2026-12-26T23:53:30+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:32+00:00",
+"fails": 1
 },
 "https://183.giatvcdn.com/ssh101/ssh101/canalczulia/chunks.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 367,
-"checked": "2026-12-26T23:53:30+00:00",
+"ms": 569,
+"checked": "2026-12-28T00:08:33+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1317,
-"checked": "2026-12-26T23:54:08+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 1
 },
 "http://58.147.140.106:8000/play/a0hw/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2501,
-"checked": "2026-12-26T23:53:32+00:00",
+"ms": 3939,
+"checked": "2026-12-28T00:08:36+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a03c/index.m3u8": {
@@ -162076,8 +162076,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2384,
-"checked": "2026-12-26T23:53:35+00:00",
+"ms": 3372,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "https://live2.telemicro.com.do/abr/live/ref-a-live-digital15cast-1080p/playlist_dvr.m3u8": {
@@ -162085,8 +162085,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 511,
-"checked": "2026-12-26T23:53:34+00:00",
+"ms": 1153,
+"checked": "2026-12-28T00:08:36+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a01d/index.m3u8": {
@@ -162094,8 +162094,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1257,
-"checked": "2026-12-26T23:53:34+00:00",
+"ms": 2601,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "https://5ffab78b24f94.streamlock.net/conexaotv/conexaotv/playlist.m3u8": {
@@ -162103,8 +162103,8 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 1276,
-"checked": "2026-12-26T23:53:34+00:00",
+"ms": 1533,
+"checked": "2026-12-28T00:08:36+00:00",
 "fails": 0
 },
 "https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8": {
@@ -162112,8 +162112,8 @@
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 2247,
-"checked": "2026-12-26T23:53:35+00:00",
+"ms": 2696,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "http://194.213.121.1:4321/udp/228.0.0.226:1234": {
@@ -162121,8 +162121,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1082,
-"checked": "2026-12-26T23:53:35+00:00",
+"ms": 1317,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8": {
@@ -162130,26 +162130,26 @@
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 421,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 1404,
+"checked": "2026-12-28T00:08:38+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/dz/xx/el_heddaf/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 930,
-"checked": "2026-12-26T23:53:36+00:00",
-"fails": 0
+"ms": 281,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://38.250.174.39:8199/play/a01i/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2363,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 1609,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a03h/index.m3u8": {
@@ -162157,8 +162157,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1254,
-"checked": "2026-12-26T23:53:35+00:00",
+"ms": 2098,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8": {
@@ -162166,8 +162166,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1715,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 2195,
+"checked": "2026-12-28T00:08:38+00:00",
 "fails": 0
 },
 "https://france24.lls.pbs.org/index.m3u8": {
@@ -162175,8 +162175,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 423,
-"checked": "2026-12-26T23:53:36+00:00",
+"ms": 326,
+"checked": "2026-12-28T00:08:37+00:00",
 "fails": 0
 },
 "https://m3u8-byte.alwaysdata.net/live/13.m3u8": {
@@ -162184,26 +162184,26 @@
 "height": 0,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "drm": false,
-"ms": 204,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 2
+"ms": 318,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 3
 },
 "http://edge02.cdn.omxx.net/live/ar/sy/xx/syria_2/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 952,
-"checked": "2026-12-26T23:53:38+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 1
 },
 "http://38.250.174.39:8199/play/a03p/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1254,
-"checked": "2026-12-26T23:53:37+00:00",
+"ms": 2144,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro": {
@@ -162211,17 +162211,17 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 371,
-"checked": "2026-12-26T23:53:35+00:00",
-"fails": 1
+"ms": 308,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 2
 },
 "http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2120,
-"checked": "2026-12-26T23:53:38+00:00",
+"ms": 1734,
+"checked": "2026-12-28T00:08:38+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a03z/index.m3u8": {
@@ -162229,8 +162229,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1546,
-"checked": "2026-12-26T23:53:38+00:00",
+"ms": 2943,
+"checked": "2026-12-28T00:08:40+00:00",
 "fails": 0
 },
 "http://185.121.1.163:8083/IndiyskoeKino/index.m3u8": {
@@ -162238,8 +162238,8 @@
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1691,
-"checked": "2026-12-26T23:53:38+00:00",
+"ms": 1857,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]": {
@@ -162247,8 +162247,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 957,
-"checked": "2026-12-26T23:53:40+00:00",
+"ms": 932,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a03r/index.m3u8": {
@@ -162256,71 +162256,71 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 4217,
-"checked": "2026-12-26T23:53:42+00:00",
+"ms": 1642,
+"checked": "2026-12-28T00:08:40+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_2/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 915,
-"checked": "2026-12-26T23:53:39+00:00",
-"fails": 0
+"ms": 284,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://186.33.57.100:8000/play/a2lc/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 831,
-"checked": "2026-12-26T23:53:39+00:00",
+"ms": 1017,
+"checked": "2026-12-28T00:08:39+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 946,
-"checked": "2026-12-26T23:53:48+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://185.9.2.18/chid_376/index.m3u8": {
 "ok": true,
 "height": 576,
 "reason": "",
 "drm": false,
-"ms": 1013,
-"checked": "2026-12-26T23:53:41+00:00",
+"ms": 1289,
+"checked": "2026-12-28T00:08:40+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_drama_plus/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1007,
-"checked": "2026-12-26T23:53:49+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 379,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 1
+"ms": 304,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 2
 },
 "https://stream-us-east-1.getpublica.com/playlist.m3u8?live=1&network_id=13696": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 728,
-"checked": "2026-12-26T23:53:41+00:00",
+"ms": 1095,
+"checked": "2026-12-28T00:08:41+00:00",
 "fails": 0
 },
 "http://186.33.57.100:8000/play/a1h4/index.m3u8": {
@@ -162328,8 +162328,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 886,
-"checked": "2026-12-26T23:53:41+00:00",
+"ms": 1129,
+"checked": "2026-12-28T00:08:41+00:00",
 "fails": 0
 },
 "http://186.33.57.100:8000/play/a2m7/index.m3u8": {
@@ -162337,8 +162337,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1071,
-"checked": "2026-12-26T23:53:42+00:00",
+"ms": 998,
+"checked": "2026-12-28T00:08:41+00:00",
 "fails": 0
 },
 "http://92.247.25.42:11175": {
@@ -162346,8 +162346,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2144,
-"checked": "2026-12-26T23:53:42+00:00",
+"ms": 2224,
+"checked": "2026-12-28T00:08:41+00:00",
 "fails": 0
 },
 "http://62.210.114.45:4321/stream/nickth/master.m3u8": {
@@ -162364,8 +162364,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 851,
-"checked": "2026-12-26T23:53:42+00:00",
+"ms": 985,
+"checked": "2026-12-28T00:08:41+00:00",
 "fails": 0
 },
 "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8": {
@@ -162382,26 +162382,26 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 401,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 1
+"ms": 306,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 2
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 381,
-"checked": "2026-12-26T23:53:35+00:00",
-"fails": 2
+"ms": 306,
+"checked": "2026-12-28T00:08:36+00:00",
+"fails": 3
 },
 "https://now-tv-m3u8.onrender.com/stream/nowtv.m3u8": {
 "ok": true,
 "height": 720,
 "reason": "",
 "drm": false,
-"ms": 2673,
-"checked": "2026-12-26T23:53:44+00:00",
+"ms": 2489,
+"checked": "2026-12-28T00:08:43+00:00",
 "fails": 0
 },
 "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS": {
@@ -162409,8 +162409,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1739,
-"checked": "2026-12-26T23:53:44+00:00",
+"ms": 1546,
+"checked": "2026-12-28T00:08:42+00:00",
 "fails": 0
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Acccm": {
@@ -162418,80 +162418,80 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 376,
-"checked": "2026-12-26T23:53:33+00:00",
-"fails": 2
+"ms": 305,
+"checked": "2026-12-28T00:08:34+00:00",
+"fails": 3
 },
 "https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 775,
-"checked": "2026-12-26T23:53:44+00:00",
-"fails": 2
+"ms": 1143,
+"checked": "2026-12-28T00:08:46+00:00",
+"fails": 3
 },
 "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
 "drm": false,
-"ms": 466,
-"checked": "2026-12-26T23:53:31+00:00",
-"fails": 2
+"ms": 434,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 3
 },
 "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8": {
 "ok": false,
 "height": 0,
 "reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
 "drm": false,
-"ms": 996,
-"checked": "2026-12-26T23:53:31+00:00",
-"fails": 2
+"ms": 433,
+"checked": "2026-12-28T00:08:33+00:00",
+"fails": 3
 },
 "http://138.201.201.47/playlist.php?id=pravda_lviv": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 500: Internal Server Error",
 "drm": false,
-"ms": 304,
-"checked": "2026-12-26T23:53:45+00:00",
-"fails": 2
+"ms": 337,
+"checked": "2026-12-28T00:08:42+00:00",
+"fails": 3
 },
 "http://edge02.cdn.omxx.net/live/ar/kw/xx/kuwait_1/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 935,
-"checked": "2026-12-26T23:53:39+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:39+00:00",
+"fails": 1
 },
 "http://38.250.174.39:8199/play/a03w/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2034,
-"checked": "2026-12-26T23:53:45+00:00",
+"ms": 2935,
+"checked": "2026-12-28T00:08:44+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_2/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 979,
-"checked": "2026-12-26T23:53:46+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:43+00:00",
+"fails": 1
 },
 "http://38.250.174.39:8199/play/a03l/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1545,
-"checked": "2026-12-26T23:53:46+00:00",
+"ms": 2466,
+"checked": "2026-12-28T00:08:44+00:00",
 "fails": 0
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78": {
@@ -162499,35 +162499,35 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 380,
-"checked": "2026-12-26T23:53:37+00:00",
-"fails": 1
+"ms": 306,
+"checked": "2026-12-28T00:08:38+00:00",
+"fails": 2
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 985,
-"checked": "2026-12-26T23:53:46+00:00",
-"fails": 0
+"ms": 279,
+"checked": "2026-12-28T00:08:43+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 982,
-"checked": "2026-12-26T23:53:47+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 1
 },
 "https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8": {
 "ok": true,
 "height": 480,
 "reason": "",
 "drm": false,
-"ms": 920,
-"checked": "2026-12-26T23:53:48+00:00",
+"ms": 1633,
+"checked": "2026-12-28T00:08:45+00:00",
 "fails": 0
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y": {
@@ -162535,17 +162535,17 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 378,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 1
+"ms": 306,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 2
 },
 "http://186.33.57.100:8000/play/a2h3/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1152,
-"checked": "2026-12-26T23:53:48+00:00",
+"ms": 1232,
+"checked": "2026-12-28T00:08:45+00:00",
 "fails": 0
 },
 "https://rtmp.showplus.tv/hls/myshow.m3u8": {
@@ -162553,8 +162553,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 388,
-"checked": "2026-12-26T23:53:48+00:00",
+"ms": 560,
+"checked": "2026-12-28T00:08:44+00:00",
 "fails": 0
 },
 "http://186.33.57.100:8000/play/a2sn/index.m3u8": {
@@ -162562,8 +162562,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 984,
-"checked": "2026-12-26T23:53:48+00:00",
+"ms": 997,
+"checked": "2026-12-28T00:08:45+00:00",
 "fails": 0
 },
 "https://m3u8-byte.alwaysdata.net/live/1.m3u8": {
@@ -162571,35 +162571,35 @@
 "height": 0,
 "reason": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "drm": false,
-"ms": 121,
-"checked": "2026-12-26T23:53:48+00:00",
-"fails": 2
+"ms": 4,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 3
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 376,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 2
+"ms": 305,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 3
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 398,
-"checked": "2026-12-26T23:53:43+00:00",
-"fails": 1
+"ms": 306,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 2
 },
 "http://38.250.174.39:8199/play/a03y/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1929,
-"checked": "2026-12-26T23:53:49+00:00",
+"ms": 1923,
+"checked": "2026-12-28T00:08:45+00:00",
 "fails": 0
 },
 "https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8": {
@@ -162607,17 +162607,17 @@
 "height": 0,
 "reason": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostn",
 "drm": false,
-"ms": 663,
-"checked": "2026-12-26T23:53:35+00:00",
-"fails": 2
+"ms": 667,
+"checked": "2026-12-28T00:08:37+00:00",
+"fails": 3
 },
 "https://operativmm.az/tvs/space/stream8/index.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 671,
-"checked": "2026-12-26T23:53:52+00:00",
+"ms": 655,
+"checked": "2026-12-28T00:08:46+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a010/index.m3u8": {
@@ -162625,8 +162625,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1895,
-"checked": "2026-12-26T23:53:54+00:00",
+"ms": 2009,
+"checked": "2026-12-28T00:08:48+00:00",
 "fails": 0
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Acti-yule": {
@@ -162634,62 +162634,62 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 408,
-"checked": "2026-12-26T23:53:34+00:00",
-"fails": 2
+"ms": 306,
+"checked": "2026-12-28T00:08:35+00:00",
+"fails": 3
 },
 "https://live2.telemicro.com.do/abr/live/ref-a-live-telecentrocast-1080p/playlist_dvr.m3u8": {
 "ok": true,
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 374,
-"checked": "2026-12-26T23:53:54+00:00",
+"ms": 1160,
+"checked": "2026-12-28T00:08:48+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 1000,
-"checked": "2026-12-26T23:53:54+00:00",
-"fails": 0
+"ms": 286,
+"checked": "2026-12-28T00:08:47+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 986,
-"checked": "2026-12-26T23:53:46+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:43+00:00",
+"fails": 1
 },
 "https://w1.hopslan.com/TELE50/tracks-v1a1/mono.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1244,
-"checked": "2026-12-26T23:53:54+00:00",
+"ms": 1571,
+"checked": "2026-12-28T00:08:48+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 979,
-"checked": "2026-12-26T23:53:56+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:43+00:00",
+"fails": 1
 },
 "http://186.33.57.100:8000/play/a1az/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 840,
-"checked": "2026-12-26T23:53:55+00:00",
+"ms": 991,
+"checked": "2026-12-28T00:08:49+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a01k/index.m3u8": {
@@ -162697,26 +162697,26 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1963,
-"checked": "2026-12-26T23:53:57+00:00",
+"ms": 2417,
+"checked": "2026-12-28T00:08:50+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/in/in/unit/ndtv_india/index.m3u8": {
-"ok": true,
-"height": 720,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 931,
-"checked": "2026-12-26T23:54:00+00:00",
-"fails": 0
+"ms": 291,
+"checked": "2026-12-28T00:08:44+00:00",
+"fails": 1
 },
 "http://38.250.174.39:8199/play/a03n/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 2706,
-"checked": "2026-12-26T23:53:59+00:00",
+"ms": 2003,
+"checked": "2026-12-28T00:08:51+00:00",
 "fails": 0
 },
 "http://38.250.174.39:8199/play/a01f/index.m3u8": {
@@ -162724,8 +162724,8 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 4077,
-"checked": "2026-12-26T23:54:01+00:00",
+"ms": 3831,
+"checked": "2026-12-28T00:08:53+00:00",
 "fails": 0
 },
 "http://85.122.151.4:2323": {
@@ -162733,53 +162733,53 @@
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1535,
-"checked": "2026-12-26T23:53:58+00:00",
+"ms": 1686,
+"checked": "2026-12-28T00:08:51+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 983,
-"checked": "2026-12-26T23:54:06+00:00",
-"fails": 0
+"ms": 290,
+"checked": "2026-12-28T00:08:41+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 952,
-"checked": "2026-12-26T23:54:00+00:00",
-"fails": 0
+"ms": 278,
+"checked": "2026-12-28T00:08:51+00:00",
+"fails": 1
 },
 "https://w1.hopslan.com/VOXup0/tracks-v1a1/mono.m3u8": {
-"ok": true,
+"ok": false,
 "height": 0,
-"reason": "",
+"reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 1204,
-"checked": "2026-12-26T23:54:00+00:00",
-"fails": 0
+"ms": 600,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 378,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 2
+"ms": 305,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 3
 },
 "http://38.250.174.39:8199/play/a03q/index.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1700,
-"checked": "2026-12-26T23:54:01+00:00",
+"ms": 2632,
+"checked": "2026-12-28T00:08:53+00:00",
 "fails": 0
 },
 "https://live-gtrk.smotrim.ru/vgtrk/volgograd/russia1-hd/index.m3u8": {
@@ -162787,8 +162787,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 2672,
-"checked": "2026-12-26T23:54:01+00:00",
+"ms": 2793,
+"checked": "2026-12-28T00:08:53+00:00",
 "fails": 0
 },
 "https://live.yourtime.tv/hls/stream.m3u8": {
@@ -162796,8 +162796,8 @@
 "height": 1080,
 "reason": "",
 "drm": false,
-"ms": 1458,
-"checked": "2026-12-26T23:54:01+00:00",
+"ms": 1001,
+"checked": "2026-12-28T00:08:52+00:00",
 "fails": 0
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport": {
@@ -162805,107 +162805,107 @@
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 367,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 1
+"ms": 313,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 2
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 387,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 1
+"ms": 307,
+"checked": "2026-12-28T00:08:51+00:00",
+"fails": 2
 },
 "http://edge02.cdn.omxx.net/live/ar/qa/xx/qatar_1/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 949,
-"checked": "2026-12-26T23:53:55+00:00",
-"fails": 0
+"ms": 281,
+"checked": "2026-12-28T00:08:52+00:00",
+"fails": 1
 },
 "http://www.yerkirmedia.am/yerkirmedia/live.m3u8": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 1489,
-"checked": "2026-12-26T23:54:01+00:00",
+"ms": 1857,
+"checked": "2026-12-28T00:08:52+00:00",
 "fails": 0
 },
 "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 954,
-"checked": "2026-12-26T23:53:40+00:00",
-"fails": 0
+"ms": 285,
+"checked": "2026-12-28T00:08:40+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 965,
-"checked": "2026-12-26T23:53:55+00:00",
-"fails": 0
+"ms": 287,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 965,
-"checked": "2026-12-26T23:54:05+00:00",
-"fails": 0
+"ms": 283,
+"checked": "2026-12-28T00:08:48+00:00",
+"fails": 1
 },
 "http://edge02.cdn.omxx.net/live/ar/sd/xx/dabanga/index.m3u8": {
-"ok": true,
-"height": 1080,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 919,
-"checked": "2026-12-26T23:53:34+00:00",
-"fails": 0
+"ms": 288,
+"checked": "2026-12-28T00:08:35+00:00",
+"fails": 1
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 370,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 1
+"ms": 316,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 2
 },
 "http://edge02.cdn.omxx.net/live/in/in/zee/zee_aflam/index.m3u8": {
-"ok": true,
-"height": 576,
-"reason": "",
+"ok": false,
+"height": 0,
+"reason": "HTTPError: HTTP Error 401: Unauthorized",
 "drm": false,
-"ms": 945,
-"checked": "2026-12-26T23:54:09+00:00",
-"fails": 0
+"ms": 282,
+"checked": "2026-12-28T00:08:55+00:00",
+"fails": 1
 },
 "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie": {
 "ok": false,
 "height": 0,
 "reason": "HTTPError: HTTP Error 404: Not Found",
 "drm": false,
-"ms": 383,
-"checked": "2026-12-26T23:53:59+00:00",
-"fails": 2
+"ms": 314,
+"checked": "2026-12-28T00:08:50+00:00",
+"fails": 3
 },
 "https://n06.radiojar.com/7csmg90fuqruv": {
 "ok": true,
 "height": 0,
 "reason": "",
 "drm": false,
-"ms": 18700,
-"checked": "2026-12-26T23:54:19+00:00",
+"ms": 18909,
+"checked": "2026-12-28T00:09:10+00:00",
 "fails": 0
 },
 "https://gothic.stream.laut.fm/gothic": {
@@ -163446,6 +163446,15 @@
 "drm": false,
 "ms": 21992,
 "checked": "2026-12-27T18:23:18+00:00",
+"fails": 0
+},
+"https://radioislamindonesia.com/aliman.mp3": {
+"ok": true,
+"height": 0,
+"reason": "",
+"drm": false,
+"ms": 38208,
+"checked": "2026-12-28T00:09:30+00:00",
 "fails": 0
 }
 }
