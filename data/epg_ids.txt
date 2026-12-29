@@ -11,7 +11,6 @@
 113
 1130
 119
-13SiamThai.th@SD
 13emeRue.fr@SD
 15PlusMusic.ru@HD
 16AnnieIncinta.de@IT
@@ -75,7 +74,6 @@
 317
 323
 325
-329
 331
 332
 333
@@ -126,8 +124,6 @@
 4444
 451
 48Hours.us@US
-4Music.fr@SD
-4TVNews.in@SD
 4UTV.tr@SD
 50Canale.it@SD
 50CentAction.us@SD
@@ -1187,7 +1183,6 @@
 6527
 6528
 6529
-653
 6530
 6531
 6532
@@ -1763,6 +1758,7 @@
 7121
 7123
 7124
+7125
 7126
 7127
 7131
@@ -1827,7 +1823,6 @@
 7214
 7217
 7218
-7219
 7221
 7223
 7224
@@ -1844,6 +1839,7 @@
 7237
 7238
 7239
+724
 7240
 77
 775
@@ -1875,10 +1871,10 @@ ABCAustralia.au@SD
 ABN.kr@SD
 ABNUrdu.us@SD
 ABTVBariloche.ar@SD
-ACISportTV.it@SD
 AELatinAmerica.us@Brazil
 AFNTV.ir@SD
 AHaber.tr@SD
+ALTV.th@SD
 AMCSeriesLatinAmerica.us@Panregional
 ANTV.id
 ANews.tr@SD
@@ -1897,7 +1893,6 @@ AXNLatinAmerica.us@Andes
 AXNLatinAmerica.us@South
 AadinathTV.in@SD
 AajKiKhabar.in@SD
-AajTak.in@SD
 AakaashAath.in@SD
 AaryaaTV.in@SD
 AaseervathamTV.in@SD
@@ -1924,7 +1919,6 @@ AhlulbaytTV.uk@SD
 AhsanTV.id@SD
 AikNews.pk@SD
 AirConnectTV.fr@SD
-AiredeSantaFe.ar@SD
 AjmanTV.ae@SD
 AkaalChannel.uk@SD
 AksuTV.tr@SD
@@ -1942,7 +1936,6 @@ AlShallalTV.ae@SD
 AlSharqiyaMinKabla.ae@SD
 AlWoustaTV.ae@SD
 AlYaumTV.ae@SD
-AlZahraTVTurkic.tr@SD
 AlcanceTV.mx@SD
 AlerteaMalibu.us@France
 AlexBerlin.de@SD
@@ -1954,8 +1947,8 @@ AmarinTV.th@SD
 AmazonSat.br@SD
 AmericaTV.ar@SD
 AnGiangTV1.vn@SD
-AnNinhTV.vn@HD
 AnadoluNetTV.tr@SD
+Andromeda.us@Italy
 Andromeda.us@UK
 Aneka
 AngelTV.in@Portuguese
@@ -1993,6 +1986,7 @@ BBSTV.kr@SD
 BCSStarCrossTV.ng@SD
 BFMAlsace.fr@SD
 BNChannel.id
+BTLTV.nl@SD
 BTNTV.kr@SD
 BaanBaanTV73.th@SD
 BabAlHara.sa@SD
@@ -2007,12 +2001,11 @@ BemMaisTV.br@HD
 BendicionChannel.co@HD
 BergamoTV.it@SD
 BeyazTV.tr@SD
+BiKanal.tr@SD
 BigTimePlus.sa@SD
 BilyonaryoNewsChannel.ph@SD
 BloombergTV.id
 BomChannel.it@SD
-Boom.th@SD
-BoonniyomTV.th@SD
 BrideTV.ng@SD
 BuddyStar.id
 BuenisimaRadioTV.co@SD
@@ -2040,6 +2033,7 @@ CanThoTV3.vn@SD
 Canale7.it@SD
 Canale8.it@SD
 CapeTownTV.za@SD
+CapuchinTV.ke@SD
 CartoonNetwork.pk@SD
 CarubanTV.id@HD
 CasaItalia53.it@SD
@@ -2053,6 +2047,7 @@ Channel5.th@SD
 Channel7.th@SD
 Channel8.th@SD
 ChannelA.kr@SD
+ChannelS.bd@SD
 ChannelsTV.ng@SD
 CharoenCable37TV.th@SD
 CineEdge.id
@@ -2099,12 +2094,12 @@ GarudaTV.id
 GlobalTrekker.id
 GoLive
 GongyoungHomeShopping.kr@SD
-GreatCommissionTV.ke@SD
 GugakTV.kr@SD
 HBOCinemax.id
 HITS Now.id
 HITS.sg@SD
 HLAODTV.kr@SD
+HLCGDTV.kr@SD
 HanacarakaTV.id
 History.id
 HitsMovies.id
@@ -2126,11 +2121,11 @@ JawaPosTV.id
 JawaPosTV.id@Jakarta
 JeddahRadio.sa@SD
 JiangsuTV.cn@SD
+JustGospelTV.za@SD
 Juwelo.it@SD
 KBS.World.id
 KIX.id
-KawanuaTV.id@SD
-KilisuciTV.id@SD
+KilisuciTV.id
 KissKissNapoliTV.it@SD
 KissKissTV.it@SD
 KompasTV.id
@@ -2143,7 +2138,6 @@ Lifestyle.my
 Lifetime.id
 LivingAsiaChannel.ph@HD
 LoveNature.id
-LoveworldSAT.ng@SD
 M6International.fr@SD
 MBC1Egypt.eg@HD
 MBCLoud.sa@SD
@@ -2184,16 +2178,16 @@ OutdoorChannel.id
 PKTV.id@SD
 PONTV.id@SD
 PanoramaFM.sa@SD
-PlusMaisUm.br@HD
 PremierSports.ph@SD
 PremierSports2.ph@SD
+ROCKAction.id
 ROCKEntertainment.id
 RTV.id
 RabehSaqer.sa@HD
 Reformed 21
+RiauTV.id@SD
 Russia Today
 SCTV.id
-SMTV.id@SD
 SakuranboTV.jp@JOCYDTV
 SalamTV.id@SD
 SangajiTV.id@SD
@@ -2308,14 +2302,12 @@ auto.aura
 auto.ayo.balikan
 auto.baby.shark.tv
 auto.banjar.tv
-auto.banten.tv
 auto.bassmaster
 auto.bbc.first
 auto.bein.sports.eng.1.720p
 auto.berita.rtm
 auto.bloomberg.tv.australia
 auto.bu.tejo.sowan.jakarta
-auto.bungo.tv
 auto.c31.melbourne
 auto.caze.tv.br
 auto.cek.ombak.lagi
@@ -2358,11 +2350,11 @@ auto.history.geo
 auto.home.crasher
 auto.hunt.fish.tv
 auto.i.radio.jakarta
-auto.i.radio.jogja
 auto.jowo
 auto.jr
 auto.just.fishing
 auto.kartoon.channel
+auto.kawanua.tv
 auto.kereta
 auto.kereta.berdarah
 auto.kisah.tanah.jawa.pocong.gundul
@@ -2405,7 +2397,6 @@ auto.ritual.tumbal.terakhir
 auto.roll
 auto.romedy.now
 auto.rtm.asean
-auto.sangaji.tv.720p.not.24.7
 auto.saranjana.kota.ghaib
 auto.seinfeld.24x7
 auto.siksa.neraka
@@ -2449,12 +2440,12 @@ auto.tv1
 auto.tv9.nu
 auto.tvmu
 auto.tvp.sports.poland
-auto.tvri.aceh
+auto.tvri.aceh.720p
 auto.tvri.bali
 auto.tvri.bengkulu
 auto.tvri.gorontalo
 auto.tvri.jambi
-auto.tvri.lampung.720p
+auto.tvri.lampung
 auto.tvri.papua
 auto.tvri.riau
 auto.virgo.and.the.sparklings
@@ -2471,7 +2462,6 @@ baby.shark.tv
 babyfirst.spanish
 backstage
 balapan.hd
-balapan.international
 bbc.earth
 bbc.earth.czechia
 beINSPORTSXTRA.us@SD
@@ -2513,7 +2503,6 @@ garage.tv.latin.america
 i10003
 i10004
 i10010
-i10020
 i10021
 i10032
 i10035
